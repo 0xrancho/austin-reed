@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Austin-Reed Family Heritage Archive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="family-chart.css">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: careful archivist — calm, exact, every link labelled by how sure we are.
+   IDEA: a pedigree chart on a research desk: cream paper, iron-gall ink, an archivist's red pencil.
+   COLOUR: "paper and ink" palette (design/critique-2026-12-08.md §3); every text pair passes WCAG AA in light and dark.
+   TYPE: Libre Caslon for headings, names and story text; Source Sans 3 for everything else. */
+:root{color-scheme:light dark;
+ --paper:light-dark(#f7f3ea,#17140f);--desk:light-dark(#ece4d3,#1f1b15);--card:light-dark(#fffdf8,#2a251d);
+ --ink:light-dark(#221c15,#eee6d7);--soft:light-dark(#5e5345,#b8ab97);--line:light-dark(#6f6455,#a39883);
+ --rule:color-mix(in srgb,var(--ink) 16%,transparent);
+ --accent:light-dark(#8f3a1a,#e59a6c);--on-accent:light-dark(#ffffff,#17140f);
+ --male:light-dark(#34536e,#8fb0cf);--female:light-dark(#8a3a4c,#d99aa8);
+ --proven:light-dark(#1f6a48,#7fcca6);--likely:light-dark(#2b5d8f,#8db8e8);--weak:light-dark(#7d5600,#e0b45c);--on-chip:light-dark(#ffffff,#17140f);
+ --drawer-w:min(560px,100vw)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+#page{transition:margin-right .32s ease}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1340px;margin:0 auto}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.4vw,50px);line-height:1.05}h2{font-size:24px;margin-bottom:6px}h3{font-size:20px;margin-bottom:8px}
+a{color:var(--accent)}
+.lede{max-width:70ch;color:var(--ink);font-size:17px;line-height:1.6;margin:14px 0 0}
+header .lede:first-of-type::first-letter{font:700 3.1em/0.8 "Libre Caslon Text",Georgia,serif;float:left;margin:7px 9px 0 0;color:var(--accent)}
+.caption{color:var(--soft);font-size:14px;margin:8px 0 0}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* header: two columns on wide screens; the index card fills the right half */
+.index-card{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--accent);padding:16px 18px;font-size:15px;margin-top:22px}
+.index-card h2{font-size:17px;margin:0 0 8px}
+.index-card ul{list-style:none;margin:0 0 12px;padding:0}
+.index-card li{border-top:1px solid var(--rule)}
+.index-card li:first-child{border-top:0}
+.linebtn{display:block;width:100%;text-align:left;background:none;border:0;color:var(--ink);padding:8px 0;cursor:pointer;min-height:44px}
+.linebtn b{font:700 15.5px/1.3 "Libre Caslon Text",Georgia,serif;color:var(--accent)}
+.linebtn span{display:block;color:var(--soft);font-size:13.5px}
+.linebtn:hover b{text-decoration:underline}
+.index-card .note{color:var(--soft);font-size:14px;margin:10px 0 0}
+.keylist{list-style:none;margin:0;padding:0;font-size:14px}
+.keylist li{margin:6px 0;border:0}
+@media (min-width:960px){
+ header.band{display:grid;grid-template-columns:minmax(0,62ch) minmax(260px,1fr);column-gap:56px;align-items:start}
+ header.band h1{grid-column:1/-1}
+ header.band .intro{grid-column:1}
+ .index-card{grid-column:2;grid-row:2;position:sticky;top:24px}
+}
+.chip{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;color:var(--on-chip);margin-right:6px;line-height:1.4}
+.chip.Proven{background:var(--proven)}.chip.Likely{background:var(--likely)}.chip.Weak{background:var(--weak)}
+</style>
+</head>
+<body>
+<div id="page">
+<header class="band">
+<h1>The Austin-Reed Family Heritage Archive</h1>
+<div class="intro">
+<p class="lede">This archive follows the Austin and Reed families back as far as the records go. It is being started; people are added as each one is proven.</p>
+</div>
+<aside class="index-card" aria-labelledby="ixh">
+ <h2 id="ixh">On this page</h2>
+ <ul>
+  <li><button class="linebtn" type="button" data-go="root"><b>Start here</b><span>Every line starts with this person.</span></button></li>
+ </ul>
+ <h2>How sure we are</h2>
+ <ul class="keylist">
+  <li><span class="chip Proven">Proven</span> an original record shows it</li>
+  <li><span class="chip Likely">Likely</span> the records point that way, nothing against it</li>
+  <li><span class="chip Weak">Weak</span> only a family tree or a guess</li>
+ </ul>
+</aside>
+</header>
+
+<main>
+<section class="band" id="explore" style="max-width:none;padding-top:8px">
+<h2>Explore the tree</h2>
+<p class="lede" style="margin-bottom:12px">Click a person to centre the tree on them. Their dates and records appear in the panel, and their story and every source open from there.</p>
+<div class="xsearch" role="search">
+ <label for="xq">Find a person</label>
+ <div class="xqbox"><input id="xq" type="search" placeholder="Type a name, a town or a year" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="xqres">
+ <ul id="xqres" role="listbox" aria-label="Matching people" hidden></ul></div>
+</div>
+<nav class="xjump" id="xjump" aria-label="Jump to a person"></nav>
+<div class="xwrap">
+  <div id="FamilyChart" class="f3 xchart"></div>
+  <aside class="xinfo" id="xinfo" aria-live="polite"></aside>
+</div>
+<p class="caption"><span class="hov">Hover a card to light the line back to the person in focus. Ctrl + scroll to zoom; once zoomed in, drag to look around.</span><span class="tch">Tap a person to centre the tree on them. Pinch to zoom; once zoomed in, drag to look around.</span></p>
+</section>
+</main>
+<style>
+.caption .tch{display:none}
+@media (hover:none){.caption .hov{display:none}.caption .tch{display:inline}}
+.xwrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:14px}
+.xchart{height:clamp(520px,72vh,820px);background:var(--desk);border:1px solid var(--rule);border-radius:6px;color:var(--ink);overflow:hidden;font-family:"Source Sans 3",system-ui,sans-serif;
+ --male-color:var(--male);--female-color:var(--female);--genderless-color:var(--line);--background-color:var(--desk);--text-color:var(--ink)}
+.xinfo{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:16px 18px;font-size:14.5px;line-height:1.5;max-height:clamp(520px,72vh,820px);overflow:auto}
+.xinfo h3{margin:0 0 2px;font-size:21px}.xinfo .rel{color:var(--soft);font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin:0 0 6px}
+.xinfo .d{font-weight:600;margin:0 0 10px}
+.xinfo ul{margin:6px 0 0;padding-left:1.1em}.xinfo li{margin:3px 0}
+.xinfo summary{cursor:pointer;font-weight:700;min-height:32px}
+.tag{display:inline-block;font-weight:700;font-size:12px;color:var(--on-accent);background:var(--accent);border-radius:999px;padding:2px 9px;margin:0 6px 8px 0}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pbtn{font-weight:700;font-size:14.5px;border:1.5px solid var(--accent);border-radius:999px;padding:9px 16px;min-height:44px;background:var(--card);color:var(--ink);cursor:pointer}
+.pbtn:hover{background:var(--accent);color:var(--on-accent)}
+/* person cards: paper slips with ink text, a coloured top rule for sex, no avatar */
+#FamilyChart .person-icon{display:none!important}
+#FamilyChart div.card-inner{background:var(--card)!important;color:var(--ink)!important;height:124px;overflow:hidden;
+ border:1px solid var(--line);border-top:4px solid var(--line);border-radius:3px;box-shadow:0 1px 2px rgb(0 0 0/.08)}
+#FamilyChart div.card-male div.card-inner{border-top-color:var(--male)}
+#FamilyChart div.card-female div.card-inner{border-top-color:var(--female)}
+#FamilyChart .card-label{justify-content:flex-start!important;padding:7px 10px 6px!important;width:100%}
+#FamilyChart .card-label>div{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.22;font-size:14px}
+#FamilyChart .card-label>div:first-child{font:700 15px/1.2 "Libre Caslon Text",Georgia,serif;margin-bottom:2px}
+#FamilyChart .card-label>div:nth-child(3){color:var(--soft);font-size:13px;margin-top:2px}
+#FamilyChart .card-main div.card-inner{box-shadow:0 0 0 2.5px var(--accent),0 2px 6px rgb(0 0 0/.15)}
+#FamilyChart div.card-inner.f3-path-to-main{outline:3px solid var(--accent);outline-offset:1px}
+#FamilyChart .card:focus{outline:none}
+#FamilyChart .card:focus-visible div.card-inner{outline:3px solid var(--ink);outline-offset:3px}
+#FamilyChart .card{cursor:pointer}
+#FamilyChart path.link{stroke:var(--line)!important;stroke-width:1.4}
+#FamilyChart path.link.f3-path-to-main{stroke:var(--accent)!important;stroke-width:3.5}
+/* search box: above the jump row */
+.xsearch{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 12px}
+.xsearch label{font-weight:700;font-size:15px}
+.xqbox{position:relative;flex:1 1 280px;max-width:520px}
+.xqbox input{width:100%;box-sizing:border-box;font:inherit;font-size:17px;padding:10px 14px;min-height:46px;border:1.5px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:8px;background:var(--card);color:var(--ink)}
+.xqbox input:focus{outline:3px solid var(--accent);outline-offset:1px}
+#xqres{position:absolute;z-index:30;left:0;right:0;top:calc(100% + 4px);margin:0;padding:4px;list-style:none;background:var(--card);border:1px solid var(--rule);border-radius:8px;box-shadow:0 6px 20px rgb(0 0 0/.18);max-height:min(60vh,420px);overflow:auto}
+#xqres li{padding:8px 10px;border-radius:6px;cursor:pointer;line-height:1.3}
+#xqres li[aria-selected=true],#xqres li:hover{background:color-mix(in srgb,var(--accent) 16%,var(--card))}
+#xqres li b{display:block;font-size:16px}
+#xqres li span{display:block;font-size:13.5px;color:var(--soft)}
+#xqres li.none{cursor:default;color:var(--soft)}
+/* jump row: grouped, above the canvas */
+.xjump{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}
+.xjump>*{flex:none}
+.xjump .jlab{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-left:6px}
+.xjump .jlab:first-child{margin-left:0}
+.xjump button{font-size:14px;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;white-space:nowrap}
+.xjump button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+@media(max-width:860px){
+ .xwrap{grid-template-columns:minmax(0,1fr)}
+ .xinfo{order:-1;max-height:none}
+ .xchart{height:62vh;min-height:420px}
+ .xjump{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+}
+</style>
+<style>
+.evdrawer{position:fixed;top:0;right:0;height:100dvh;width:var(--drawer-w);background:var(--paper);color:var(--ink);box-shadow:-12px 0 40px rgb(0 0 0/.28);
+ transform:translateX(105%);visibility:hidden;transition:transform .32s ease,visibility 0s linear .32s;z-index:50;display:flex;flex-direction:column}
+.evdrawer.open{transform:none;visibility:visible;transition:transform .32s ease}
+.evhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:14px 20px 0;border-bottom:1px solid var(--rule)}
+.evwho{grid-column:1;margin:4px 0 2px;font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--soft)}
+.evwho b{color:var(--ink)}
+.evhead h2{grid-column:1;font-size:clamp(19px,2vw,22px);line-height:1.2;margin:0}
+.evdates{grid-column:1;margin:4px 0 0;color:var(--soft);font-size:14px}
+.evx{grid-column:2;grid-row:1/span 3;align-self:start;font-size:22px;line-height:1;border:0;background:var(--card);color:var(--ink);border-radius:999px;width:44px;height:44px;cursor:pointer}
+.evtabs{grid-column:1/-1;display:flex;gap:4px;margin-top:8px}
+.evtabs button{font-weight:600;font-size:15px;border:0;background:none;color:var(--soft);padding:10px 12px;border-bottom:3px solid transparent;min-height:44px;cursor:pointer}
+.evtabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
+.evtabs button[hidden]{display:none}
+.evbody{overflow:auto;padding:6px 20px 40px;flex:1}
+.evsub{color:var(--soft);font-size:14px;margin:14px 0 4px}
+.ev{border-bottom:1px solid var(--rule);padding:16px 0}
+.ev h3{font-size:17px;margin:4px 0 4px;line-height:1.25}
+.ev .meta{color:var(--soft);font-size:13.5px;margin:0 0 6px}
+.ev p{margin:6px 0;font-size:14.5px}
+.ev blockquote{margin:8px 0;padding:6px 12px;border-left:3px solid var(--accent);font-style:italic;font-size:14.5px;background:var(--card)}
+.cite{font:12.5px/1.45 ui-monospace,Menlo,monospace;color:var(--soft);overflow-wrap:anywhere}
+.ev .acc{font-size:13.5px;font-weight:600}
+.lock{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--soft);color:var(--soft);border-radius:3px;padding:0 4px;margin-right:6px}
+.ev img{display:block;width:100%;max-height:420px;object-fit:contain;border-radius:4px;margin-top:8px;border:1px solid var(--rule);background:var(--desk)}
+.story p{font:17px/1.65 "Libre Caslon Text",Georgia,serif;margin:14px 0}
+.srcs{border-top:1px solid var(--rule);margin-top:22px;padding-top:12px}
+.srcs h3{font:700 12.5px/1.3 "Source Sans 3",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:0 0 6px}
+.srcs ol{margin:0;padding-left:1.4em;font-size:13.5px;color:var(--soft)}.srcs li{margin:3px 0}
+.srcs p{font-size:13.5px;color:var(--soft)}
+.evscrim{position:fixed;inset:0;background:rgb(0 0 0/.35);opacity:0;pointer-events:none;transition:opacity .3s;z-index:49}
+.evscrim.open{opacity:1;pointer-events:auto}
+@media (min-width:1100px){
+ :root{--drawer-w:min(560px,42vw)}
+ .evscrim{display:none}
+ .evdrawer{box-shadow:-1px 0 0 var(--rule),-8px 0 24px rgb(0 0 0/.08)}
+ body.drawer-open #page{margin-right:var(--drawer-w)}
+ body.drawer-open .xwrap{grid-template-columns:minmax(0,1fr)}
+ body.drawer-open .xinfo{display:none}
+}
+@media(max-width:600px){.evhead h2{font-size:19px}.evdates{display:none}.evwho{font-size:12px}}
+@media (prefers-reduced-motion:reduce){.evdrawer,.evscrim,#page{transition:none}}
+</style>
+<footer class="band" style="padding-top:0">
+<p class="lede" style="font-size:14px;color:var(--soft)"><b>How sure we are:</b> <b>Proven</b> means an original record shows it. <b>Likely</b> means the records point that way with nothing against it. <b>Weak</b> means only a family tree or a guess. Open any person's <b>Evidence</b> to see the records.</p>
+<p class="caption"><span id="nrec"></span>Updated 22 Dec 2026.</p>
+</footer>
+</div>
+<div class="evscrim" id="evscrim"></div>
+<aside class="evdrawer" id="evdrawer" role="dialog" aria-modal="true" aria-labelledby="evtitle" aria-hidden="true" inert>
+ <div class="evhead">
+  <p class="evwho" id="evwho"></p>
+  <h2 id="evtitle">Evidence</h2>
+  <p class="evdates" id="evdates"></p>
+  <button class="evx" id="evx" type="button" aria-label="Close">×</button>
+  <div class="evtabs" role="tablist" aria-label="Story or evidence">
+   <button type="button" role="tab" id="tabst" aria-controls="evbody">Story</button>
+   <button type="button" role="tab" id="tabev" aria-controls="evbody">Evidence</button>
+  </div>
+ </div>
+ <div class="evbody" id="evbody" role="tabpanel"></div>
+</aside>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/family-chart@0.9.0/dist/family-chart.min.js"></script>
+<script>
+{
+// id, first, last, gender, dates, status, records[], parents[], spouses[], route
+const ROUTE={A:'#2160b0',B:'#7a3fa6',C:'#18805a',D:'#b5541c',E:'#a8326e',F:'#0f7c8c',G:'#6b5d1a',H:'#1f6f3f',I:'#5a3e8a'};
+const people=[
+ ['root','(start person)','','M','','Start here: named after the interview',['No records yet'],[],[]],
+];
+const byId={}; const data=people.map(([id,f,l,g,dates,status,rec,parents,spouses,route])=>{
+ const o={id,data:{"first name":f,"last name":l,gender:g,dates,status,route:route||'',rec},rels:{parents:[...parents],spouses:[...spouses],children:[]}}; byId[id]=o; return o;});
+for(const o of data){for(const p of o.rels.parents){if(byId[p]&&!byId[p].rels.children.includes(o.id))byId[p].rels.children.push(o.id)}
+ for(const s of o.rels.spouses){if(byId[s]&&!byId[s].rels.spouses.includes(o.id))byId[s].rels.spouses.push(o.id)}}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nm=id=>byId[id].data["first name"]+' '+byId[id].data["last name"];
+// How each direct ancestor relates to the start person, from the parent links (closest path wins).
+const ROOT='root';
+const REL={}; {const q=[[ROOT,0]]; const seen={[ROOT]:0};
+ while(q.length){const [id,n]=q.shift(); for(const p of (byId[id]?byId[id].rels.parents:[])) if(byId[p]&&!(p in seen)){seen[p]=n+1; q.push([p,n+1]);}}
+ for(const [id,n] of Object.entries(seen)){ if(!n) continue; const m=byId[id].data.gender==='F';
+  const base=n===1?(m?'mother':'father'):(m?'grandmother':'grandfather');
+  const pre=n<=2?'':n===3?'great-':n===4?'great-great-':(n-2)+(['th','st','nd','rd'][(n-2)%10>3||[11,12,13].includes(n-2)?0:(n-2)%10]||'th')+' great-';
+  REL[id]=nm(ROOT).trim()+"'s "+pre+base; }}
+const relOf=id=>REL[id]||(id===ROOT?'Start here':'');
+const info=document.getElementById('xinfo');
+const wide=()=>matchMedia('(min-width:1100px)').matches;
+function show(id,opts={}){const o=byId[id]; if(!o)return; const d=o.data;
+ const ps=o.rels.parents.filter(p=>byId[p]).map(nm).join(' and ');
+ const rel=REL[id];
+ info.innerHTML=`${d.route?`<span class="tag">Route ${esc(d.route)}</span>`:''}<h3>${esc(nm(id))}</h3>`+(rel?`<p class="rel">${esc(rel)}</p>`:'')+
+  `<p class="d">${esc(d.dates||'Dates unknown')}</p>${d.status?`<p>${esc(d.status)}</p>`:''}`+
+  (ps?`<p><b>Parents:</b> ${esc(ps)}</p>`:'')+
+  `<details class="recs"${matchMedia('(max-width:860px)').matches?'':' open'}><summary>Records (${d.rec.length})</summary><ul>${d.rec.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></details>`+
+  `<div class="btnrow">${ST[id]?`<button class="pbtn" type="button" id="stopen">Read the story →</button>`:''}<button class="pbtn" type="button" id="evopen">Evidence${EV[id]?` (${EV[id].length})`:''} →</button></div>`;
+ current=id; document.getElementById('evopen').addEventListener('click',()=>openDrawer(id,'ev')); if(ST[id]) document.getElementById('stopen').addEventListener('click',()=>openDrawer(id,'story'));
+ jump.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===id)));
+ if(drawer.classList.contains('open')) render(id,mode==='story'&&ST[id]?'story':'ev');
+ if(!opts.noHash) setHash();
+ if(opts.reveal&&matchMedia('(max-width:860px)').matches&&info.getBoundingClientRect().top<0) info.scrollIntoView({block:'start',behavior:'smooth'});}
+let EV={}, ST={}, mode='ev', current=ROOT;
+const drawer=document.getElementById('evdrawer'), scrim=document.getElementById('evscrim'), evbody=document.getElementById('evbody'), page=document.getElementById('page');
+const tabst=document.getElementById('tabst'), tabev=document.getElementById('tabev');
+const ACC={free:'Open to anyone.',login:'Needs a free FamilySearch (or archive) account to view online. A saved copy is shown below.',offline:'Not online. Held at the archive named above.','tree-only':'Comes from family trees only. No record found yet.'};
+function head(id,title){const o=byId[id];
+ document.getElementById('evwho').innerHTML=`<b>${esc(nm(id))}</b>${relOf(id)?' · '+esc(relOf(id)):''}`;
+ document.getElementById('evtitle').textContent=title;
+ document.getElementById('evdates').textContent=o.data.dates||'';
+ tabst.hidden=!ST[id]; tabev.textContent='Evidence'+(EV[id]?` (${EV[id].length})`:'');
+ tabst.setAttribute('aria-selected',String(mode==='story')); tabev.setAttribute('aria-selected',String(mode==='ev'));
+ tabst.tabIndex=mode==='story'?0:-1; tabev.tabIndex=mode==='ev'?0:-1;}
+function render(id,m){ if(m==='story'&&ST[id]) renderStory(id); else renderEv(id); evbody.scrollTop=0; setHash(); }
+function renderStory(id){const t=ST[id]; mode='story'; head(id,t.title||('The story of '+nm(id)));
+ evbody.innerHTML=`<div class="story">${t.paras.map(x=>`<p>${esc(x)}</p>`).join('')}</div>`+
+  `<div class="srcs"><p>Told from the records. Every sentence traces to a source; the Evidence tab shows each one.</p>`+
+  (t.sources&&t.sources.length?`<h3>Sources</h3><ol>${t.sources.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`:'')+
+  `<div class="btnrow"><button class="pbtn" type="button" id="st2ev">Evidence${EV[id]?` (${EV[id].length})`:''} →</button></div></div>`;
+ document.getElementById('st2ev').addEventListener('click',()=>{render(id,'ev'); tabev.focus();});}
+function renderEv(id){mode='ev'; const list=(EV[id]||[]).slice().sort((a,b)=>String(a.date||'9999').localeCompare(String(b.date||'9999')));
+ head(id,'Evidence');
+ evbody.innerHTML=(list.length?`<p class="evsub">${list.length} record${list.length>1?'s':''}, oldest first. <span class="chip Proven">Proven</span><span class="chip Likely">Likely</span><span class="chip Weak">Weak</span> say how sure we are.</p>`:'')+
+  (list.length?list.map(e=>`<article class="ev">${e.confidence?`<span class="chip ${esc(e.confidence)}">${esc(e.confidence)}</span>`:''}<h3>${esc(e.title)}</h3>`+
+  `<p class="meta">${esc([e.date,e.repository].filter(Boolean).join(' · '))}</p>${e.claim?`<p>${esc(e.claim)}</p>`:''}`+
+  (e.transcript?`<blockquote>${esc(e.transcript)}</blockquote>`:'')+
+  (e.citation?`<p class="cite">${esc(e.citation)}</p>`:'')+
+  `<p class="acc">${e.access==='login'?'<span class="lock">Login</span>':''}${esc(e.access==='offline'&&e.image?'Not online. A photo of the original is shown below.':e.access==='login'&&!e.image?'Needs a free FamilySearch (or archive) account to view online. No saved copy yet.':(ACC[e.access]||''))}${e.url?` <a href="${esc(e.url)}" target="_blank" rel="noopener">Open the source ↗</a>`:''}</p>`+
+  (e.image?`<a href="${esc(e.image)}" target="_blank" rel="noopener" title="Open the saved copy full size"><img loading="lazy" src="${esc(e.image)}" alt="Saved image: ${esc(e.title)}"></a>`:'')+
+  `</article>`).join(''):'<p class="evsub">No records are attached to this person yet.</p>');}
+let lastFocus=null;
+function openDrawer(id,m){ if(!drawer.classList.contains('open')) lastFocus=document.activeElement;
+ render(id,m); drawer.inert=false; drawer.classList.add('open'); drawer.setAttribute('aria-hidden','false');
+ if(wide()){ drawer.setAttribute('aria-modal','false'); document.body.classList.add('drawer-open'); refitSoon(); }
+ else { drawer.setAttribute('aria-modal','true'); scrim.classList.add('open'); page.inert=true; }
+ document.getElementById('evx').focus(); setHash();}
+function closeEv(){ drawer.classList.remove('open'); scrim.classList.remove('open'); drawer.setAttribute('aria-hidden','true'); drawer.inert=true; page.inert=false;
+ if(document.body.classList.contains('drawer-open')){ document.body.classList.remove('drawer-open'); refitSoon(); }
+ setHash(); if(lastFocus&&lastFocus.isConnected&&lastFocus.focus) lastFocus.focus(); else focusCard(current);}
+document.getElementById('evx').addEventListener('click',closeEv); scrim.addEventListener('click',closeEv);
+tabst.addEventListener('click',()=>render(current,'story')); tabev.addEventListener('click',()=>render(current,'ev'));
+document.querySelector('.evtabs').addEventListener('keydown',e=>{ if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight') return; if(tabst.hidden) return;
+ const to=mode==='story'?'ev':'story'; render(current,to); (to==='story'?tabst:tabev).focus(); });
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer.classList.contains('open'))closeEv();});
+// Links: #p=<id>, or #p=<id>/story, #p=<id>/evidence when the drawer is open.
+let hashLock=false;
+function setHash(){ if(hashLock) return; const h='#p='+current+(drawer.classList.contains('open')?'/'+(mode==='story'?'story':'evidence'):'');
+ if(location.hash!==h){ const samePerson=(location.hash.match(/^#p=([^/]+)/)||[])[1]===current; history[samePerson||!location.hash?'replaceState':'pushState'](null,'',h);} }
+function readHash(){ const m=location.hash.match(/^#p=([^/]+)(?:\/(story|evidence))?$/); return m&&byId[m[1]]?{id:m[1],m:m[2]}:null; }
+function applyHash(){ const h=readHash(); if(!h) return; hashLock=true;
+ if(h.id!==current) focus(h.id,{noHash:true});
+ if(h.m) openDrawer(h.id,h.m==='story'?'story':'ev'); else if(drawer.classList.contains('open')) closeEv();
+ hashLock=false; }
+addEventListener('popstate',applyHash);
+let loaded=0;
+const afterLoad=()=>{ if(++loaded<2) return; show(current,{noHash:true}); const h=readHash(); if(h) applyHash();
+ const n=Object.values(EV).reduce((a,l)=>a+l.length,0); if(n) document.getElementById('nrec').textContent=n+' records · '; };
+fetch('evidence.json').then(r=>r.ok?r.json():{}).then(j=>{EV=j||{};}).catch(()=>{}).finally(afterLoad);
+fetch('stories.json').then(r=>r.ok?r.json():{}).then(j=>{ST=j||{};}).catch(()=>{}).finally(afterLoad);
+const jump=document.getElementById('xjump');
+let chart=null;
+function focus(id,opts={}){ if(!chart)return; chart.updateMainId(id); chart.updateTree({}); show(id,opts); }
+[['People'],['root','Start here']].forEach(([id,label])=>{
+ if(!label){ const s=document.createElement('span'); s.className='jlab'; s.textContent=id; jump.appendChild(s); return; }
+ if(!byId[id]) return;
+ const b=document.createElement('button'); b.type='button'; b.textContent=label; b.dataset.id=id; b.setAttribute('aria-pressed','false'); b.addEventListener('click',()=>focus(id)); jump.appendChild(b);});
+// Search: every word typed must appear in the person's name, dates, role or records; name matches rank first.
+(()=>{ const q=document.getElementById('xq'), res=document.getElementById('xqres');
+ const norm=t=>String(t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+ const IDX=data.map(o=>{const d=o.data; const name=norm(nm(o.id));
+  const alt=norm(o.rels.spouses.filter(x=>byId[x]).map(x=>byId[x].data["last name"]).join(' ')); // married surnames
+  return {id:o.id,name,alt,toks:(name+' '+alt).split(/[^a-z0-9]+/).filter(Boolean),rest:norm([d.dates,d.status,(d.rec||[]).join(' ')].join(' '))};});
+ // close spellings: one letter off for words of 4+ letters, two off for 7+
+ const near=(a,b)=>{const k=a.length>=7?2:a.length>=4?1:0; if(!k||Math.abs(a.length-b.length)>k) return false;
+  let prev=[...Array(b.length+1).keys()]; for(let i=1;i<=a.length;i++){const cur=[i]; let lo=i;
+   for(let j=1;j<=b.length;j++){cur[j]=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1)); lo=Math.min(lo,cur[j]);}
+   if(lo>k) return false; prev=cur;} return prev[b.length]<=k;};
+ let hits=[], sel=-1;
+ const close=()=>{res.hidden=true; q.setAttribute('aria-expanded','false'); q.removeAttribute('aria-activedescendant'); sel=-1;};
+ const mark=i=>{sel=i; [...res.children].forEach((li,k)=>li.setAttribute('aria-selected',String(k===i)));
+  if(i>=0){q.setAttribute('aria-activedescendant','xq'+i); res.children[i].scrollIntoView({block:'nearest'});} else q.removeAttribute('aria-activedescendant');};
+ const pick=id=>{ close(); q.value=''; focus(id,{reveal:true}); };
+ function run(){ const words=norm(q.value).split(/[\s,]+/).filter(Boolean); if(!words.length){close(); return;}
+  hits=IDX.map(x=>{ let sc=0; for(const w of words){ if(x.name.includes(w)) sc+=x.toks.some(p=>p.startsWith(w))?3:2; else if(x.alt.includes(w)) sc+=1.5; else if(x.rest.includes(w)) sc+=1; else if(x.name.split(/[^a-z0-9]+/).some(t=>near(w,t))) sc+=1.4; else if(x.alt.split(' ').some(t=>near(w,t))) sc+=1; else return null; } return {id:x.id,sc}; })
+   .filter(Boolean).sort((a,b)=>b.sc-a.sc||nm(a.id).localeCompare(nm(b.id))).slice(0,15);
+  res.innerHTML=hits.length?hits.map((h,i)=>{const d=byId[h.id].data; const sub=[d.dates,REL[h.id]||d.status].filter(Boolean).join(' · ');
+   return `<li id="xq${i}" role="option" aria-selected="false" data-id="${esc(h.id)}"><b>${esc(nm(h.id))}</b>${sub?`<span>${esc(sub)}</span>`:''}</li>`;}).join('')
+   :'<li class="none" role="option" aria-disabled="true">No one on the tree matches that yet.</li>';
+  res.hidden=false; q.setAttribute('aria-expanded','true'); mark(hits.length?0:-1); }
+ q.addEventListener('input',run); q.addEventListener('focus',()=>{ if(q.value.trim()) run(); });
+ q.addEventListener('keydown',e=>{ if(res.hidden&&e.key!=='Escape') { if(e.key==='ArrowDown') run(); else return; }
+  if(e.key==='ArrowDown'){e.preventDefault(); if(hits.length) mark((sel+1)%hits.length);}
+  else if(e.key==='ArrowUp'){e.preventDefault(); if(hits.length) mark((sel-1+hits.length)%hits.length);}
+  else if(e.key==='Enter'){e.preventDefault(); if(sel>=0&&hits[sel]) pick(hits[sel].id);}
+  else if(e.key==='Escape'){ if(!res.hidden){e.preventDefault(); e.stopPropagation(); close();} else q.value=''; } });
+ res.addEventListener('mousedown',e=>e.preventDefault());
+ res.addEventListener('click',e=>{const li=e.target.closest('li[data-id]'); if(li) pick(li.dataset.id);});
+ q.addEventListener('blur',()=>setTimeout(close,120));
+})();
+document.querySelectorAll('.linebtn').forEach(b=>b.addEventListener('click',()=>{ focus(b.dataset.go); document.getElementById('explore').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}); }));
+// Cards as keyboard buttons: Tab reaches each person, Enter or Space centres the tree on them.
+function focusCard(id){ const c=document.querySelector(`#FamilyChart .card[data-id="${CSS.escape(id)}"]`); if(c) c.focus({preventScroll:true}); }
+function wireCards(){ document.querySelectorAll('#FamilyChart .card').forEach(c=>{ if(c.dataset.kb) { c.setAttribute('aria-label',label(c)); return; }
+ c.dataset.kb='1'; c.tabIndex=0; c.setAttribute('role','button'); c.setAttribute('aria-label',label(c));
+ c.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); const id=c.dataset.id; c.click(); [60,400,1000].forEach(ms=>setTimeout(()=>{ if(!document.activeElement||!document.activeElement.closest('#FamilyChart')) focusCard(id); },ms)); } }); }); }
+const label=c=>{ const id=c.dataset.id; const o=byId[id]; return o?nm(id)+(o.data.dates?', '+o.data.dates:'')+(REL[id]?', '+REL[id]:''):c.textContent.replace(/\s+/g,' ').trim(); };
+let refitSoon=()=>{};
+try{
+ if(!window.f3||!window.d3) throw new Error('libraries not loaded');
+ const small=matchMedia('(max-width:600px)').matches;
+ chart=f3.createChart('#FamilyChart',data).setTransitionTime(900).setCardXSpacing(260).setCardYSpacing(150).setShowSiblingsOfMain(true).setAncestryDepth(small?1:3).setProgenyDepth(small?1:2).setSingleParentEmptyCard(false);
+ const card=chart.setCardHtml().setCardDisplay([["first name","last name"],["dates"],["status"]]).setMiniTree(true).setOnHoverPathToMain();
+ card.setOnCardClick((e,d)=>{ show(d.data.id,{reveal:true}); card.onCardClickDefault(e,d); if(window.__refit) window.__refit(); });
+ chart.updateMainId(ROOT); chart.updateTree({initial:true}); show(ROOT,{noHash:true});
+ let wt=0; new MutationObserver(()=>{ clearTimeout(wt); wt=setTimeout(wireCards,60); }).observe(document.querySelector('#FamilyChart'),{childList:true,subtree:true});
+ wireCards();
+ refitSoon=()=>setTimeout(()=>chart.updateTree({tree_position:'fit'}),360);
+ // Lock the frame: the tree re-fits itself on every click. Zoom only by pinch / Ctrl+scroll; drag only while zoomed in.
+ const canvas=document.querySelector('#FamilyChart #f3Canvas'); const zoom=canvas&&canvas.__zoomObj;
+ if(zoom){
+  let fit=d3.zoomTransform(canvas);
+  const zoomedIn=()=>d3.zoomTransform(canvas).k>fit.k*1.03;
+  const setTouch=()=>{canvas.style.touchAction=zoomedIn()?'none':'pan-y';};
+  const MINK=small?0.78:0.52; let prog=false;
+  const closeIn=()=>{ if(!(fit.k<MINK)) return; const m=document.querySelector('#FamilyChart .card-main'); const cc=m&&m.closest('.card_cont'); if(!cc) return;
+   const g=(cc.style.transform.match(/translate\(([-\d.]+)px,\s*([-\d.]+)px\)/)||[]); const x=+g[1]||0, y=+g[2]||0; const r=canvas.getBoundingClientRect();
+   prog=true; d3.select(canvas).transition().duration(400).call(zoom.transform,d3.zoomIdentity.translate(r.width/2-x*MINK,r.height/2-y*MINK).scale(MINK)); };
+  const refit=()=>setTimeout(()=>{fit=d3.zoomTransform(canvas); setTouch(); closeIn();},1200);
+  let user=false;
+  zoom.filter(e=>{ const ok=(()=>{
+   if(e.type==='dblclick') return false;
+   if(e.type==='wheel') return e.ctrlKey;
+   if(e.type==='touchstart'||e.type==='touchmove') return (e.touches&&e.touches.length>=2)||zoomedIn();
+   if(e.type==='mousedown') return zoomedIn()&&!e.button;
+   return true; })(); if(ok) user=true; return ok; });
+  zoom.scaleExtent([0.05,3]);
+  zoom.on('end.lock',(e)=>{ if(prog){ prog=false; setTouch(); return; } if(!user){ fit=d3.zoomTransform(canvas); setTouch(); return; } user=false; if(d3.zoomTransform(canvas).k<=fit.k*1.03){ d3.select(canvas).transition().duration(250).call(zoom.transform,fit); } setTouch(); });
+  const _up=chart.updateTree.bind(chart); chart.updateTree=(o)=>{const r=_up(o); refit(); return r;};
+  refit(); window.__refit=refit;
+  addEventListener('resize',()=>{ chart.updateTree({tree_position:'fit'}); });
+ }
+}catch(err){ document.getElementById('FamilyChart').innerHTML='<p style="padding:20px">The interactive tree could not load here ('+esc(err.message)+').</p>'; show(ROOT,{noHash:true}); }
+}
+</script>
+</body>
+</html>
