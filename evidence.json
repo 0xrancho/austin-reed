@@ -239,6 +239,30 @@
    "image": "evidence/w2-j-arthur-line-illinoisdemocracy-1935-p227-austin-violet-arthur.jpg",
    "transcript": "Violet Mae Arthur, a daughter of Charles C. Arthur, of Ramsey, Illinois",
    "confidence": "Proven"
+  },
+  {
+   "claim": "Howard Benjamin Austin poems, 1936-1961: about 100 items in 4 folders, including World War I papers, work information and obituaries.",
+   "title": "Howard Benjamin Austin poems, MS-SC2561",
+   "date": "1936-1961",
+   "repository": "Abraham Lincoln Presidential Library, Springfield",
+   "citation": "ArchivesSpace resource 3456; Box 207; capture: w3-a-alplm-archivesspace-2026-12-23-austin-collections.md",
+   "url": "https://illinois.as.atlas-sys.com/repositories/2/resources/3456",
+   "access": "free (public catalog)",
+   "image": "",
+   "transcript": "Mostly poems for Christmas, family and other events, and poetic reminiscences. Also a few prose tales, copies of several letters, World War I papers, work information, and obituaries.",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Selected Poems by Howard B. Austin, Springfield: Williamson Press, 1955, 94 p.",
+   "title": "Selected poems (catalog record)",
+   "date": "1955",
+   "repository": "Abraham Lincoln Presidential Library, Springfield",
+   "citation": "Primo record alma99251703505817; OCLC 124507300; call no. YP896 A9359s; capture: w3-a-alplm-catalog-1955-howard-austin-selected-poems-YP896-A9359s.json",
+   "url": "https://i-share-alp.primo.exlibrisgroup.com/discovery/search?vid=01CARLI_ALP:CARLI_ALP&lang=en",
+   "access": "free (public catalog)",
+   "image": "",
+   "transcript": "Selected poems / by Howard B. Austin. Springfield, Ill : Williamson Press, 1955. 94 p. ; 16 cm.",
+   "confidence": "Proven"
   }
  ],
  "violet": [
@@ -1694,6 +1718,18 @@
    "access": "free (FamilySearch sign-in)",
    "image": "evidence/fs-7-illinois-1921-benjamin-franklin-austin-death-cert.jpg",
    "transcript": "Benjamin Franklin Austin ... Nov 26 1839 ... Retired Farmer ... Blue Mound Illinois ... William Austin ... Va. ... Eleanor Warnick",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Obituary: born 26 Nov 1839 on the old homestead about eight miles southwest of Decatur; married Julia A. Biggs 15 Feb 1877; children Walter, Harry, Mrs. E. H. Kater, Mrs. George B. Muirhead, Howard, Mrs. Emmons Overmier and Winnie, who died in infancy; justice of the peace 30 years in Mosquito township; personally acquainted with Lincoln and Douglas; his uncle B. R. Austin surveyed the original town of Decatur.",
+   "title": "\"B. F. Austin Dies Monday; Funeral Today\", Decatur Herald",
+   "date": "11 Oct 1921",
+   "repository": "Decatur Public Library, Local History Room",
+   "citation": "p. 7; scan sent by the library 23 Dec 2026",
+   "url": "",
+   "access": "library copy",
+   "image": "evidence/w3-d-decatur-herald-1921-10-11-p7-bf-austin-obituary.jpg",
+   "transcript": "B. R. Austin surveyed the original town of Decatur",
    "confidence": "Proven"
   }
  ],
@@ -3243,6 +3279,18 @@
    "image": "",
    "transcript": "",
    "confidence": "Likely"
+  },
+  {
+   "claim": "A Warnick family genealogy by Jessie Warnick Jewett and Dorothy Jewett Hull, with a later reissue carrying additions by Dean T. Austin, is held at the ALPLM.",
+   "title": "Warnick genealogy: the William Warnick branch of the James Warnick family (catalog record)",
+   "date": "1959; 1977; c.2015",
+   "repository": "Abraham Lincoln Presidential Library, Springfield",
+   "citation": "Primo; call no. EZG W2855j 1959 (1977) and (2015); OCLC 13243512, 1314134069; capture: w3-a-alplm-catalog-1959-1977-jewett-warnick-genealogy-EZG-W2855j.json",
+   "url": "https://i-share-alp.primo.exlibrisgroup.com/discovery/search?vid=01CARLI_ALP:CARLI_ALP&lang=en",
+   "access": "free (public catalog)",
+   "image": "",
+   "transcript": "Subjects: Warnick, James, approximately 1741-1804 -- Family; Warnick, William, 1784-1855 -- Family",
+   "confidence": "Proven"
   }
  ],
  "nancy": [
@@ -3861,6 +3909,18 @@
    "image": "",
    "transcript": "Parents Elner Warniek, William A. Austin; Spouses Bell Austin",
    "confidence": "Likely"
+  },
+  {
+   "claim": "Obituary: Thomas J. Austin, 72, of Maroa, born eight miles west of Decatur 5 Nov 1853; taught five years, then farmed; just retired as president of the county Sunday school association; elder of the Maroa Presbyterian church; elected Maroa township assessor that spring; married Belle Matthews of Boody 28 Feb 1879; survived by brother Louis and half-brothers James, Sam and Wallace; buried Brown cemetery.",
+   "title": "\"T. J. Austin, 72, of Maroa, Dies\", Decatur Herald",
+   "date": "27 Oct 1926",
+   "repository": "Decatur Public Library, Local History Room",
+   "citation": "p. 28; scan sent by the library 23 Dec 2026",
+   "url": "",
+   "access": "library copy",
+   "image": "evidence/w3-d-decatur-herald-1926-10-27-p28-tj-austin-obituary.jpg",
+   "transcript": "Feb. 28, 1879 he was married to Belle Matthews of Boody",
+   "confidence": "Proven"
   }
  ],
  "walter": [
@@ -4627,6 +4687,18 @@
    "image": "",
    "transcript": "",
    "confidence": "Proven"
+  },
+  {
+   "claim": "The ALPLM book catalog lists The Austins in Macon County by Ralph Thomason, Florence Scott White and J. B. Austin, Historical Committee of the Austin Reunion, 11 leaves, 28 cm, undated, call number EZG A935t, available.",
+   "title": "The Austins in Macon County (catalog record)",
+   "date": "19--?",
+   "repository": "Abraham Lincoln Presidential Library, Springfield",
+   "citation": "Primo record alma99101033505817; OCLC 60804040; General Collection (non-circulating); capture: w3-a-alplm-catalog-19xx-austins-in-macon-county-EZG-A935t.json",
+   "url": "https://i-share-alp.primo.exlibrisgroup.com/discovery/search?vid=01CARLI_ALP:CARLI_ALP&lang=en",
+   "access": "free (public catalog)",
+   "image": "",
+   "transcript": "Ralph Thomason, Florence Scott White, and J.B. Austin | S.l. : Historical Committee of the Austin Reunion | 11 leaves ; 28 cm.",
+   "confidence": "Proven"
   }
  ],
  "br_nancy": [
@@ -4709,6 +4781,20 @@
    "image": "",
    "transcript": "Parents Joseph Austin; Spouses Henry Bough",
    "confidence": "Likely"
+  }
+ ],
+ "c_ellen_kasson_1851": [
+  {
+   "claim": "Ellen Claora Kasson Austin's 1928 memoir, 64 pages, of her life up to her marriage in June 1870.",
+   "title": "Ellen Claora Kasson Austin memoir, MS-SC2732",
+   "date": "1928",
+   "repository": "Abraham Lincoln Presidential Library, Springfield",
+   "citation": "ArchivesSpace resource 3627; Box 217; capture: w3-a-alplm-archivesspace-2026-12-23-austin-collections.md",
+   "url": "https://illinois.as.atlas-sys.com/repositories/2/resources/3627",
+   "access": "free (public catalog)",
+   "image": "",
+   "transcript": "born near Monroe, Wisconsin, grew up there and in Topeka, Kansas doing hard farm and house work. She married William C. Austin on June 2, 1870.",
+   "confidence": "Proven"
   }
  ]
 }

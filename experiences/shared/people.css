@@ -1,0 +1,788 @@
+.people-scene {
+  --people-brass: var(--accent, #e2bc79);
+  --people-river: #8ebdb5;
+  --people-paper: var(--ink, #f4ebdd);
+  --people-wash: var(--muted, #babeb3);
+  --people-shade: var(--bg, #142329);
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  min-height: var(--scene-min-height, calc(100svh - 117px));
+  padding: clamp(2.7rem, 6.3vh, 5.2rem) 4.5vw clamp(2.3rem, 4.8vh, 4rem) 6vw;
+  display: grid;
+  grid-template-columns: minmax(0, .92fr) minmax(0, 1.75fr);
+  align-items: center;
+  column-gap: clamp(2rem, 4.2vw, 5.5rem);
+  color: var(--people-paper);
+  background:
+    radial-gradient(ellipse at 71% 41%, #244044 0, #1c3337 25%, transparent 64%),
+    var(--people-shade);
+}
+
+.people-scene::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: url("grain.svg") repeat;
+  opacity: .18;
+  mix-blend-mode: soft-light;
+  pointer-events: none;
+}
+
+.people-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.people-topo,
+.people-survey-marks {
+  fill: none;
+  stroke: var(--people-brass);
+  stroke-width: .8;
+  opacity: .12;
+}
+
+.people-survey-marks {
+  opacity: .2;
+}
+
+.people-reading,
+.people-kin-graphic,
+.people-legacy-graphic {
+  min-width: 0;
+}
+
+.people-kicker {
+  margin: 0 0 .85rem;
+  color: var(--people-brass);
+  font: 700 .875rem/1.55 var(--sans, sans-serif);
+  letter-spacing: .125em;
+  text-transform: uppercase;
+}
+
+.people-reading h1 {
+  margin: 0;
+  font: 500 clamp(3.5rem, 5.3vw, 6rem)/.9 var(--serif, Georgia, serif);
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+
+.people-reading h1 em {
+  color: var(--people-brass);
+  font-weight: 500;
+}
+
+.people-intro {
+  max-width: 38ch;
+  margin: 1.35rem 0 0;
+  color: var(--people-paper);
+  font: 400 clamp(1rem, 1.32vw, 1.1875rem)/1.57 var(--sans, sans-serif);
+}
+
+.people-actions,
+.people-small-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .2rem 1rem;
+}
+
+.people-actions {
+  margin-top: 1.2rem;
+}
+
+.people-primary,
+.people-text-action,
+.people-name-action,
+.people-stop {
+  font-family: var(--sans, sans-serif);
+  cursor: pointer;
+}
+
+.people-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 45px;
+  padding: .65rem .95rem;
+  border: 1px solid var(--people-brass);
+  border-radius: 3px;
+  background: var(--people-brass);
+  color: #142329;
+  font-size: .9375rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.people-primary:hover {
+  background: #edce98;
+}
+
+.people-text-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 39px;
+  padding: .4rem 0;
+  border: 0;
+  background: transparent;
+  color: var(--people-brass);
+  font-size: .9375rem;
+  line-height: 1.35;
+  text-align: start;
+  text-decoration: underline;
+  text-decoration-color: #e2bc797d;
+  text-underline-offset: .25em;
+}
+
+.people-text-action:hover,
+.people-households a:hover {
+  color: var(--people-paper);
+  text-decoration-color: currentColor;
+}
+
+.people-replay {
+  margin-top: .25rem;
+}
+
+.people-findings {
+  margin-top: .8rem;
+  padding: .15rem 0 .15rem .8rem;
+  border-left: 1px solid var(--people-brass);
+  font: 400 .9375rem/1.45 var(--sans, sans-serif);
+}
+
+.people-findings strong {
+  display: block;
+  margin-bottom: .25rem;
+  font: 600 1.65rem/1.05 var(--serif, Georgia, serif);
+  color: var(--people-brass);
+}
+
+.people-findings p,
+.people-focus p {
+  margin: 0;
+  color: var(--people-wash);
+}
+
+.people-focus {
+  max-width: 37ch;
+  margin: 1.4rem 0 0;
+  padding-top: .9rem;
+  border-top: 1px solid var(--line);
+}
+
+.people-focus h2 {
+  margin: 0 0 .25rem;
+  color: var(--people-paper);
+  font: 600 1.55rem/1.06 var(--serif, Georgia, serif);
+}
+
+.people-focus p {
+  font: 400 .9375rem/1.48 var(--sans, sans-serif);
+}
+
+.people-diagram-label {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .4rem 1rem;
+  margin-inline: 2%;
+  padding-bottom: .8rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--people-wash);
+  font: 400 .875rem/1.35 var(--sans, sans-serif);
+}
+
+.people-diagram-label span:first-child {
+  color: var(--people-brass);
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+.people-weave {
+  position: relative;
+  width: 100%;
+  height: clamp(365px, 49svh, 525px);
+}
+
+.people-weave-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.people-weave-lines path,
+.people-thread path,
+.people-plate-frame path {
+  vector-effect: non-scaling-stroke;
+}
+
+.people-river-shade {
+  stroke: #456969;
+  stroke-width: 10;
+  opacity: .16;
+}
+
+.people-river {
+  stroke: #729999;
+  stroke-width: 1.15;
+  opacity: .46;
+}
+
+.people-river-contour {
+  stroke: #729999;
+  stroke-width: .75;
+  opacity: .24;
+}
+
+.people-weave-shared {
+  stroke: var(--people-brass);
+  stroke-width: .85;
+  opacity: .28;
+}
+
+.people-father-path,
+.people-mother-path {
+  stroke-width: 1.55;
+  stroke-linecap: round;
+  opacity: .34;
+  transition: opacity .25s ease;
+}
+
+.people-father-path {
+  color: var(--people-brass);
+  stroke: currentColor;
+}
+
+.people-mother-path {
+  color: var(--people-river);
+  stroke: currentColor;
+}
+
+.people-father-path path:last-child,
+.people-mother-path path:last-child {
+  fill: currentColor;
+  stroke-width: .75;
+}
+
+.people-thread-halo {
+  stroke-width: 6;
+  opacity: .13;
+}
+
+.people-fathers-on .people-father-path,
+.people-mothers-on .people-mother-path {
+  opacity: 1;
+}
+
+.people-name {
+  position: absolute;
+  z-index: 1;
+  width: 32%;
+  min-width: 0;
+  transform: translate(-50%, -100%);
+  text-align: center;
+}
+
+.people-name-left {
+  left: 20.2%;
+}
+
+.people-name-right {
+  left: 79.8%;
+}
+
+.people-name-father {
+  top: 25.7%;
+}
+
+.people-name-mother {
+  top: 51.5%;
+}
+
+.people-name-son {
+  top: 80%;
+  transform: translateX(-50%);
+}
+
+.people-name-action {
+  min-height: 32px;
+  padding: .1em .2em;
+  border: 0;
+  background: transparent;
+  color: var(--people-paper);
+  font: 600 clamp(1.23rem, 2.15vw, 2.15rem)/.93 var(--serif, Georgia, serif);
+  text-wrap: balance;
+  text-underline-offset: .15em;
+}
+
+.people-name-action:hover,
+.people-name-selected .people-name-action {
+  color: var(--people-brass);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+.people-name-son .people-name-action {
+  font-size: clamp(1.35rem, 2.4vw, 2.42rem);
+}
+
+.people-name span {
+  display: block;
+  margin-top: .22rem;
+  color: var(--people-wash);
+  font: 400 .875rem/1.2 var(--sans, sans-serif);
+}
+
+.people-bridge {
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  transform: translate(-50%, -100%);
+  color: var(--people-wash);
+  font: 700 .875rem/1.15 var(--sans, sans-serif);
+  letter-spacing: .115em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.people-bridge-fathers {
+  top: 24.5%;
+}
+
+.people-bridge-mothers {
+  top: 53.4%;
+}
+
+.people-fathers-on .people-bridge-fathers {
+  color: var(--people-brass);
+}
+
+.people-mothers-on .people-bridge-mothers {
+  color: var(--people-river);
+}
+
+.people-households {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem 2.6rem;
+  margin-inline: 2%;
+}
+
+.people-households details {
+  width: 50%;
+  padding: .68rem 0 .1rem;
+  border-top: 1px solid var(--line);
+  color: var(--people-wash);
+  font: 400 .9375rem/1.5 var(--sans, sans-serif);
+}
+
+.people-households summary {
+  display: block;
+  width: fit-content;
+  cursor: pointer;
+  list-style: none;
+  color: var(--people-brass);
+  text-decoration: underline;
+  text-decoration-color: #e2bc797d;
+  text-underline-offset: .24em;
+}
+
+.people-households summary::-webkit-details-marker {
+  display: none;
+}
+
+.people-households summary:hover {
+  color: var(--people-paper);
+}
+
+.people-households summary:focus-visible {
+  outline: 2px solid var(--people-brass);
+  outline-offset: 4px;
+}
+
+.people-households details p {
+  margin: .55rem 0 .35rem;
+}
+
+.people-households details a {
+  display: inline-block;
+  margin: .2rem 0;
+}
+
+.people-child-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .1rem .7rem;
+  margin: .6rem 0 .4rem;
+  padding: 0;
+  list-style: none;
+}
+
+.people-child-list button {
+  min-height: 29px;
+  color: var(--people-paper);
+}
+
+.people-legacy-actions {
+  margin-top: .6rem;
+}
+
+.people-legacy-plate {
+  margin: 0;
+  text-align: center;
+}
+
+.people-plate {
+  display: block;
+  width: min(100%, 55rem);
+  max-height: min(49svh, 580px);
+  height: auto;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+.people-plate-frame {
+  fill: none;
+  stroke: var(--people-brass);
+  stroke-width: .75;
+  opacity: .38;
+}
+
+.people-plate-strokes {
+  fill: none;
+  stroke: var(--people-brass);
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.people-plate-faint {
+  opacity: .45;
+  stroke-width: 1;
+}
+
+.people-plate-detail {
+  stroke-width: 1;
+  opacity: .64;
+}
+
+.people-plate-green {
+  stroke: var(--people-river);
+  stroke-width: 1.3;
+}
+
+.people-plate-depth {
+  fill: #203638;
+}
+
+.people-hatch-fill {
+  fill: url("#people-hatch");
+}
+
+.people-legacy-plate figcaption {
+  margin-top: .1rem;
+  color: var(--people-wash);
+  font: 400 .875rem/1.35 var(--sans, sans-serif);
+}
+
+.people-work-thread {
+  position: relative;
+  margin-top: 1.55rem;
+}
+
+.people-thread {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 106px;
+  overflow: visible;
+  fill: none;
+  stroke: #729999;
+  stroke-width: 1.3;
+  pointer-events: none;
+}
+
+.people-thread-shadow {
+  stroke-width: 6;
+  opacity: .15;
+}
+
+.people-thread-small {
+  display: none;
+}
+
+.people-work-thread ol {
+  position: relative;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  gap: .1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.people-work-thread li {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.people-stop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .16rem;
+  width: 100%;
+  min-height: 70px;
+  padding: .8rem .15rem 0;
+  border: 0;
+  background: transparent;
+  color: var(--people-paper);
+  font-size: .875rem;
+  font-weight: 700;
+  line-height: 1.23;
+  text-align: center;
+}
+
+.people-stop-mark {
+  width: .52rem;
+  height: .52rem;
+  margin: .46rem 0 .58rem;
+  transform: rotate(45deg);
+  border: 1px solid var(--people-river);
+  background: var(--people-shade);
+}
+
+.people-stop-date {
+  display: block;
+  color: var(--people-wash);
+  font-weight: 400;
+}
+
+.people-stop:hover,
+.people-stop[aria-current="step"] {
+  color: var(--people-brass);
+}
+
+.people-stop[aria-current="step"] .people-stop-mark {
+  border-color: var(--people-brass);
+  background: var(--people-brass);
+  box-shadow: 0 0 0 4px #e2bc7930;
+}
+
+@media (min-width: 1800px) {
+  .people-scene {
+    grid-template-columns: minmax(0, .85fr) minmax(0, 1.75fr);
+    padding-inline: max(6vw, calc((100vw - 1560px) / 2));
+  }
+}
+
+@media (max-width: 980px) and (min-width: 761px) {
+  .people-scene {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    gap: 1.55rem;
+    padding-inline: 4vw;
+  }
+
+  .people-reading h1 {
+    font-size: clamp(3.15rem, 6.2vw, 4rem);
+  }
+
+  .people-weave {
+    height: 375px;
+  }
+
+  .people-households {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .people-scene {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    align-content: start;
+    padding: 2.1rem 6vw 2.5rem;
+    background:
+      radial-gradient(ellipse at 57% 58%, #244044 0, #1b3034 30%, transparent 71%),
+      var(--people-shade);
+  }
+
+  .people-reading h1 {
+    width: min(100%, 15ch);
+    font-size: clamp(3.2rem, 8.8vw, 5.45rem);
+    text-wrap: initial;
+  }
+
+  .people-intro {
+    margin-top: .9rem;
+  }
+
+  .people-actions {
+    margin-top: .95rem;
+  }
+
+  .people-focus {
+    margin-top: .95rem;
+    padding-top: .7rem;
+  }
+
+  .people-text-action {
+    min-height: 43px;
+  }
+
+  .people-weave {
+    height: clamp(310px, 61vw, 405px);
+  }
+
+  .people-diagram-label {
+    margin-inline: 0;
+  }
+
+  .people-name {
+    width: 38%;
+  }
+
+  .people-name-action {
+    min-height: 36px;
+    font-size: clamp(1.2rem, 3.9vw, 1.95rem);
+  }
+
+  .people-name-son .people-name-action {
+    font-size: clamp(1.27rem, 4.05vw, 2.08rem);
+  }
+
+  .people-bridge {
+    font-size: .875rem;
+    letter-spacing: .02em;
+  }
+
+  .people-households {
+    gap: .65rem 1.2rem;
+  }
+
+  .people-households summary {
+    min-height: 40px;
+  }
+
+  .people-child-list button {
+    min-height: 38px;
+  }
+
+  .people-legacy-plate figcaption {
+    margin-top: -.14rem;
+  }
+
+  .people-work-thread {
+    margin-top: .8rem;
+  }
+}
+
+@media (max-width: 490px) {
+  .people-scene {
+    padding-inline: 5.4vw;
+  }
+
+  .people-diagram-label {
+    flex-direction: column;
+    gap: .25rem;
+  }
+
+  .people-weave {
+    height: 322px;
+  }
+
+  .people-name-father {
+    top: 25%;
+  }
+
+  .people-name-mother {
+    top: 51%;
+  }
+
+  .people-name-left {
+    left: 19.5%;
+  }
+
+  .people-name-right {
+    left: 80.5%;
+  }
+
+  .people-households {
+    flex-direction: column;
+    gap: .25rem;
+    margin-inline: 0;
+  }
+
+  .people-households details {
+    width: 100%;
+  }
+
+  .people-thread-wide {
+    display: none;
+  }
+
+  .people-thread-small {
+    display: block;
+    height: 181px;
+  }
+
+  .people-work-thread ol {
+    flex-wrap: wrap;
+  }
+
+  .people-work-thread li {
+    flex: 0 0 calc(100% / 3);
+    min-height: 101px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .people-father-path,
+  .people-mother-path {
+    transition: none;
+  }
+}
+
+@media (min-width: 761px) {
+  .people-kin:has(.people-focus) {
+    grid-template-rows: 1fr auto auto 1fr;
+  }
+
+  .people-kin:has(.people-focus) .people-reading {
+    grid-area: 2 / 1;
+  }
+
+  .people-kin:has(.people-focus) .people-kin-graphic {
+    grid-area: 1 / 2 / 5 / 3;
+  }
+
+  .people-kin .people-focus {
+    grid-area: 3 / 1;
+  }
+}
+
+@media (max-width: 1060px) {
+  .people-households {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 760px) {
+  .people-kin .people-focus {
+    margin-top: 0;
+  }
+}

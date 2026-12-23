@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141b21">
+  <meta name="description" content="Test three pieces of evidence about Abraham Lincoln and the Austin and Warnick families of Macon County, Illinois.">
+  <title>Historical Detective · Austin–Reed</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="exhibit.js"></script>
+</head>
+<body data-view="opening">
+  <a class="skip-link" href="#exhibit">Skip to the exhibit</a>
+  <header class="masthead">
+    <a class="identity" href="#opening" aria-label="Historical Detective, opening">
+      <span class="monogram" aria-hidden="true">A<span>·</span>R</span>
+      <span class="identity-wordmark">
+        <span>Austin–Reed</span>
+        <span>Historical Detective</span>
+      </span>
+    </a>
+    <div class="masthead-actions">
+      <a class="text-button back-to-archive" href="../../" aria-label="Back to the archive">← <span class="back-long">Back to the archive</span><span class="back-short">Archive</span></a>
+      <button class="text-button" type="button" data-open="family">The family</button>
+      <button class="text-button" type="button" data-open="sources">Sources</button>
+    </div>
+  </header>
+
+  <main id="exhibit" tabindex="-1">
+    <section class="opening view" id="opening" aria-labelledby="opening-title">
+      <figure class="hero-portrait">
+        <div class="portrait-crop"><img src="assets/lincoln.jpg" alt="Abraham Lincoln in profile, photographed by Alexander Hesler in 1860" fetchpriority="high"></div>
+        <figcaption>Abraham Lincoln, 1860 <span aria-hidden="true">·</span> <button class="caption-button" type="button" data-open="sources" data-source="source-portrait">Portrait credit</button></figcaption>
+      </figure>
+      <div class="opening-copy">
+        <p class="eyebrow">Macon County, Illinois <span aria-hidden="true">·</span> 1830–1852</p>
+        <h1 id="opening-title" tabindex="-1">Did Lincoln know<br><em>the Austins?</em></h1>
+        <p class="lede">Benjamin Austin married Margaret Warnick. His brother William married her sister Eleanor. <button class="inline-control" type="button" data-open="family">Their family</button> passed down stories about a young neighbor named <span class="nowrap">Abraham Lincoln.</span></p>
+        <a class="primary-control" href="#winter">Examine the evidence</a>
+      </div>
+    </section>
+
+    <section class="scene scene-winter view" id="winter" aria-labelledby="winter-title" hidden>
+      <div class="scene-copy">
+        <p class="eyebrow">The winter guest</p>
+        <h1 id="winter-title" tabindex="-1">Which house<br>was there?</h1>
+        <p class="lede">A painting of the Warnick Inn bore a confident title, <em>Abe Lincoln Slept Here.</em> Could this be the house where a winter storm caught Lincoln in 1830?</p>
+        <button class="text-button source-button" type="button" data-open="sources" data-source="source-winter">Inspect sources</button>
+      </div>
+      <div class="exhibit winter-exhibit" data-winter="painting">
+        <figure class="winter-figure">
+          <img class="winter-art" src="assets/winter-landscape.svg" width="900" height="410" alt="">
+          <img class="winter-house winter-inn" src="assets/winter-inn.svg" width="900" height="410" alt="">
+          <img class="winter-house winter-cabin" src="assets/winter-cabin.svg" width="900" height="410" alt="">
+          <figcaption>Illustrative reconstruction</figcaption>
+        </figure>
+        <div class="timeline">
+          <p class="exhibit-instruction" id="timeline-instruction">Go back to the winter</p>
+          <div class="timeline-stops" role="group" aria-labelledby="timeline-instruction">
+            <button type="button" data-winter-stop="painting" aria-pressed="true"><span class="date">c. 1946</span><span>The painting</span></button>
+            <button type="button" data-winter-stop="deed" aria-pressed="false"><span class="date">1833</span><span>The deed</span></button>
+            <button type="button" data-winter-stop="cabin" aria-pressed="false"><span class="date">1830–31</span><span>The winter</span></button>
+          </div>
+        </div>
+        <div class="record" aria-live="polite" aria-atomic="true">
+          <div data-winter-record="painting">
+            <h2>The inn in the painting</h2>
+            <p>Marguerite Threlfall painted the inn around 1946. The old stage stop had three dormers, a long porch and four original log rooms.</p>
+          </div>
+          <div data-winter-record="deed" hidden>
+            <h2>The land changes hands</h2>
+            <p>Researcher Edwin Davis’s reading of the deed puts William Warnick’s purchase of the inn tract on 6 August 1833. The four-room inn came later.</p>
+          </div>
+          <div data-winter-record="cabin" hidden>
+            <h2>A one-room cabin</h2>
+            <p>In 1903, Robert Warnick remembered thirteen people sharing a 14-by-16-foot cabin. In 1860, Charles Hanks wrote that Lincoln was snowbound while visiting a Warnick daughter whose identity remains unverified.</p>
+            <p>The dates rule out the inn that winter. A visit is plausible, and a stay in the cabin remains unconfirmed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene scene-books view" id="books" aria-labelledby="books-title" hidden>
+      <div class="scene-copy">
+        <p class="eyebrow">The borrowed books</p>
+        <h1 id="books-title" tabindex="-1">Whose books<br>did he borrow?</h1>
+        <p class="lede">Sketches of two sons of Squire William A. Austin appeared in the same county history in 1910. Both trace Lincoln’s reading to an Austin. They name different men.</p>
+        <button class="text-button source-button" type="button" data-open="sources" data-source="source-books">Inspect sources</button>
+      </div>
+      <div class="exhibit books-exhibit" data-books="thomas">
+        <div class="book-cover">
+          <div class="book-cover-copy">
+            <p class="eyebrow">Family tradition</p>
+            <div aria-live="polite" aria-atomic="true">
+              <div data-book-face="thomas"><p class="book-relation">Father</p><p class="book-name">Squire William A. Austin</p></div>
+              <div data-book-face="joseph" hidden><p class="book-relation">Uncle</p><p class="book-name">Benjamin R. Austin</p></div>
+            </div>
+          </div>
+          <div class="book-facsimile">
+            <figure data-book-scan="thomas">
+              <svg viewBox="30 647 790 136" class="document-fragment" role="img" aria-label="Detail of the 1910 sketch of Thomas Jefferson Austin"><image href="assets/thomas.jpg" width="897" height="1420"/></svg>
+              <figcaption class="document-caption"><a href="assets/thomas.jpg" target="_blank" rel="noopener">View full page 629</a></figcaption>
+            </figure>
+            <figure data-book-scan="joseph" hidden>
+              <svg viewBox="60 287 800 111" class="document-fragment" role="img" aria-label="Detail of the 1910 sketch of Joseph Austin"><image href="assets/joseph.jpg" width="897" height="1420"/></svg>
+              <figcaption class="document-caption"><a href="assets/joseph.jpg" target="_blank" rel="noopener">View full page 718</a></figcaption>
+            </figure>
+          </div>
+        </div>
+        <p class="exhibit-instruction" id="books-instruction">Compare the sons’ accounts</p>
+        <div class="book-tellers" role="group" aria-labelledby="books-instruction">
+          <button type="button" data-book-teller="thomas" aria-pressed="true">Thomas Jefferson Austin</button>
+          <button type="button" data-book-teller="joseph" aria-pressed="false">Joseph Austin</button>
+        </div>
+        <div class="record" aria-live="polite" aria-atomic="true">
+          <div data-book-record="thomas">
+            <h2>Thomas names his father</h2>
+            <p>According to Thomas’s sketch, Lincoln “came to his office to consult books in his library.” Thomas said he still owned one of them, a history of Napoleon.</p>
+          </div>
+          <div data-book-record="joseph" hidden>
+            <h2>Joseph names his uncle</h2>
+            <p>Joseph’s sketch says of his uncle Benjamin, “it was from his office that Abraham Lincoln borrowed the books.” The sketches leave the lender uncertain.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene scene-suit view" id="suit" aria-labelledby="suit-title" hidden>
+      <div class="scene-copy">
+        <p class="eyebrow">The $108.30 debt</p>
+        <h1 id="suit-title" tabindex="-1">Who hired<br>Lincoln?</h1>
+        <p class="lede">An arbitrator found that Shelton G. Whitley owed his former business partner Benjamin R. Austin $108.30. In 1851, Benjamin took the dispute to court and sought $500 in damages.</p>
+        <button class="text-button source-button" type="button" data-open="sources" data-source="source-suit">Inspect sources</button>
+      </div>
+      <div class="exhibit suit-exhibit" data-suit="">
+        <div class="legal-sheet">
+          <div class="legal-sheet-copy">
+            <div class="legal-docket">
+              <p class="eyebrow">Macon Circuit Court</p>
+              <p class="court-date">13 November 1851</p>
+            </div>
+            <div class="suit-amount">$108<span class="amount-cents">.30</span></div>
+            <p class="exhibit-instruction" id="suit-instruction">Choose a litigant to reveal Lincoln’s client</p>
+            <div class="litigants" role="group" aria-labelledby="suit-instruction">
+              <button type="button" data-litigant="benjamin" aria-pressed="false"><span>Benjamin R. Austin</span><span class="litigant-role">Plaintiff</span></button>
+              <button type="button" data-litigant="whitley" aria-pressed="false"><span>Shelton G. Whitley</span><span class="litigant-role">Defendant</span></button>
+            </div>
+          </div>
+          <figure class="pleas-facsimile">
+            <div class="document-fragment">
+              <img src="assets/pleas.jpg" width="849" height="1099" alt="Handwritten pleas filed in Austin v. Whitley, 13 November 1851">
+              <span class="document-marker marker-caption" data-suit-marker hidden aria-hidden="true"></span>
+              <span class="document-marker marker-signature" data-suit-marker hidden aria-hidden="true"></span>
+            </div>
+            <figcaption class="document-caption"><a href="assets/pleas.jpg" target="_blank" rel="noopener">View full court filing</a></figcaption>
+          </figure>
+        </div>
+        <div class="record suit-record" aria-live="polite" aria-atomic="true">
+          <div data-suit-prompt>
+            <p>The court filing records who appeared for the defense.</p>
+          </div>
+          <div data-suit-reveal hidden>
+            <h2 data-suit-heading="benjamin" hidden>Lincoln was on the other side</h2>
+            <h2 data-suit-heading="whitley" hidden>Lincoln represented Whitley</h2>
+            <div class="transcription">
+              <p class="transcription-label">Transcribed heading and signature</p>
+              <p>Shelton G. Whitley ats Benjamin R. Austin<br><em>Post &amp; Lincoln</em></p>
+            </div>
+            <p data-suit-explanation="benjamin" hidden>In the heading, “at the suit of” (<em>ats</em>) introduces Benjamin’s name because he brought the suit. Post &amp; Lincoln filed for Whitley, whom Benjamin sued.</p>
+            <p data-suit-explanation="whitley" hidden>Whitley’s name comes first in the defense filing. He was being sued by Austin, whose name follows <em>ats</em>, short for “at the suit of.”</p>
+            <p>Austin’s lawyers dismissed the case the next day.</p>
+            <p>Lincoln also represented Sheriff William Warnick, both Austin brothers’ father-in-law, in his unsuccessful effort to recover his farm in 1849–52.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="findings view" id="findings" aria-labelledby="findings-title" hidden>
+      <div class="findings-header">
+        <p class="eyebrow">Findings</p>
+        <h1 id="findings-title" tabindex="-1">Their lives crossed.</h1>
+        <p class="lede">The records place Lincoln in the Austin brothers’ family circle through his legal work. An acquaintance is probable. Friendship remains unproven.</p>
+      </div>
+      <dl class="findings-list">
+        <div><dt>Established</dt><dd>Lincoln represented Benjamin’s opponent in court and represented the brothers’ father-in-law, William Warnick, in a separate matter.</dd></div>
+        <div><dt>Probable</dt><dd>Lincoln’s workmate John Hanks later said Lincoln walked three miles to split a thousand rails for <a href="../../people/warnick.html">Sheriff Warnick</a>. Both Austin brothers married daughters of the sheriff, and William Austin served in local office. Those ties make an acquaintance plausible.</dd></div>
+        <div><dt>Still open</dt><dd>Who lent the books, whether Lincoln spent the night with the Warnicks, and how close he was to either brother.</dd></div>
+      </dl>
+      <div class="findings-links">
+        <a class="primary-control" href="../../stories/lincoln-and-the-neighbors.html">Read the fuller story in the archive</a>
+        <button class="text-button source-button" type="button" data-open="family">Meet the family</button>
+      </div>
+      <p class="coda">William and Eleanor’s great-grandson <a href="../../people/dean.html">Dean Austin</a> and his wife, <a href="../../people/wanda.html">Wanda Reed</a>, later welcomed visitors to the Abraham Lincoln Presidential Museum.</p>
+    </section>
+  </main>
+
+  <footer class="exhibit-footer">
+    <nav class="case-navigation" aria-label="Explore the exhibit">
+      <a href="#winter" data-route="winter">
+        <svg viewBox="0 0 30 30" aria-hidden="true"><path d="M6 23V14l9-7 9 7v9M4 23h22M11 23v-6h5v6M19 16h2v2h-2zM20 11V7h3v6M3 11l2-3m1 5-3 .5"/></svg>
+        <span class="route-label">The winter guest</span><span class="visited-note" hidden>Examined</span>
+      </a>
+      <a href="#books" data-route="books">
+        <svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 9c-3-3-7-3-11-2v14c4-1 8-1 11 2 3-3 7-3 11-2V7c-4-1-8-1-11 2zm0 0v14m-8-11c2-.2 4-.1 6 1m4 0c2-1.1 4-1.2 6-1M7 16c2-.2 4-.1 6 1m4 0c2-1.1 4-1.2 6-1"/></svg>
+        <span class="route-label">The borrowed books</span><span class="visited-note" hidden>Examined</span>
+      </a>
+      <a href="#suit" data-route="suit">
+        <svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 5v18m-5 1h10M7 9h16M7 9 3 17h8L7 9zm16 0-4 8h8l-4-8zM3 17c.5 3 7.5 3 8 0m8 0c.5 3 7.5 3 8 0"/></svg>
+        <span class="route-label">The $108.30 debt</span><span class="visited-note" hidden>Examined</span>
+      </a>
+      <a class="findings-link" href="#findings" data-route="findings"><span class="route-label">Findings</span></a>
+    </nav>
+  </footer>
+
+  <dialog class="panel" id="family-panel" aria-labelledby="family-title">
+    <div class="panel-header">
+      <h2 id="family-title" tabindex="-1">The family</h2>
+      <form method="dialog"><button class="text-button panel-close" type="submit">Close</button></form>
+    </div>
+    <div class="panel-content">
+      <p class="panel-intro">Two Austin brothers married two daughters of Sheriff William Warnick.</p>
+      <div class="family-pairings">
+        <div class="pairing">
+          <p class="pairing-date">About 1825 <span aria-hidden="true">·</span> Likely</p>
+          <div class="pairing-names">
+            <h3><a href="../../people/braustin.html">Benjamin R. Austin</a></h3>
+            <span aria-label="married" role="img">×</span>
+            <h3><a href="../../people/margaret.html">Margaret Warnick</a></h3>
+          </div>
+          <p>Benjamin was Macon County’s first treasurer. He was paid $24 to lay out Decatur in 1829. The archive currently links eight children to Benjamin and Margaret.</p>
+        </div>
+        <div class="pairing">
+          <p class="pairing-date">5 January 1832</p>
+          <div class="pairing-names">
+            <h3><a href="../../people/waustin.html">William A. Austin</a></h3>
+            <span aria-label="married" role="img">×</span>
+            <h3><a href="../../people/eleanor.html">Eleanor Warnick</a></h3>
+          </div>
+          <p>The younger brother, known as Squire Austin, was appointed in 1831 to review the road past Warnick’s house. Histories credit him with recording spoken votes in 1830. The archive links twelve children to William and Eleanor together.</p>
+        </div>
+      </div>
+      <p class="panel-intro family-note">Their children were first cousins through both parents.</p>
+      <a class="archive-link" href="../../stories/founding-decatur.html">Founding Macon County and Decatur</a>
+    </div>
+  </dialog>
+
+  <dialog class="panel" id="sources-panel" aria-labelledby="sources-title">
+    <div class="panel-header">
+      <h2 id="sources-title" tabindex="-1">Sources</h2>
+      <form method="dialog"><button class="text-button panel-close" type="submit">Close</button></form>
+    </div>
+    <div class="panel-content">
+      <p class="panel-intro">Read the supporting accounts and records in the Austin–Reed Family Heritage Archive.</p>
+      <section class="source-section" id="source-winter" aria-labelledby="source-winter-title">
+        <h3 id="source-winter-title" tabindex="-1">The winter guest</h3>
+        <p>Robert Warnick’s 1903 profile describes the cabin. Edwin D. Davis separated the two houses in the <em>Decatur Review</em> in 1930. The account of the visit is from Charles Hanks’s 1860 letter.</p>
+        <ul><li><a href="assets/inn-clipping.jpg" target="_blank" rel="noopener">Read the c. 1946 newspaper clipping on the painting</a></li><li><a href="../../people/robertw.html">Robert Warnick and the two houses</a></li><li><a href="../../stories/lincoln-and-the-neighbors.html">Lincoln and the neighbours</a></li></ul>
+      </section>
+      <section class="source-section" id="source-books" aria-labelledby="source-books-title">
+        <h3 id="source-books-title" tabindex="-1">The borrowed books</h3>
+        <p>Thomas Jefferson Austin’s and Joseph Austin’s sketches appear in volume 2 of William E. Nelson’s <em>City of Decatur and Macon County, Illinois</em> (1910). The relevant passages are on pages 629 and 718.</p>
+        <ul><li><a href="https://archive.org/details/cityofdecaturmac02nels">Volume 2 at the Internet Archive</a></li><li><a href="../../people/waustin.html">William A. Austin and his sons’ sketches</a></li><li><a href="../../people/braustin.html">Benjamin R. Austin</a></li></ul>
+      </section>
+      <section class="source-section" id="source-suit" aria-labelledby="source-suit-title">
+        <h3 id="source-suit-title" tabindex="-1">The $108.30 debt</h3>
+        <p><em>Austin v. Whitley</em>, Macon Circuit Court (Law Practice of Abraham Lincoln, L00459), contains the arbitrator’s report, defense filing and dismissal. The Warnick litigation is filed as L00443 and L00469.</p>
+        <ul><li><a href="https://papersofabrahamlincoln.s3.amazonaws.com/PAL_Images/LPAL/macon/l00459/3607.pdf">Original pleas, document 3607 (PDF)</a></li><li><a href="../../stories/money-and-livelihoods.html">Offices, debts and livelihoods</a></li><li><a href="../../stories/lincoln-and-the-neighbors.html">Lincoln’s legal work in Macon County</a></li></ul>
+      </section>
+      <section class="source-section" id="source-portrait" aria-labelledby="source-portrait-title">
+        <h3 id="source-portrait-title" tabindex="-1">Portrait and illustrations</h3>
+        <figure class="portrait-source">
+          <img src="assets/lincoln.jpg" alt="Full photographic print of Abraham Lincoln with the Hesler studio mount" loading="lazy">
+          <figcaption>Alexander Hesler photographed Lincoln in Springfield, Illinois, on June 3, 1860. This print dates to about 1894. Library of Congress, LC-DIG-ppmsca-23723.</figcaption>
+        </figure>
+        <p><a href="https://www.loc.gov/item/2009630673/">View the print at the Library of Congress</a></p>
+        <p>The winter scenes are original illustrative reconstructions made for this exhibit.</p>
+      </section>
+    </div>
+  </dialog>
+</body>
+</html>

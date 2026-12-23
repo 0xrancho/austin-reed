@@ -1,0 +1,131 @@
+/* Kinship from the whole archive: hand-drawn cousin marks, the two sisters, a person panel. */
+
+.kin-field, .kin-sisters, .kin-person {
+  position: relative;
+  padding: clamp(2.2rem, 5vh, 4rem) 4.5vw clamp(2.2rem, 5vh, 4rem) 6vw;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.kin-field { background: radial-gradient(ellipse at 50% 0, #1d3236 0, var(--bg) 70%); }
+.kin-sisters { background: #101c21; }
+.kin-person { background: #172a2f; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr) minmax(0, 1.3fr); gap: clamp(1.4rem, 3vw, 3.4rem); align-items: start; }
+
+.kin-field h2, .kin-sisters h2, .kin-person h2 {
+  margin: 0;
+  font: 500 clamp(2.3rem, 4vw, 3.9rem)/.95 var(--serif);
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+
+.kin-field h2 em, .kin-sisters h2 em { color: var(--accent); }
+.kin-field-head > p:not(.people-kicker), .kin-sisters header > p:not(.people-kicker) { max-width: 46rem; margin: .9rem 0 0; color: var(--muted); font-size: 1rem; line-height: 1.55; }
+.kin-field .people-kicker, .kin-sisters .people-kicker, .kin-person .people-kicker { margin: 0 0 .7rem; color: var(--accent); font: 700 .78rem/1.3 var(--sans); letter-spacing: .17em; text-transform: uppercase; }
+
+.kin-legend { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; margin: 1.2rem 0 0; padding: 0; list-style: none; color: var(--muted); font-size: .8rem; }
+.kin-legend li { display: flex; align-items: center; gap: .45rem; }
+.kin-legend svg { width: 1.7rem; height: 1.7rem; flex: none; overflow: visible; }
+
+.kin-households { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 12fr); gap: clamp(1.5rem, 3vw, 3.5rem); margin-top: 1.8rem; }
+.kin-house h3 { margin: 0 0 .3rem; padding-bottom: .55rem; border-bottom: 1px solid var(--line); font: 600 1.5rem/1.15 var(--serif); }
+.kin-house h3 span { display: block; margin-top: .2rem; color: var(--muted); font: 400 .8rem/1.4 var(--sans); letter-spacing: .03em; }
+.kin-house ol { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; }
+.kin-house-later { margin-top: 1.8rem; max-width: 34rem; opacity: .86; }
+
+.kin-link { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-decoration-color: #e2bc7966; text-underline-offset: .18em; }
+.kin-link:hover { color: var(--accent); }
+
+.kin-cousin { display: flex; flex-direction: column; align-items: center; width: 100%; min-height: 2.75rem; padding: .4rem .1rem .5rem; border: 0; border-radius: .3rem; background: none; color: var(--ink); text-align: center; }
+.kin-cousin:hover, .kin-cousin[aria-current] { background: #e2bc7914; }
+.kin-cousin-name { margin-top: .2rem; font: 600 .98rem/1.1 var(--serif); overflow-wrap: anywhere; }
+.kin-cousin-years { color: var(--muted); font-size: .68rem; letter-spacing: .02em; font-variant-numeric: tabular-nums; }
+.kin-cousin[aria-current] .kin-cousin-name { color: var(--accent); }
+
+.kin-mark { width: 100%; max-width: 4.2rem; height: auto; overflow: visible; }
+.kin-mark path, .kin-mark circle, .kin-legend path, .kin-legend circle { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.kin-ground { stroke: #9f8a66; stroke-width: 1; opacity: .7; }
+.kin-strand { stroke-width: 1.5; }
+.kin-strand-a { stroke: #e2bc79; }
+.kin-strand-b { stroke: #8ebdb5; }
+.kin-ticks { stroke: #d9cfb4; stroke-width: 1.1; opacity: .85; }
+.kin-bloom circle, .kin-bloom path { stroke: #f4dba6; stroke-width: 1.5; fill: #e2bc7940; }
+.kin-mark-child .kin-bloom circle, .kin-mark-child .kin-bloom path, .kin-bloom.kin-mark-child circle { fill: none; stroke-dasharray: 1.5 2.2; }
+.kin-mark-open .kin-strand { stroke-dasharray: 2 3.5; }
+.kin-unknown { fill: var(--muted); font: italic 13px var(--serif); }
+.kin-cousin[aria-current] .kin-bloom circle, .kin-cousin[aria-current] .kin-bloom path { fill: #e2bc79; stroke: #fff1cf; }
+.kin-cousin:hover .kin-strand { stroke-width: 2.1; }
+.kin-field-note { max-width: 52rem; margin: 1.6rem 0 0; color: var(--muted); font-size: .82rem; line-height: 1.5; }
+
+/* claims lists with grade chips */
+.kin-claims { margin: .9rem 0; padding: 0; list-style: none; }
+.kin-claims li { display: grid; grid-template-columns: 5.2rem minmax(0, 1fr); gap: .6rem; padding: .5rem 0; border-top: 1px solid #e2bc791f; color: #ded6c4; font-size: .86rem; line-height: 1.48; }
+.kin-claims li .grade { justify-self: start; align-self: start; margin-top: .14rem; }
+.kin-claims li .kin-link { grid-column: 1 / -1; justify-self: start; color: var(--ink); font: 600 1.12rem/1.1 var(--serif); }
+
+/* the sisters */
+.kin-sister-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 4vw, 4.5rem); margin-top: 2.2rem; }
+.kin-sister { display: grid; grid-template-columns: clamp(6.5rem, 11vw, 9.5rem) minmax(0, 1fr); gap: 1.4rem; align-items: start; }
+.kin-sister h3 { margin: 0; font: 500 2.1rem/1 var(--serif); letter-spacing: -.02em; }
+.kin-sister-life { margin: .35rem 0 0; color: var(--accent); font-size: .82rem; letter-spacing: .04em; }
+.kin-sister-line { margin: .7rem 0 0; font: italic 500 1.28rem/1.3 var(--serif); color: #efe5d2; }
+.kin-dots { display: flex; flex-wrap: wrap; gap: .32rem; margin-top: .8rem; }
+.kin-dot { width: .62rem; height: .62rem; border: 1.3px solid #f4dba6; background: #e2bc7940; transform: rotate(45deg); }
+.kin-dot-f { border-radius: 50%; transform: none; }
+.kin-dot-small { background: none; border-style: dotted; transform: scale(.72) rotate(45deg); }
+.kin-dot-f.kin-dot-small { transform: scale(.72); }
+
+/* a cased-portrait frame, left honestly empty */
+.kin-case { aspect-ratio: 4 / 5; padding: 9%; border-radius: .4rem; background: radial-gradient(ellipse at 28% 18%, #5c3b2a, #2a1a14 72%); box-shadow: inset 0 0 0 1px #7b5a3d, inset 0 0 1rem #000a, 0 .9rem 1.6rem #04090bb3; }
+.kin-case-mat { display: grid; place-items: center; height: 100%; border: .28rem solid #b8975a; border-radius: 48% 48% 46% 46% / 36% 36% 32% 32%; outline: 1px solid #ecd79d; outline-offset: -.5rem; background: radial-gradient(ellipse at 50% 38%, #3b4a48, #131f22 78%); color: #a9b0a4; font: italic 500 .9rem/1.25 var(--serif); text-align: center; }
+
+/* person panel */
+.kin-person h2 { font-size: clamp(2rem, 3.2vw, 3.1rem); }
+.kin-person-life { margin: .6rem 0 0; color: var(--accent); font-size: .86rem; line-height: 1.5; }
+.kin-person-role { margin: .35rem 0 .8rem; color: var(--muted); font-size: .94rem; line-height: 1.5; }
+.kin-relations { margin: 0; }
+.kin-row { padding: .7rem 0; border-top: 1px solid #e2bc791f; }
+.kin-row:first-child { border-top: 0; padding-top: 0; }
+.kin-row dt { margin-bottom: .45rem; color: var(--muted); font: 700 .7rem/1.3 var(--sans); letter-spacing: .13em; text-transform: uppercase; }
+.kin-row dd { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: 0; }
+.kin-chip { min-height: 2.1rem; padding: .3rem .7rem; border: 1px solid var(--line); border-radius: 2rem; background: transparent; color: var(--ink); font: 600 1.02rem/1.1 var(--serif); }
+.kin-chip:hover { border-color: var(--accent); color: var(--accent); }
+.kin-arrow, .kin-amp { color: var(--accent); font: 600 1.1rem var(--serif); }
+.kin-person-claims h3 { margin: 0; font: 600 1.4rem/1.1 var(--serif); }
+.kin-none { color: var(--muted); font-size: .9rem; }
+
+/* legacy: company on the thread */
+.kin-company { margin-top: 1.6rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.kin-company h2 { margin: 0; color: var(--muted); font: 700 .74rem/1.3 var(--sans); letter-spacing: .15em; text-transform: uppercase; }
+.kin-company .kin-claims { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0 1.6rem; }
+.kin-company .kin-claims li { grid-template-columns: auto minmax(0, 1fr); align-content: start; }
+.kin-company .kin-claims li .kin-link { grid-column: 1 / -1; }
+.kin-company .kin-claims li span:last-child { grid-column: 1 / -1; }
+.people-legacy-claims { max-width: 34rem; }
+.people-focus-life { color: var(--accent) !important; font-size: .8rem !important; letter-spacing: .05em; }
+.people-field-link { margin: 1rem 2% 0; }
+
+/* eight stops on the work thread */
+.people-work-thread .people-stop { font-size: .8rem; }
+
+@media (max-width: 1100px) {
+  .kin-households { grid-template-columns: 1fr; }
+  .kin-person { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
+  .kin-person-claims { grid-column: 1 / -1; }
+}
+
+@media (max-width: 760px) {
+  .kin-field, .kin-sisters, .kin-person { padding-inline: 5.4vw; }
+  .kin-person { grid-template-columns: 1fr; }
+  .kin-house ol { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: .5rem; }
+  .kin-sister-pair { grid-template-columns: 1fr; }
+  .kin-sister { grid-template-columns: 5.6rem minmax(0, 1fr); gap: 1rem; }
+  .kin-sister h3 { font-size: 1.8rem; }
+  .kin-claims li { grid-template-columns: 1fr; gap: .2rem; }
+  .kin-company .kin-claims { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 490px) {
+  .people-work-thread ol { gap: 0 !important; }
+  .people-work-thread li { flex: 0 0 25% !important; min-height: 92px !important; }
+  .people-work-thread .people-stop { font-size: .72rem; }
+}

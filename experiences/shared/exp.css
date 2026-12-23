@@ -1,0 +1,11 @@
+/* The plain bar every experience page carries: the way back, the page's name, the other pages. */
+.exp-bar{display:flex;align-items:center;justify-content:space-between;gap:.6rem 1.5rem;flex-wrap:wrap;padding:.85rem clamp(1.35rem,6vw,7rem);border-bottom:1px solid var(--line);background:#101c21;font:500 .9rem/1.3 var(--sans)}
+.exp-bar a{color:var(--ink);text-decoration:none}
+.exp-bar a:hover,.exp-bar a:focus-visible{color:var(--accent);text-decoration:underline;text-underline-offset:.2em}
+.exp-back{color:var(--accent)!important;font-weight:700}
+.exp-name{font:600 1.15rem/1.1 var(--serif);letter-spacing:.01em}
+.exp-more{display:flex;gap:1.1rem;color:var(--muted)}
+.related-list a{border:1px solid var(--line);padding:8px 11px;color:var(--ink);border-radius:2rem;text-decoration:none;font-size:14px}
+.related-list a:hover{border-color:var(--accent);color:var(--accent)}
+a.kin-link{color:inherit}
+@media (max-width:560px){.exp-name{order:3;flex-basis:100%}}
