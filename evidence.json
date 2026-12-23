@@ -215,6 +215,18 @@
    "image": "",
    "transcript": "",
    "confidence": "Weak"
+  },
+  {
+   "claim": "The 1940 census lists Howard Austin, 53, head, insurance salesman, with his wife Violet M., 44, and four children at home: Betty Ruth 17, \"H Robert\" 15, \"W Roger\" 11 and Arthur Dean 10, all born in Illinois, in a rented house at 2112 [South 5th Street], Springfield.",
+   "title": "1940 U.S. census, Sangamon Co., Ill., Springfield, ED 84-35, sheet 6A, lines 7-12",
+   "date": "18 Apr 1940",
+   "repository": "NARA (T627 roll 885, image 489)",
+   "citation": "Household 78; rent $32.50; Howard: salesman, general insurance, 48 hours, 52 weeks, $2,500 in 1939. Street name read from a cramped margin (Likely); house number clear.",
+   "url": "https://catalog.archives.gov/medialz/census-1940/T627/IL/m-t0627-00885/m-t0627-00885-00489.jpg",
+   "access": "free",
+   "image": "evidence/v-20c-census1940-ed84-35-p6a-austin-lines7-12-crop.jpg",
+   "transcript": "Austin Howard, head, M W 53 ... Violet M, wife, F W 44 ... Betty Ruth, daughter, 17 ... H Robert, son, 15 ... W Roger, son, 11 ... Arthur Dean, son, 10",
+   "confidence": "Proven"
   }
  ],
  "violet": [
@@ -253,6 +265,42 @@
    "image": "",
    "transcript": "",
    "confidence": "Weak"
+  },
+  {
+   "claim": "The 1940 census lists Howard Austin, 53, head, insurance salesman, with his wife Violet M., 44, and four children at home: Betty Ruth 17, \"H Robert\" 15, \"W Roger\" 11 and Arthur Dean 10, all born in Illinois, in a rented house at 2112 [South 5th Street], Springfield.",
+   "title": "1940 U.S. census, Sangamon Co., Ill., Springfield, ED 84-35, sheet 6A, lines 7-12",
+   "date": "18 Apr 1940",
+   "repository": "NARA (T627 roll 885, image 489)",
+   "citation": "Household 78; rent $32.50; Howard: salesman, general insurance, 48 hours, 52 weeks, $2,500 in 1939. Street name read from a cramped margin (Likely); house number clear.",
+   "url": "https://catalog.archives.gov/medialz/census-1940/T627/IL/m-t0627-00885/m-t0627-00885-00489.jpg",
+   "access": "free",
+   "image": "evidence/v-20c-census1940-ed84-35-p6a-austin-lines7-12-crop.jpg",
+   "transcript": "Austin Howard, head, M W 53 ... Violet M, wife, F W 44 ... Betty Ruth, daughter, 17 ... H Robert, son, 15 ... W Roger, son, 11 ... Arthur Dean, son, 10",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Obituary of Charles C. Arthur, 89, of Ramsey, who died in a daughter's home in Herrick; among his daughters, \"Mrs. Violet Austin ... Springfield\"; among his sons, George of Greentown. Find a Grave adds: born 15 Apr 1869, Elk Twp., Vinton Co., Ohio; died 16 Apr 1958; son of William and Harriet (Hawk) Arthurs; married Mettie Lankford 20 Nov 1892, Fayette Co.; twelve children; buried Ramsey Cemetery.",
+   "title": "Decatur Review, 18 Apr 1958, p. 26, col. 2, as transcribed on Find a Grave memorial 56924613",
+   "date": "18 Apr 1958",
+   "repository": "Find a Grave (transcription)",
+   "citation": "Newspaper page itself not read.",
+   "url": "https://www.findagrave.com/memorial/56924613/charles_c-arthur",
+   "access": "free",
+   "image": "",
+   "transcript": "\"daughters, Mrs. Violet Austin, Mrs. Lorraine Turner, Springfield\"",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Find a Grave memorial for Violet M. (Arthur) Viar, 1895-1975, Roselawn Memorial Park, \"with Howard Benjamin Austin\"; links parents Charles C. Arthur and Mettie Ann (Lankford) Arthur, and spouses Howard B. Austin and Walter Lee Viar (m. 1962).",
+   "title": "Find a Grave memorial 32046394",
+   "date": "n.d.",
+   "repository": "Find a Grave",
+   "citation": "Contributor links; no marriage record read.",
+   "url": "https://www.findagrave.com/memorial/32046394/violet_m-viar",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
   }
  ],
  "benf": [
@@ -1665,6 +1713,858 @@
    "image": "",
    "transcript": "",
    "confidence": "Likely"
+  }
+ ],
+ "dean": [
+  {
+   "claim": "Funeral-home obituary: \"A. (Arthur) Dean Austin\", 96, of Springfield, died 9 Oct 2025; born 9 Jul 1929 in Springfield to Howard B. and Violet (Arthur) Austin; married Wanda J. Reed 30 Jul 1950, who died 4 Dec 2014; his parents and his siblings Betty Ruth Walker, Howard Robert Austin and William Roger Austin died before him. It gives his schooling (Cincinnati Bible College), eight years in the National Guard, his data-processing career and his church life. Funeral 27 Oct 2025, West Side Christian Church; burial Oak Ridge Cemetery.",
+   "title": "Obituary of A. Dean Austin, Staab Funeral Homes (Tribute Archive copy)",
+   "date": "Oct 2025",
+   "repository": "Tribute Archive / Staab Funeral Homes",
+   "citation": "Obituary ID 45895762; same text at staabfuneralhomes.com. The page lists living survivors; they are not repeated here.",
+   "url": "https://www.tributearchive.com/obituaries/45895762/a.-dean-austin",
+   "access": "free",
+   "image": "",
+   "transcript": "\"A. (Arthur) Dean Austin ... born on July 9, 1929, in Springfield, IL, to Howard B. and Violet (Arthur) Austin\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Wanda J. Austin's own obituary says she was born 8 Jan 1930 in Springfield to Roy and Dorothy Ealy Reed and was survived by \"her husband Dean Austin whom she married on July 30, 1950\": the same wedding date as his obituary, so the two obituaries describe one couple.",
+   "title": "Obituary of Wanda J. Austin, State Journal-Register",
+   "date": "7 Dec 2014",
+   "repository": "Legacy.com (State Journal-Register)",
+   "citation": "Legacy.com ID 18275203. Lists living survivors; they are not repeated here.",
+   "url": "https://www.legacy.com/us/obituaries/sj-r/name/wanda-austin-obituary?id=18275203",
+   "access": "free",
+   "image": "",
+   "transcript": "\"survived by her husband Dean Austin whom she married on July 30, 1950\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "The 1940 census lists Howard Austin, 53, head, insurance salesman, with his wife Violet M., 44, and four children at home: Betty Ruth 17, \"H Robert\" 15, \"W Roger\" 11 and Arthur Dean 10, all born in Illinois, in a rented house at 2112 [South 5th Street], Springfield.",
+   "title": "1940 U.S. census, Sangamon Co., Ill., Springfield, ED 84-35, sheet 6A, lines 7-12",
+   "date": "18 Apr 1940",
+   "repository": "NARA (T627 roll 885, image 489)",
+   "citation": "Household 78; rent $32.50; Howard: salesman, general insurance, 48 hours, 52 weeks, $2,500 in 1939. Street name read from a cramped margin (Likely); house number clear.",
+   "url": "https://catalog.archives.gov/medialz/census-1940/T627/IL/m-t0627-00885/m-t0627-00885-00489.jpg",
+   "access": "free",
+   "image": "evidence/v-20c-census1940-ed84-35-p6a-austin-lines7-12-crop.jpg",
+   "transcript": "Austin Howard, head, M W 53 ... Violet M, wife, F W 44 ... Betty Ruth, daughter, 17 ... H Robert, son, 15 ... W Roger, son, 11 ... Arthur Dean, son, 10",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Find a Grave memorial for Arthur Dean Austin: 9 Jul 1929 Springfield - 9 Oct 2025 Springfield; Oak Ridge Cemetery, Block 43; linked spouse Wanda Jean Reed Austin (m. 1950).",
+   "title": "Find a Grave memorial 287969106",
+   "date": "2025-26",
+   "repository": "Find a Grave",
+   "citation": "Contributor memorial; bio copied from the obituary.",
+   "url": "https://www.findagrave.com/memorial/287969106/arthur_dean-austin",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "\"Austin, Dean\" stands in the fourth row of the Springfield High School A Cappella Choir under director E. Carl Lundgren; the same yearbook has \"Austin, Roger\" in the Advanced Band (p. 101).",
+   "title": "The Capitoline 1945 (Springfield High School yearbook), p. 98",
+   "date": "1945",
+   "repository": "Internet Archive",
+   "citation": "capitoline1945spri, leaf n101 (p. 98) and n104 (p. 101). Page image not attached: it names classmates who may be living.",
+   "url": "https://archive.org/details/capitoline1945spri",
+   "access": "free",
+   "image": "",
+   "transcript": "FOURTH ROW: ... Austin, Dean ...",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "\"Dean Austin\" in the bottom row of the Delphics, a Springfield High boys' club (adviser Mr. Edgar Gwin). Several boys in the 1945 choir also appear here, which ties both books to the same school.",
+   "title": "The Capitoline 1947 (Springfield High School yearbook), p. 90",
+   "date": "1947",
+   "repository": "Internet Archive (classmates.com scan)",
+   "citation": "classmates-yearbook-59591-1947-springfield-high-school, leaf n93. Page image not attached (classmates may be living). He is not among the January or June 1947 senior portraits.",
+   "url": "https://archive.org/details/classmates-yearbook-59591-1947-springfield-high-school",
+   "access": "free",
+   "image": "",
+   "transcript": "Bottom Row: ... Dean Austin ...",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "\"D. Austin, President\" of the Special Class at Cincinnati Bible Seminary, 1948-49. Only the initial is given and no hometown; the obituary says Dean attended Cincinnati Bible College.",
+   "title": "The Nautilus 1949 (Cincinnati Bible Seminary yearbook), p. 44",
+   "date": "1949",
+   "repository": "Internet Archive",
+   "citation": "nautilus1949cinc, leaf n47. Image not attached (other students named).",
+   "url": "https://archive.org/details/nautilus1949cinc",
+   "access": "free",
+   "image": "",
+   "transcript": "CLASS OFFICERS ... D. Austin, President",
+   "confidence": "Weak"
+  },
+  {
+   "claim": "A 2014 guestbook entry on Wanda's obituary, by a man who worked with Dean at the Association of Illinois Electric Cooperatives (\"AIEC\") in the 1970s, credits Dean with starting his own IT career.",
+   "title": "Guestbook, obituary of Wanda J. Austin",
+   "date": "9 Dec 2014",
+   "repository": "Legacy.com",
+   "citation": "Named witness, written 40 years later.",
+   "url": "https://www.legacy.com/us/obituaries/sj-r/name/wanda-austin-obituary?id=18275203",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "A \"Dean Austin\" is the family member quoted in the 2000 newspaper feature on Howard B. Austin; he was then 71 and living in Springfield (identity inferred).",
+   "title": "Doug Pokorski, \"Poet laureate Austin often forgotten\", State Journal-Register",
+   "date": "18 Dec 2000",
+   "repository": "howard-austin.org (family copy)",
+   "citation": "Wave-1 stream a-howard-life, E11.",
+   "url": "https://howard-austin.org/articles-hba-forgotten.php",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "t_bettyruth": [
+  {
+   "claim": "Her own obituary: Betty R. Walker, 93, died 15 Feb 2016 at Lewis Memorial Christian Village; born at Pawnee 24 May 1922, daughter of Howard B. and Violet M. (Arthur) Austin; a brother Robert died before her; brothers William \"Roger\" (of Binghamton, N.Y.) and A. Dean Austin survived her. Graphic artist at Metal Decor, retired 1994; taught and took classes at the Springfield Art Association; longtime member of Westside Christian Church. Interment 13 Apr 2018, Camp Butler National Cemetery, Section U, Site 574.",
+   "title": "Obituary of Betty R. Walker, transcribed on Find a Grave memorial 188491428",
+   "date": "Feb 2016",
+   "repository": "Find a Grave",
+   "citation": "Newspaper not named in the transcription. Living survivors not repeated here.",
+   "url": "https://www.findagrave.com/memorial/188491428/betty_ruth-walker",
+   "access": "free",
+   "image": "",
+   "transcript": "\"the daughter of Howard B. and Violet M. (Arthur) Austin\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "The 1940 census lists Howard Austin, 53, head, insurance salesman, with his wife Violet M., 44, and four children at home: Betty Ruth 17, \"H Robert\" 15, \"W Roger\" 11 and Arthur Dean 10, all born in Illinois, in a rented house at 2112 [South 5th Street], Springfield.",
+   "title": "1940 U.S. census, Sangamon Co., Ill., Springfield, ED 84-35, sheet 6A, lines 7-12",
+   "date": "18 Apr 1940",
+   "repository": "NARA (T627 roll 885, image 489)",
+   "citation": "Household 78; rent $32.50; Howard: salesman, general insurance, 48 hours, 52 weeks, $2,500 in 1939. Street name read from a cramped margin (Likely); house number clear.",
+   "url": "https://catalog.archives.gov/medialz/census-1940/T627/IL/m-t0627-00885/m-t0627-00885-00489.jpg",
+   "access": "free",
+   "image": "evidence/v-20c-census1940-ed84-35-p6a-austin-lines7-12-crop.jpg",
+   "transcript": "Austin Howard, head, M W 53 ... Violet M, wife, F W 44 ... Betty Ruth, daughter, 17 ... H Robert, son, 15 ... W Roger, son, 11 ... Arthur Dean, son, 10",
+   "confidence": "Proven"
+  }
+ ],
+ "t_howardrobert": [
+  {
+   "claim": "The 1940 census lists Howard Austin, 53, head, insurance salesman, with his wife Violet M., 44, and four children at home: Betty Ruth 17, \"H Robert\" 15, \"W Roger\" 11 and Arthur Dean 10, all born in Illinois, in a rented house at 2112 [South 5th Street], Springfield.",
+   "title": "1940 U.S. census, Sangamon Co., Ill., Springfield, ED 84-35, sheet 6A, lines 7-12",
+   "date": "18 Apr 1940",
+   "repository": "NARA (T627 roll 885, image 489)",
+   "citation": "Household 78; rent $32.50; Howard: salesman, general insurance, 48 hours, 52 weeks, $2,500 in 1939. Street name read from a cramped margin (Likely); house number clear.",
+   "url": "https://catalog.archives.gov/medialz/census-1940/T627/IL/m-t0627-00885/m-t0627-00885-00489.jpg",
+   "access": "free",
+   "image": "evidence/v-20c-census1940-ed84-35-p6a-austin-lines7-12-crop.jpg",
+   "transcript": "Austin Howard, head, M W 53 ... Violet M, wife, F W 44 ... Betty Ruth, daughter, 17 ... H Robert, son, 15 ... W Roger, son, 11 ... Arthur Dean, son, 10",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Find a Grave memorial: Howard Robert Austin, born 29 Mar 1925 at Pawnee; died 25 Jan 2001 at Derwood, Montgomery Co., Md.; buried Parklawn Memorial Park, Rockville, Md.; linked to Howard Benjamin and Violet as parents. No obituary text.",
+   "title": "Find a Grave memorial 176151618",
+   "date": "n.d.",
+   "repository": "Find a Grave",
+   "citation": "The family biography gives 30 Mar 1925.",
+   "url": "https://www.findagrave.com/memorial/176151618/howard_robert-austin",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Her own obituary: Betty R. Walker, 93, died 15 Feb 2016 at Lewis Memorial Christian Village; born at Pawnee 24 May 1922, daughter of Howard B. and Violet M. (Arthur) Austin; a brother Robert died before her; brothers William \"Roger\" (of Binghamton, N.Y.) and A. Dean Austin survived her. Graphic artist at Metal Decor, retired 1994; taught and took classes at the Springfield Art Association; longtime member of Westside Christian Church. Interment 13 Apr 2018, Camp Butler National Cemetery, Section U, Site 574.",
+   "title": "Obituary of Betty R. Walker, transcribed on Find a Grave memorial 188491428",
+   "date": "Feb 2016",
+   "repository": "Find a Grave",
+   "citation": "Newspaper not named in the transcription. Living survivors not repeated here.",
+   "url": "https://www.findagrave.com/memorial/188491428/betty_ruth-walker",
+   "access": "free",
+   "image": "",
+   "transcript": "\"the daughter of Howard B. and Violet M. (Arthur) Austin\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "His own obituary: William R. Austin died Wednesday 11 Sep 2019, aged 91; predeceased by his parents Howard and Violet, his brother Howard and his sister Betty; survived by a brother Arthur; U.S. Air Force staff sergeant; electronics engineer, retired from CAE Link Corporation after 32 years. Buried Vestal Hills Memorial Park, Vestal, Broome Co., N.Y.",
+   "title": "Obituary of William R. Austin, transcribed on Find a Grave memorial 202993027",
+   "date": "Sep 2019",
+   "repository": "Find a Grave",
+   "citation": "Living survivors not repeated here. A contributor's flower icon reads \"S SGT US ARMY\"; the obituary says Air Force.",
+   "url": "https://www.findagrave.com/memorial/202993027/william_roger-austin",
+   "access": "free",
+   "image": "",
+   "transcript": "\"predeceased by his parents Howard and Violet, brother Howard, and sister Betty\"",
+   "confidence": "Proven"
+  }
+ ],
+ "t_williamroger": [
+  {
+   "claim": "His own obituary: William R. Austin died Wednesday 11 Sep 2019, aged 91; predeceased by his parents Howard and Violet, his brother Howard and his sister Betty; survived by a brother Arthur; U.S. Air Force staff sergeant; electronics engineer, retired from CAE Link Corporation after 32 years. Buried Vestal Hills Memorial Park, Vestal, Broome Co., N.Y.",
+   "title": "Obituary of William R. Austin, transcribed on Find a Grave memorial 202993027",
+   "date": "Sep 2019",
+   "repository": "Find a Grave",
+   "citation": "Living survivors not repeated here. A contributor's flower icon reads \"S SGT US ARMY\"; the obituary says Air Force.",
+   "url": "https://www.findagrave.com/memorial/202993027/william_roger-austin",
+   "access": "free",
+   "image": "",
+   "transcript": "\"predeceased by his parents Howard and Violet, brother Howard, and sister Betty\"",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "The 1940 census lists Howard Austin, 53, head, insurance salesman, with his wife Violet M., 44, and four children at home: Betty Ruth 17, \"H Robert\" 15, \"W Roger\" 11 and Arthur Dean 10, all born in Illinois, in a rented house at 2112 [South 5th Street], Springfield.",
+   "title": "1940 U.S. census, Sangamon Co., Ill., Springfield, ED 84-35, sheet 6A, lines 7-12",
+   "date": "18 Apr 1940",
+   "repository": "NARA (T627 roll 885, image 489)",
+   "citation": "Household 78; rent $32.50; Howard: salesman, general insurance, 48 hours, 52 weeks, $2,500 in 1939. Street name read from a cramped margin (Likely); house number clear.",
+   "url": "https://catalog.archives.gov/medialz/census-1940/T627/IL/m-t0627-00885/m-t0627-00885-00489.jpg",
+   "access": "free",
+   "image": "evidence/v-20c-census1940-ed84-35-p6a-austin-lines7-12-crop.jpg",
+   "transcript": "Austin Howard, head, M W 53 ... Violet M, wife, F W 44 ... Betty Ruth, daughter, 17 ... H Robert, son, 15 ... W Roger, son, 11 ... Arthur Dean, son, 10",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "\"Austin, Dean\" stands in the fourth row of the Springfield High School A Cappella Choir under director E. Carl Lundgren; the same yearbook has \"Austin, Roger\" in the Advanced Band (p. 101).",
+   "title": "The Capitoline 1945 (Springfield High School yearbook), p. 98",
+   "date": "1945",
+   "repository": "Internet Archive",
+   "citation": "capitoline1945spri, leaf n101 (p. 98) and n104 (p. 101). Page image not attached: it names classmates who may be living.",
+   "url": "https://archive.org/details/capitoline1945spri",
+   "access": "free",
+   "image": "",
+   "transcript": "FOURTH ROW: ... Austin, Dean ...",
+   "confidence": "Likely"
+  }
+ ],
+ "t_charles_arthur": [
+  {
+   "claim": "Obituary of Charles C. Arthur, 89, of Ramsey, who died in a daughter's home in Herrick; among his daughters, \"Mrs. Violet Austin ... Springfield\"; among his sons, George of Greentown. Find a Grave adds: born 15 Apr 1869, Elk Twp., Vinton Co., Ohio; died 16 Apr 1958; son of William and Harriet (Hawk) Arthurs; married Mettie Lankford 20 Nov 1892, Fayette Co.; twelve children; buried Ramsey Cemetery.",
+   "title": "Decatur Review, 18 Apr 1958, p. 26, col. 2, as transcribed on Find a Grave memorial 56924613",
+   "date": "18 Apr 1958",
+   "repository": "Find a Grave (transcription)",
+   "citation": "Newspaper page itself not read.",
+   "url": "https://www.findagrave.com/memorial/56924613/charles_c-arthur",
+   "access": "free",
+   "image": "",
+   "transcript": "\"daughters, Mrs. Violet Austin, Mrs. Lorraine Turner, Springfield\"",
+   "confidence": "Likely"
+  }
+ ],
+ "t_mettie_lankford": [
+  {
+   "claim": "Obituary of Charles C. Arthur, 89, of Ramsey, who died in a daughter's home in Herrick; among his daughters, \"Mrs. Violet Austin ... Springfield\"; among his sons, George of Greentown. Find a Grave adds: born 15 Apr 1869, Elk Twp., Vinton Co., Ohio; died 16 Apr 1958; son of William and Harriet (Hawk) Arthurs; married Mettie Lankford 20 Nov 1892, Fayette Co.; twelve children; buried Ramsey Cemetery.",
+   "title": "Decatur Review, 18 Apr 1958, p. 26, col. 2, as transcribed on Find a Grave memorial 56924613",
+   "date": "18 Apr 1958",
+   "repository": "Find a Grave (transcription)",
+   "citation": "Newspaper page itself not read.",
+   "url": "https://www.findagrave.com/memorial/56924613/charles_c-arthur",
+   "access": "free",
+   "image": "",
+   "transcript": "\"daughters, Mrs. Violet Austin, Mrs. Lorraine Turner, Springfield\"",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Find a Grave memorial for Violet M. (Arthur) Viar, 1895-1975, Roselawn Memorial Park, \"with Howard Benjamin Austin\"; links parents Charles C. Arthur and Mettie Ann (Lankford) Arthur, and spouses Howard B. Austin and Walter Lee Viar (m. 1962).",
+   "title": "Find a Grave memorial 32046394",
+   "date": "n.d.",
+   "repository": "Find a Grave",
+   "citation": "Contributor links; no marriage record read.",
+   "url": "https://www.findagrave.com/memorial/32046394/violet_m-viar",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "t_william_arthurs": [
+  {
+   "claim": "Obituary of Charles C. Arthur, 89, of Ramsey, who died in a daughter's home in Herrick; among his daughters, \"Mrs. Violet Austin ... Springfield\"; among his sons, George of Greentown. Find a Grave adds: born 15 Apr 1869, Elk Twp., Vinton Co., Ohio; died 16 Apr 1958; son of William and Harriet (Hawk) Arthurs; married Mettie Lankford 20 Nov 1892, Fayette Co.; twelve children; buried Ramsey Cemetery.",
+   "title": "Decatur Review, 18 Apr 1958, p. 26, col. 2, as transcribed on Find a Grave memorial 56924613",
+   "date": "18 Apr 1958",
+   "repository": "Find a Grave (transcription)",
+   "citation": "Newspaper page itself not read.",
+   "url": "https://www.findagrave.com/memorial/56924613/charles_c-arthur",
+   "access": "free",
+   "image": "",
+   "transcript": "\"daughters, Mrs. Violet Austin, Mrs. Lorraine Turner, Springfield\"",
+   "confidence": "Likely"
+  }
+ ],
+ "t_harriet_hawk": [
+  {
+   "claim": "Obituary of Charles C. Arthur, 89, of Ramsey, who died in a daughter's home in Herrick; among his daughters, \"Mrs. Violet Austin ... Springfield\"; among his sons, George of Greentown. Find a Grave adds: born 15 Apr 1869, Elk Twp., Vinton Co., Ohio; died 16 Apr 1958; son of William and Harriet (Hawk) Arthurs; married Mettie Lankford 20 Nov 1892, Fayette Co.; twelve children; buried Ramsey Cemetery.",
+   "title": "Decatur Review, 18 Apr 1958, p. 26, col. 2, as transcribed on Find a Grave memorial 56924613",
+   "date": "18 Apr 1958",
+   "repository": "Find a Grave (transcription)",
+   "citation": "Newspaper page itself not read.",
+   "url": "https://www.findagrave.com/memorial/56924613/charles_c-arthur",
+   "access": "free",
+   "image": "",
+   "transcript": "\"daughters, Mrs. Violet Austin, Mrs. Lorraine Turner, Springfield\"",
+   "confidence": "Likely"
+  }
+ ],
+ "t_viar": [
+  {
+   "claim": "Find a Grave memorial: Walter Lee Viar, born 28 Apr 1888 at Columbus, Adams Co., Ill.; died 25 May 1972 at La Belle, Lewis Co., Mo.; buried Roselawn Memorial Park, Springfield; widower of Rose R. (Leach) Viar (1892-1962); linked spouse Violet M. (Arthur) Viar, \"m. 1962\".",
+   "title": "Find a Grave memorial 100720178",
+   "date": "n.d.",
+   "repository": "Find a Grave",
+   "citation": "Read by stream t-c; not re-opened by the checker.",
+   "url": "https://www.findagrave.com/memorial/100720178/walter_lee-viar",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Find a Grave memorial for Violet M. (Arthur) Viar, 1895-1975, Roselawn Memorial Park, \"with Howard Benjamin Austin\"; links parents Charles C. Arthur and Mettie Ann (Lankford) Arthur, and spouses Howard B. Austin and Walter Lee Viar (m. 1962).",
+   "title": "Find a Grave memorial 32046394",
+   "date": "n.d.",
+   "repository": "Find a Grave",
+   "citation": "Contributor links; no marriage record read.",
+   "url": "https://www.findagrave.com/memorial/32046394/violet_m-viar",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "wanda": [
+  {
+   "claim": "Wanda J. Austin born 8 Jan 1930 in Springfield to Roy and Dorothy Ealy Reed; married Dean Austin 30 Jul 1950; died 4 Dec 2014 at Lewis Memorial Christian Village; burial Oak Ridge.",
+   "title": "Wanda J. Austin obituary",
+   "date": "2014",
+   "repository": "Staab Funeral Homes",
+   "citation": "Online obituary, obId 27864603 (survivors are living and not repeated)",
+   "url": "https://www.staabfuneralhomes.com/obituaries/Wanda-J-Austin?obId=27864603",
+   "access": "free",
+   "image": "",
+   "transcript": "She was born January 8, 1930 in Springfield to Roy and Dorothy Ealy Reed. She married Dean Austin July 30, 1950 and he survives.",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Dean's obituary confirms the marriage to Wanda J. Reed on 30 Jul 1950 and her death on 4 Dec 2014.",
+   "title": "A. Dean Austin obituary",
+   "date": "2025",
+   "repository": "Staab Funeral Homes via Tribute Archive",
+   "citation": "Obituary 45895762",
+   "url": "https://www.tributearchive.com/obituaries/45895762/a.-dean-austin",
+   "access": "free",
+   "image": "",
+   "transcript": "Dean married Wanda J. Reed on July 30, 1950, and they shared a loving marriage until her passing on December 4, 2014.",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Memorial for Wanda Jean Reed Austin, 8 Jan 1930 - 4 Dec 2014, Oak Ridge Block 43, daughter of Roy and Dorothy Ealy Reed.",
+   "title": "Find a Grave memorial 139857853",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Memorial 139857853 (read by stream r-a)",
+   "url": "https://www.findagrave.com/memorial/139857853/wanda_jean-austin",
+   "access": "free",
+   "image": "",
+   "transcript": "Daughter of Roy and Dorothy Ealy Reed",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1930 census index lists Wanda Jean Reed, born about 1930, with parent Dorothy, in the same record run as Samuel Ealy.",
+   "title": "1930 U.S. census index, Sangamon Co., Ill.",
+   "date": "1930",
+   "repository": "Ancestry index (via Alexandria)",
+   "citation": "Record 87634095, collection 6224; page image not read",
+   "url": "https://www.ancestry.com/discoveryui-content/view/87634095:6224",
+   "access": "index only",
+   "image": "",
+   "transcript": "Wanda Jean Reed ... Dorothy",
+   "confidence": "Likely"
+  }
+ ],
+ "r_roy": [
+  {
+   "claim": "Roy R. Reed, born 12 Aug 1909, died 13 Jul 1960, buried Oak Ridge Cemetery; spouse M. Louise Reed (1910-2002). No parents or children linked.",
+   "title": "Find a Grave memorial 158167679",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Memorial 158167679; spouse 158167694",
+   "url": "https://www.findagrave.com/memorial/158167679/roy_r-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "12 Aug 1909 - 13 Jul 1960 (aged 50), Oak Ridge Cemetery",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Dora Reed's 1936 obituary lists her son Roy at Petersburg.",
+   "title": "Obituary of Mrs. Dora Reed, Aug 1936 (paper not named), transcribed on Find a Grave",
+   "date": "1936",
+   "repository": "Find a Grave",
+   "citation": "Memorial 67374748",
+   "url": "https://www.findagrave.com/memorial/67374748/dora-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "five sons, Walter A., Irving D., Russell and Arthur, all of city, and Roy, Petersburg",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Arthur Reed's 1956 obituary lists his brothers Irving and Roy, both of Springfield.",
+   "title": "Obituary of Arthur Reed, Daily Illinois State Journal, 25 Jun 1956, p. 4, transcribed on Find a Grave",
+   "date": "1956",
+   "repository": "Find a Grave",
+   "citation": "Memorial 157014800",
+   "url": "https://www.findagrave.com/memorial/157014800/arthur_lee-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "four brothers, Irving and Roy, both of Springfield; Walter and Russell, both of Michigan",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "1920 census index: Roy R Reed, born about 1910, in the household run of W. B. and Dora E. Reed.",
+   "title": "1920 U.S. census index, Sangamon Co., Ill.",
+   "date": "1920",
+   "repository": "Ancestry index (via Alexandria)",
+   "citation": "Record 89962533, collection 6061; page image not read",
+   "url": "https://www.ancestry.com/discoveryui-content/view/89962533:6061",
+   "access": "index only",
+   "image": "",
+   "transcript": "Roy R Reed, abt 1910",
+   "confidence": "Likely"
+  }
+ ],
+ "r_dorothy": [
+  {
+   "claim": "Dorothy Leona Ealy Skaggs, 12 Feb 1909 Pike Co. - 7 Oct 1997; parents Samuel M. Ealy and Anna Gertrude Amos Ealy; spouse Thomas E. Skaggs (m. 1938); child Wanda Jean Reed Austin.",
+   "title": "Find a Grave memorial 15505147",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Memorial 15505147",
+   "url": "https://www.findagrave.com/memorial/15505147/dorothy_leona-skaggs",
+   "access": "free",
+   "image": "",
+   "transcript": "12 Feb 1909 - 7 Oct 1997 (aged 88); Pike County, Illinois",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Wanda's obituary names her mother as Dorothy Ealy Reed.",
+   "title": "Wanda J. Austin obituary",
+   "date": "2014",
+   "repository": "Staab Funeral Homes",
+   "citation": "obId 27864603",
+   "url": "https://www.staabfuneralhomes.com/obituaries/Wanda-J-Austin?obId=27864603",
+   "access": "free",
+   "image": "",
+   "transcript": "Roy and Dorothy Ealy Reed",
+   "confidence": "Proven"
+  }
+ ],
+ "r_walter": [
+  {
+   "claim": "Walter B. Reed, 24 Feb 1880 - 19 Jun 1971, Oak Hill Cemetery; son of Andrew Reed and Harriet A. Bailey; children by Dora include Roy Raymond.",
+   "title": "Find a Grave memorial 124413729",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Memorial 124413729 (contributor biography)",
+   "url": "https://www.findagrave.com/memorial/124413729/walter_b-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "Walter B was the son of Andrew Reed & Harriet A Bailey (Rochester Cemetery)",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage of Walter B. Reed and Dora Blake, 14 Aug 1901, Menard Co.",
+   "title": "Illinois Statewide Marriage Index, as transcribed on Find a Grave",
+   "date": "1901",
+   "repository": "Find a Grave (index transcription)",
+   "citation": "Memorial 67374748",
+   "url": "https://www.findagrave.com/memorial/67374748/dora-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "REED, WALTER B / BLAKE, DORA 1901-08-14 / MENARD",
+   "confidence": "Likely"
+  }
+ ],
+ "r_dora": [
+  {
+   "claim": "Dora Reed of Fox Road died 24 Aug 1936 at St. John's hospital aged 54, survived by husband Walter B., six children including Roy, her mother Mrs. Otto McMurray and four grandchildren.",
+   "title": "Obituary of Mrs. Dora Reed, Aug 1936, transcribed on Find a Grave",
+   "date": "1936",
+   "repository": "Find a Grave",
+   "citation": "Memorial 67374748",
+   "url": "https://www.findagrave.com/memorial/67374748/dora-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "Survived by husband, Walter B.; one daughter, Mrs. Natalie Gaffigan; five sons",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Death index: born 22 Feb 1882 Streator; father George Blake (England); mother Rebecca Denning (\"Montana\"); 24 years at this place.",
+   "title": "Illinois Death Index 1916-1947, as transcribed on Find a Grave",
+   "date": "1936",
+   "repository": "Find a Grave (index transcription)",
+   "citation": "Memorial 67374748",
+   "url": "https://www.findagrave.com/memorial/67374748/dora-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "Father Name:George Blake ... Mother Name:Rebecca Denning ... Comments:24 yrs at this place",
+   "confidence": "Weak"
+  }
+ ],
+ "r_george_blake": [
+  {
+   "claim": "Death index: born 22 Feb 1882 Streator; father George Blake (England); mother Rebecca Denning (\"Montana\"); 24 years at this place.",
+   "title": "Illinois Death Index 1916-1947, as transcribed on Find a Grave",
+   "date": "1936",
+   "repository": "Find a Grave (index transcription)",
+   "citation": "Memorial 67374748",
+   "url": "https://www.findagrave.com/memorial/67374748/dora-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "Father Name:George Blake ... Mother Name:Rebecca Denning ... Comments:24 yrs at this place",
+   "confidence": "Weak"
+  },
+  {
+   "claim": "Marriage index: George Vincent Blake to Rebecca Ann Denning, 2 Jun 1885, Livingston Co., three years after Dora's birth.",
+   "title": "Illinois Statewide Marriage Index, as transcribed on Find a Grave",
+   "date": "1885",
+   "repository": "Find a Grave (index transcription)",
+   "citation": "Memorial 67374748",
+   "url": "https://www.findagrave.com/memorial/67374748/dora-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "BLAKE, GEORGE VINCENT / DENNING, REBECCA ANN / 1885-06-02 LIVINGSTON",
+   "confidence": "Weak"
+  }
+ ],
+ "r_rebecca_denning": [
+  {
+   "claim": "Death index: born 22 Feb 1882 Streator; father George Blake (England); mother Rebecca Denning (\"Montana\"); 24 years at this place.",
+   "title": "Illinois Death Index 1916-1947, as transcribed on Find a Grave",
+   "date": "1936",
+   "repository": "Find a Grave (index transcription)",
+   "citation": "Memorial 67374748",
+   "url": "https://www.findagrave.com/memorial/67374748/dora-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "Father Name:George Blake ... Mother Name:Rebecca Denning ... Comments:24 yrs at this place",
+   "confidence": "Weak"
+  },
+  {
+   "claim": "Dora Reed of Fox Road died 24 Aug 1936 at St. John's hospital aged 54, survived by husband Walter B., six children including Roy, her mother Mrs. Otto McMurray and four grandchildren.",
+   "title": "Obituary of Mrs. Dora Reed, Aug 1936, transcribed on Find a Grave",
+   "date": "1936",
+   "repository": "Find a Grave",
+   "citation": "Memorial 67374748",
+   "url": "https://www.findagrave.com/memorial/67374748/dora-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "Survived by husband, Walter B.; one daughter, Mrs. Natalie Gaffigan; five sons",
+   "confidence": "Likely"
+  }
+ ],
+ "r_andrewj": [
+  {
+   "claim": "Andrew J. Reed, Co. D, 26th Illinois Infantry, residence Morgan Co., enlisted 3 Mar 1865, mustered out 20 Jul 1865; Wiley J. Reed on the line above.",
+   "title": "Report of the Adjutant General of the State of Illinois (rev. 1900), vol. 2, p. 367",
+   "date": "1900",
+   "repository": "Internet Archive",
+   "citation": "reportofadjutantv2illi, leaf n372",
+   "url": "https://archive.org/details/reportofadjutantv2illi",
+   "access": "free",
+   "image": "evidence/r-b-illinois-adjutant-general-1900-p367-reed-26th-inf-co-d.jpg",
+   "transcript": "Reed, Andrew J. ... Morgan co. ... Mar. 3, '65 ... M.O. July 20, '65",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Index card: Reed, Andrew J., Co. D, 26 Illinois Infantry, Pvt / Pvt.",
+   "title": "Index to Compiled Service Records, Illinois (NARA M539), roll 74",
+   "date": "1861-1865",
+   "repository": "National Archives",
+   "citation": "NAID 49801116",
+   "url": "https://catalog.archives.gov/id/49801116",
+   "access": "free",
+   "image": "evidence/r-b-nara-m539-1861-p1582-andrew-j-reed-26th-ill.jpg",
+   "transcript": "Reed, Andrew J. Co. D, 26 Illinois Inf. Pvt / Pvt",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Andrew J Reed, Aug 1847 Morgan Co. - 9 Jul 1929; parents William Reed and Matilda Crane; spouse Harriet Ann Bailey; pension for shoulder and arm.",
+   "title": "Find a Grave memorial 38698022",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Memorial 38698022",
+   "url": "https://www.findagrave.com/memorial/38698022/andrew_j-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "He received a pension for injuries to his shoulder & arm.",
+   "confidence": "Likely"
+  }
+ ],
+ "r_harriet": [
+  {
+   "claim": "Harriet Ann Bailey Reed, 1849 - 5 Nov 1929, Rochester Cemetery; spouse Andrew J Reed; children Howard Thompson, Lambert H, Walter B., Albert James, Eulalia Herndon.",
+   "title": "Find a Grave memorial 44919721",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Memorial 44919721",
+   "url": "https://www.findagrave.com/memorial/44919721/harriet_ann-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "1849 - 5 Nov 1929, Rochester Cemetery",
+   "confidence": "Likely"
+  }
+ ],
+ "r_williaml": [
+  {
+   "claim": "1850 census index: W L Reid (abt 1817) and Matilda with Mary, Wiley, Andrew (abt 1847) and William, Morgan Co.",
+   "title": "1850 U.S. census index, Morgan Co., Ill.",
+   "date": "1850",
+   "repository": "Ancestry index (via Alexandria)",
+   "citation": "Records 19251971-76, collection 8054; page image not read",
+   "url": "https://www.ancestry.com/discoveryui-content/view/19251975:8054",
+   "access": "index only",
+   "image": "",
+   "transcript": "W L Reid ... Andrew Reid abt 1847",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "William Reed, 1813 - 25 Mar 1887, Arcadia; son of Andrew Reed and Isabella Carlock (contributor).",
+   "title": "Find a Grave memorial 44889151",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Memorial 44889151",
+   "url": "https://www.findagrave.com/memorial/44889151/william-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Weak"
+  }
+ ],
+ "r_matilda": [
+  {
+   "claim": "1850 census index: W L Reid (abt 1817) and Matilda with Mary, Wiley, Andrew (abt 1847) and William, Morgan Co.",
+   "title": "1850 U.S. census index, Morgan Co., Ill.",
+   "date": "1850",
+   "repository": "Ancestry index (via Alexandria)",
+   "citation": "Records 19251971-76, collection 8054; page image not read",
+   "url": "https://www.ancestry.com/discoveryui-content/view/19251975:8054",
+   "access": "index only",
+   "image": "",
+   "transcript": "W L Reid ... Andrew Reid abt 1847",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Matilda Crane Reed, 21 Jan 1814 Kentucky - 1 Jun 1902; children listed include Douglas E. (1863) and Cinderella (1866).",
+   "title": "Find a Grave memorial 44888561",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Memorial 44888561",
+   "url": "https://www.findagrave.com/memorial/44888561/matilda-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "I did not find the parents of Matilda Crane.",
+   "confidence": "Weak"
+  }
+ ],
+ "r_andrew1792": [
+  {
+   "claim": "1850 census index: Andrew Reid (b. 1792) and Isabella (b. 1797) with Arpy, James and Lavina, next after W. L. Reid's household.",
+   "title": "1850 U.S. census index, Morgan Co., Ill.",
+   "date": "1850",
+   "repository": "Ancestry index (via Alexandria)",
+   "citation": "Records 19251977-81, collection 8054; page image not read",
+   "url": "https://www.ancestry.com/discoveryui-content/view/19251977:8054",
+   "access": "index only",
+   "image": "",
+   "transcript": "Andrew Reid 1792; Isabella 1797",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Andrew Reed came to Illinois from Kentucky, died in Morgan Co. 1850-59; married Isabilla Carlock before 1813; children listed Moses (1809), William (1813), Orpha Ann (1824), James (1836).",
+   "title": "Find a Grave memorial 45197343",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Memorial 45197343",
+   "url": "https://www.findagrave.com/memorial/45197343/andrew-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "Before 1813 he married Isabilla Carlock.",
+   "confidence": "Weak"
+  }
+ ],
+ "r_isabella": [
+  {
+   "claim": "1850 census index: Andrew Reid (b. 1792) and Isabella (b. 1797) with Arpy, James and Lavina, next after W. L. Reid's household.",
+   "title": "1850 U.S. census index, Morgan Co., Ill.",
+   "date": "1850",
+   "repository": "Ancestry index (via Alexandria)",
+   "citation": "Records 19251977-81, collection 8054; page image not read",
+   "url": "https://www.ancestry.com/discoveryui-content/view/19251977:8054",
+   "access": "index only",
+   "image": "",
+   "transcript": "Andrew Reid 1792; Isabella 1797",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Andrew Reed came to Illinois from Kentucky, died in Morgan Co. 1850-59; married Isabilla Carlock before 1813; children listed Moses (1809), William (1813), Orpha Ann (1824), James (1836).",
+   "title": "Find a Grave memorial 45197343",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Memorial 45197343",
+   "url": "https://www.findagrave.com/memorial/45197343/andrew-reed",
+   "access": "free",
+   "image": "",
+   "transcript": "Before 1813 he married Isabilla Carlock.",
+   "confidence": "Weak"
+  }
+ ],
+ "r_samuel": [
+  {
+   "claim": "Marriage index: EALY, SAML M to AMOS, ANNIE G, 26 Dec 1889, Sangamon, vol. 6 p. 314.",
+   "title": "Illinois Statewide Marriage Index 1763-1900",
+   "date": "1889",
+   "repository": "Illinois Secretary of State",
+   "citation": "Vol. 006 p. 0314 (read by stream r-c)",
+   "url": "https://apps.ilsos.gov/isavital/marriagesrch.jsp",
+   "access": "free (index)",
+   "image": "",
+   "transcript": "EALY, SAML M - AMOS, ANNIE G - 1889-12-26 - SANGAMON",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Samuel M. Ealy, 1865 - 5 Sep 1951; married Anna Gertrude Amos 26 Dec 1889; children Della, Elda, Marion, Dorothy Leona, Thelma.",
+   "title": "Find a Grave memorial 15505000",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Memorial 15505000",
+   "url": "https://www.findagrave.com/memorial/15505000/samuel_m-ealy",
+   "access": "free",
+   "image": "",
+   "transcript": "He married Anna Gertrude Amos 26 December 1889 in Springfield, IL.",
+   "confidence": "Likely"
+  }
+ ],
+ "r_anna": [
+  {
+   "claim": "Anna Gertrude Amos Ealy, 28 Dec 1869 Springfield - 7 Dec 1943; daughter of Thomas and Eva Elizabeth Ealey Amos.",
+   "title": "Find a Grave memorial 15504968",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Memorial 15504968",
+   "url": "https://www.findagrave.com/memorial/15504968/anna_gertrude-ealy",
+   "access": "free",
+   "image": "",
+   "transcript": "Daughter of Thomas and Eva Elizabeth Ealey Amos.",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage index: EALY, SAML M to AMOS, ANNIE G, 26 Dec 1889, Sangamon, vol. 6 p. 314.",
+   "title": "Illinois Statewide Marriage Index 1763-1900",
+   "date": "1889",
+   "repository": "Illinois Secretary of State",
+   "citation": "Vol. 006 p. 0314 (read by stream r-c)",
+   "url": "https://apps.ilsos.gov/isavital/marriagesrch.jsp",
+   "access": "free (index)",
+   "image": "",
+   "transcript": "EALY, SAML M - AMOS, ANNIE G - 1889-12-26 - SANGAMON",
+   "confidence": "Proven"
+  }
+ ],
+ "r_thomas_amos": [
+  {
+   "claim": "Thomas Amos, 1825 England - 17 Dec 1909; married Eva Elizabeth Ealey 5 Nov 1865 in Sangamon Co.; no stone.",
+   "title": "Find a Grave memorial 15504791",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Memorial 15504791",
+   "url": "https://www.findagrave.com/memorial/15504791/thomas-amos",
+   "access": "free",
+   "image": "",
+   "transcript": "Married Eva Elizabeth Ealey 05 November 1865 in Sangamon Co., Illinois.",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage index: AMOS, THOMAS to HAILEY, ELIZABETH, 5 Nov 1865, Sangamon, license 1597.",
+   "title": "Illinois Statewide Marriage Index 1763-1900",
+   "date": "1865",
+   "repository": "Illinois Secretary of State",
+   "citation": "License 1597 (read by stream r-c)",
+   "url": "https://apps.ilsos.gov/isavital/marriagesrch.jsp",
+   "access": "free (index)",
+   "image": "",
+   "transcript": "AMOS, THOMAS - HAILEY, ELIZABETH - 1865-11-05",
+   "confidence": "Likely"
+  }
+ ],
+ "r_eva": [
+  {
+   "claim": "Eva Elizabeth Ealey Amos, 28 Oct 1847 Indiana - 4 Jun 1925; daughter of John and Charlotte Temple McIntyre Ealey; married Thomas Amos 5 Nov 1865.",
+   "title": "Find a Grave memorial 15504735",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Memorial 15504735",
+   "url": "https://www.findagrave.com/memorial/15504735/eva_elizabeth-amos",
+   "access": "free",
+   "image": "",
+   "transcript": "Eva was the daughter of John and Charlotte Temple McIntyre Ealey.",
+   "confidence": "Likely"
+  }
+ ],
+ "r_charlotte": [
+  {
+   "claim": "Charlotte Ealey died 30 Apr 1904 aged 82 years 22 days at the residence of her daughter Mrs. Elizabeth Amos; eight children survived; burial Old Salem cemetery. The transcription contains modern additions and is not verbatim.",
+   "title": "Obituary of Mrs. Charlotte Temple (McIntire) Ealey, 1904, transcribed on Find a Grave",
+   "date": "1904",
+   "repository": "Find a Grave",
+   "citation": "Memorial 99082931 (newspaper not named)",
+   "url": "https://www.findagrave.com/memorial/99082931/charlotte_temple-ealey",
+   "access": "free",
+   "image": "",
+   "transcript": "died Saturday, April 30, 1904, at the residence of her daughter, Mrs. Elizabeth Amos",
+   "confidence": "Likely"
+  }
+ ],
+ "r_john_ealey": [
+  {
+   "claim": "Charlotte Ealey died 30 Apr 1904 aged 82 years 22 days at the residence of her daughter Mrs. Elizabeth Amos; eight children survived; burial Old Salem cemetery. The transcription contains modern additions and is not verbatim.",
+   "title": "Obituary of Mrs. Charlotte Temple (McIntire) Ealey, 1904, transcribed on Find a Grave",
+   "date": "1904",
+   "repository": "Find a Grave",
+   "citation": "Memorial 99082931 (newspaper not named)",
+   "url": "https://www.findagrave.com/memorial/99082931/charlotte_temple-ealey",
+   "access": "free",
+   "image": "",
+   "transcript": "died Saturday, April 30, 1904, at the residence of her daughter, Mrs. Elizabeth Amos",
+   "confidence": "Likely"
+  }
+ ],
+ "r_robert_mcintire": [
+  {
+   "claim": "Charlotte's Find a Grave obituary transcription names her parents as Robert McIntire (1791-1830) and Nancy (Berry) McIntyre (1786-1843); the parenthetical dates are not 1904 newspaper text.",
+   "title": "Find a Grave memorial 99082931",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Memorial 99082931",
+   "url": "https://www.findagrave.com/memorial/99082931/charlotte_temple-ealey",
+   "access": "free",
+   "image": "",
+   "transcript": "the daughter of Robert McIntire/McIntyre (1791-1830) and Nancy (Berry) McIntyre (1786-1843)",
+   "confidence": "Weak"
+  }
+ ],
+ "r_nancy_berry": [
+  {
+   "claim": "Charlotte's Find a Grave obituary transcription names her parents as Robert McIntire (1791-1830) and Nancy (Berry) McIntyre (1786-1843); the parenthetical dates are not 1904 newspaper text.",
+   "title": "Find a Grave memorial 99082931",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Memorial 99082931",
+   "url": "https://www.findagrave.com/memorial/99082931/charlotte_temple-ealey",
+   "access": "free",
+   "image": "",
+   "transcript": "the daughter of Robert McIntire/McIntyre (1791-1830) and Nancy (Berry) McIntyre (1786-1843)",
+   "confidence": "Weak"
   }
  ]
 }
