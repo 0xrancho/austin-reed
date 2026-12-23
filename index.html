@@ -5,9 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Austin-Reed Family Heritage Archive</title>
 <meta name="claude:search" content="A family history archive with an interactive family tree. Click a person to see their dates, the records behind each fact with a confidence rating, and their story. It looks like a printed heritage book with a clickable tree. Also called a genealogy site or ancestry tree.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="family-chart.css">
-<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="experiences/shared/fonts/cormorant-garamond.woff" as="font" type="font/woff" crossorigin>
 <style>
 /* VOICE: careful archivist — calm, exact, every link labelled by how sure we are.
    IDEA: a pedigree chart on a research desk: cream paper, iron-gall ink, an archivist's red pencil.
@@ -56,12 +55,13 @@ button{font:inherit}
 .chip{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;color:var(--on-chip);margin-right:6px;line-height:1.4}
 .chip.Proven{background:var(--proven)}.chip.Likely{background:var(--likely)}.chip.Weak{background:var(--weak)}
 </style>
+<link rel="stylesheet" href="brand/brand.css">
 </head>
 <body>
 <div id="page">
 <header class="band">
 <nav class="sitenav" aria-label="Site"><a href="./" aria-current="page">Family tree</a><a href="stories/">Stories</a><a href="timeline.html">Timeline</a><a href="people/">Name index</a><a href="experiences/">Experiences</a></nav>
-<h1>The Austin-Reed Family Heritage Archive</h1>
+<h1><span class="kicker" aria-hidden="true">A family archive · Macon County, Illinois</span>The Austin-Reed <em>Family Heritage Archive</em></h1>
 <div class="intro">
 <p class="lede">This archive starts with Howard Benjamin Austin (1886–1962), named Illinois's first poet laureate in 1936, and follows his family back to the founding of Macon County. His grandparents William A. Austin and Eleanor Warnick, and Eleanor's father Sheriff William Warnick, lived beside the Lincoln family in the winter of the deep snow, 1830–31. Every claim below is rated by the record behind it.</p>
 </div>

@@ -1,0 +1,169 @@
+/* Austin-Reed archive brand: the look of the Decatur survey map.
+   Palette, type and grain come from experiences/shared (shared.css, world.css); the map is
+   brand/decatur-map.svg, rendered from experiences/shared/world.js by brand/make-map.mjs.
+   Loaded only by the Austin-Reed site (family-tree.html, and build-index.py when brand/ exists).
+   Rules are prefixed `html` so they win over the page's own inline styles without !important. */
+@font-face{font-family:Cormorant;src:url(../experiences/shared/fonts/cormorant-garamond.woff) format("woff");font-display:swap}
+@font-face{font-family:Cormorant;src:url(../experiences/shared/fonts/cormorant-garamond-italic.woff) format("woff");font-style:italic;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(../experiences/shared/fonts/dm-sans.woff) format("woff");font-display:swap}
+@font-face{font-family:"DM Sans";src:url(../experiences/shared/fonts/dm-sans-bold.woff) format("woff");font-weight:700;font-display:swap}
+
+html:root{color-scheme:dark;
+ --bg:#142329;--surface:#1a2d32;--surface-2:#17282d;--deep:#102027;--muted:#babeb3;--gold:#e2bc79;--gold-hi:#efd39c;
+ --sage:#84968b;--river:#729999;--clay:#c98a7c;--gline:rgba(226,188,121,.25);
+ --serif:Cormorant,Georgia,serif;--sans:"DM Sans",system-ui,sans-serif;
+ /* the archive's own names, mapped onto the map palette */
+ --paper:var(--bg);--desk:#16272c;--card:var(--surface);--ink:#f4ebdd;--soft:var(--muted);--line:#7d8f84;
+ --rule:rgba(226,188,121,.18);--accent:var(--gold);--on-accent:#142329;--on-chip:#142329;
+ --male:#8fb5b3;--female:var(--clay);
+ /* grade colours: experiences/shared/shared.css .grade */
+ --proven:#9fd0a6;--likely:#e2bc79;--weak:#e59a86;--trad:#c9a9d6}
+
+html body{background:var(--bg) url(../experiences/shared/grain.svg);background-blend-mode:soft-light;color:var(--ink);font-family:var(--sans);font-size:16px}
+html body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+ background:linear-gradient(90deg,rgba(192,160,106,.05) 1px,transparent 1px) 0 0/152px 114px,linear-gradient(rgba(192,160,106,.05) 1px,transparent 1px) 0 0/152px 114px}
+html body>*{position:relative;z-index:1}
+html h1,html h2,html h3{font-family:var(--serif);font-weight:600;letter-spacing:0;color:var(--ink)}
+html h1 em,html h2 em{font-style:italic;font-weight:500;color:var(--gold)}
+html a{color:var(--gold);text-underline-offset:4px;text-decoration-color:rgba(226,188,121,.45)}
+html a:hover{text-decoration-color:var(--gold)}
+html :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* evidence grades: outlined pills, the experiences' .grade look; the words never change */
+html .chip{background:transparent!important;border:1px solid currentColor;border-radius:2rem;padding:.12rem .48rem .14rem;font:700 .68rem/1.35 var(--sans);
+ letter-spacing:.08em;text-transform:uppercase;vertical-align:.12em;white-space:nowrap}
+html .chip.Proven{color:var(--proven)}html .chip.Likely{color:var(--likely)}html .chip.Weak{color:var(--weak)}html .chip.Tradition{color:var(--trad)}
+
+/* small caps kicker, gold, as on the map pages */
+.kicker{display:block;margin:0 0 14px;color:var(--gold);font:700 12px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+
+/* ---------- home: the map as hero ---------- */
+html header.band{position:relative;isolation:isolate;max-width:none;margin:0;padding:clamp(22px,3.4vw,44px) max(5vw,16px) clamp(36px,5vw,64px);overflow:hidden;border-bottom:1px solid var(--gline);min-height:min(640px,92svh)}
+html header.band::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;right:-4%;width:max(1100px,80%);
+ background:url(decatur-map.svg) 100% 50%/cover no-repeat;
+ -webkit-mask-image:radial-gradient(ellipse at 70% 48%,#000 24%,#000e 44%,#0008 62%,transparent 84%);mask-image:radial-gradient(ellipse at 70% 48%,#000 24%,#000e 44%,#0008 62%,transparent 84%)}
+html header.band::after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,var(--bg) 8%,rgba(20,35,41,.78) 38%,rgba(20,35,41,.06) 70%)}
+html header.band>*{max-width:1340px}
+html body.drawer-open header.band::before{right:-30%}
+html header.band h1{text-shadow:0 2px 22px rgba(20,35,41,.9);font-size:clamp(42px,6vw,82px);font-weight:500;line-height:.98;margin-top:clamp(20px,4vw,56px)}
+html header.band h1 em{display:block}
+html .lede{font-size:17px;line-height:1.65;color:var(--ink)}
+html header .lede:first-of-type::first-letter{font:500 3.7em/.78 var(--serif);color:var(--gold);margin:6px 10px 0 0}
+html .sitenav a,html nav.site a{color:var(--muted);font-weight:500;letter-spacing:.02em}
+html .sitenav a:hover,html nav.site a:hover{color:var(--gold)}
+html .sitenav a[aria-current],html nav.site a[aria-current]{color:var(--gold);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:9px}
+html .index-card{background:rgba(23,40,45,.84);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);border:1px solid var(--gline);border-top:2px solid var(--gold);border-radius:3px}
+html .index-card h2{font:600 21px/1.1 var(--serif);color:var(--gold-hi)}
+html .linebtn b{font:600 19px/1.2 var(--serif);color:var(--gold)}
+html .index-card li{border-top-color:var(--rule)}
+@media (min-width:960px){
+ html header.band{display:grid;grid-template-columns:minmax(0,60ch) minmax(260px,360px);justify-content:space-between;column-gap:56px}
+ html header.band .sitenav{grid-column:1/-1}
+ html header.band h1{grid-column:1/-1;max-width:14ch}
+ html header.band .intro{grid-column:1;grid-row:3}
+ html .index-card{grid-column:2;grid-row:3;margin-top:4px}
+}
+
+/* ---------- home: the tree drawn on the map ---------- */
+html #explore h2{font-size:clamp(30px,3vw,40px);font-weight:500}
+html .xchart{background:linear-gradient(rgba(19,33,38,.8),rgba(19,33,38,.86)),
+ linear-gradient(90deg,rgba(192,160,106,.09) 1px,transparent 1px) 0 0/152px 114px,
+ linear-gradient(rgba(192,160,106,.09) 1px,transparent 1px) 0 0/152px 114px,
+ url(decatur-map.svg) 50% 50%/cover,var(--bg);
+ border:1px solid var(--gline);border-radius:3px;box-shadow:inset 0 0 90px rgba(10,19,24,.7);font-family:var(--sans);
+ --background-color:transparent;--genderless-color:var(--sage)}
+html #FamilyChart div.card-inner{background:rgba(26,45,50,.94)!important;color:var(--ink)!important;border:1px solid rgba(132,150,139,.55);border-top:3px solid var(--sage);border-radius:2px;
+ box-shadow:0 6px 18px rgba(8,16,20,.45)}
+html #FamilyChart div.card-male div.card-inner{border-top-color:var(--male)}
+html #FamilyChart div.card-female div.card-inner{border-top-color:var(--female)}
+html #FamilyChart .card-label>div:first-child{font:600 17px/1.12 var(--serif);color:var(--gold-hi)}
+html #FamilyChart .card-label>div{font-size:13px}
+html #FamilyChart .card-label>div:nth-child(3){color:var(--muted);font-size:12.5px}
+html #FamilyChart .card-main div.card-inner{border-color:var(--gold);box-shadow:0 0 0 1.5px var(--gold),0 0 34px rgba(226,188,121,.28),0 6px 18px rgba(8,16,20,.5)}
+html #FamilyChart div.card-inner.f3-path-to-main{outline:2px solid var(--gold)}
+html #FamilyChart .card:focus-visible div.card-inner{outline:2px solid var(--ink)}
+html #FamilyChart path.link{stroke:#93a493!important;stroke-width:1.3;opacity:.75}
+html #FamilyChart path.link.f3-path-to-main{stroke:var(--gold)!important;stroke-width:3;opacity:1}
+
+html .xinfo{background:rgba(23,40,45,.94);border:1px solid var(--gline);border-top:2px solid var(--gold);border-radius:3px}
+html .xinfo h3{font-size:28px;font-weight:600;line-height:1.05}
+html .xinfo .rel{color:var(--gold);letter-spacing:.12em;font-size:11.5px}
+html .tag{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+html .pbtn{border:1px solid var(--gline);border-radius:3px;background:transparent;color:var(--gold);font-weight:700}
+html .pbtn:hover{border-color:var(--gold);background:rgba(226,188,121,.1);color:var(--gold)}
+html .btnrow .pbtn:first-child{background:var(--gold);border-color:var(--gold);color:var(--on-accent)}
+html .btnrow .pbtn:first-child:hover{background:var(--gold-hi)}
+html .xqbox input{background:var(--deep);border:1px solid var(--gline);border-radius:3px;color:var(--ink)}
+html .xqbox input::placeholder{color:var(--muted)}
+html .xqbox input:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+html #xqres{background:var(--surface-2);border:1px solid var(--gline);border-radius:3px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+html #xqres li[aria-selected=true],html #xqres li:hover{background:rgba(226,188,121,.12)}
+html #xqres li b{font:600 19px/1.15 var(--serif);color:var(--ink)}
+html .xjump .jlab{color:var(--gold);letter-spacing:.14em}
+html .xjump button{background:transparent;border:1px solid var(--gline);border-radius:2px;color:var(--ink)}
+html .xjump button:hover{border-color:var(--gold);color:var(--gold)}
+html .xjump button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--on-accent);font-weight:700}
+
+/* evidence drawer: the experiences' dialog */
+html .evdrawer{background:var(--surface-2);border-left:1px solid var(--gline)}
+html .evhead{border-bottom-color:var(--gline);background:var(--surface-2)}
+html .evwho{color:var(--gold);letter-spacing:.12em}
+html .evhead h2{font-size:clamp(28px,3vw,36px);font-weight:500;line-height:1.02}
+html .evx{background:transparent;border:1px solid var(--gline)}
+html .evx:hover{border-color:var(--gold);color:var(--gold)}
+html .evtabs button[aria-selected=true]{color:var(--gold);border-bottom-color:var(--gold)}
+html .ev{border-bottom-color:var(--rule)}
+html .ev h3{font:600 21px/1.15 var(--serif)}
+html .ev blockquote{background:rgba(226,188,121,.05);border-left:2px solid var(--gold);font-family:var(--serif);font-size:17px}
+html .ev img{background:#e0d8c8;border:1px solid var(--gline);border-radius:2px}
+html .story p{font-family:var(--serif);font-size:20px;line-height:1.6;color:#efe6d6}
+html .evbody .story p:first-child::first-letter{float:left;font:500 3.6em/.8 var(--serif);color:var(--gold);margin:5px 10px 0 0}
+html .srcs{border-top-color:var(--gline)}
+html .srcs h3{font-family:var(--sans);color:var(--gold)}
+html .evscrim{background:rgba(10,19,24,.72)}
+html footer.band{border-top:1px solid var(--gline);margin-top:28px;padding-top:24px!important;max-width:none}
+
+/* ---------- generated pages: stories, people, timeline, name index ---------- */
+html body.ar-page::before{content:"";position:absolute;z-index:0;top:0;left:0;right:0;height:430px;pointer-events:none;
+ background:url(decatur-map.svg) 78% 46%/max(1100px,100%) auto no-repeat;opacity:.55;
+ -webkit-mask-image:linear-gradient(#000 20%,rgba(0,0,0,.5) 55%,transparent);mask-image:linear-gradient(#000 20%,rgba(0,0,0,.5) 55%,transparent)}
+html body.ar-page.pg-stories::before{opacity:.78;height:520px}
+html body.ar-page .wrap{max-width:900px}
+html nav.site{border-bottom:1px solid var(--gline);padding-bottom:14px;margin-bottom:clamp(34px,7vw,96px)}
+html body.ar-page h1{font-size:clamp(40px,6vw,68px);font-weight:500;line-height:1.02;text-wrap:balance;text-shadow:0 2px 18px rgba(20,35,41,.85)}
+html body.ar-page h2{font-size:clamp(26px,3vw,32px);font-weight:600;color:var(--gold-hi);margin-top:1.7em;padding-top:.5em;border-top:1px solid var(--rule)}
+html body.ar-page h1+p.soft{font:italic 500 clamp(21px,2.4vw,25px)/1.35 var(--serif);color:var(--gold);max-width:44ch;text-shadow:0 2px 12px rgba(20,35,41,.9)}
+html .crumb{color:var(--muted);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase}
+html .crumb a{color:var(--gold);text-decoration:none}
+html .soft{color:var(--muted)}
+html body.ar-page .tag{color:var(--muted);background:none;border:0;padding:0;margin:0;font-size:13px;border-radius:0;font-weight:400;display:inline}
+html body.ar-page .story{margin-top:28px}
+html body.ar-page .story p{max-width:64ch;font-size:clamp(19px,1.6vw,21px);line-height:1.62}
+html body.ar-page .story p:first-child::first-letter{float:left;font:500 4.1em/.78 var(--serif);color:var(--gold);margin:6px 12px 0 0}
+html body.ar-page .story b{font-weight:700;color:#fff6e6}
+html .card{background:rgba(26,45,50,.78);border:1px solid var(--gline);border-radius:2px}
+html li.card>a b{font:600 21px/1.2 var(--serif)}
+html li.card>a{text-decoration:none}
+html ol.src li,html .facts li{color:#e6dccb}
+html .tl{border-left:1px solid var(--gline)}
+html .tl li::before{background:var(--bg);border:1.5px solid var(--gold);width:9px;height:9px;left:-5.5px}
+html .tl .yr{font:600 20px var(--serif);color:var(--gold);font-variant-numeric:tabular-nums;margin-right:4px}
+html .filters button{background:transparent;border:1px solid var(--gline);border-radius:2px;color:var(--ink)}
+html .filters button:hover{border-color:var(--gold);color:var(--gold)}
+html .filters button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--on-accent);font-weight:700}
+html .az a{font:600 22px var(--serif);text-decoration:none}
+html footer{border-top-color:var(--gline);color:var(--muted)}
+
+@media (max-width:860px){
+ html header.band{min-height:0}
+ html header.band::before{width:150%;right:-50%;opacity:.7}
+ html header.band::after{background:linear-gradient(180deg,rgba(20,35,41,.35),rgba(20,35,41,.86) 55%,var(--bg))}
+ html .xinfo{border-top-width:2px}
+}
+@media (max-width:600px){
+ html header.band h1{font-size:clamp(38px,11vw,52px)}
+ html body.ar-page::before{height:300px;background-size:760px auto;background-position:70% 30%}
+ html nav.site{margin-bottom:40px}
+ html body.ar-page .story p{font-size:19px}
+ html .story p{font-size:18.5px}
+}
