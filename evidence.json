@@ -2123,6 +2123,30 @@
    "image": "",
    "transcript": "",
    "confidence": "Proven"
+  },
+  {
+   "claim": "Half-tone portrait captioned 'W. A. Austin. At the age of 68.'",
+   "title": "Find a Grave memorial 30831392",
+   "date": "2009",
+   "repository": "Find a Grave",
+   "citation": "memorial 30831392, photo added 10 Jul 2009",
+   "url": "https://www.findagrave.com/memorial/30831392",
+   "access": "free",
+   "image": "evidence/cous-h-fg30831392-wa-austin-portrait-age68.jpg",
+   "transcript": "W. A. Austin. At the age of 68.",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "Joint stone 'WILLIAM A. AUSTIN / APR. 28, 1806 / MAR. 5, 1892 / SARAH A. AUSTIN / NOV. 12, 1827 / DEC. 5, 1894', Brown Cemetery.",
+   "title": "Find a Grave memorial 30831392",
+   "date": "2008",
+   "repository": "Find a Grave",
+   "citation": "memorial 30831392, photo 2008",
+   "url": "https://www.findagrave.com/memorial/30831392",
+   "access": "free",
+   "image": "evidence/cous-h-fg30831392-wa-austin-sarah-stone-2008.jpg",
+   "transcript": "",
+   "confidence": "Proven"
   }
  ],
  "eleanor": [
@@ -2613,6 +2637,18 @@
    "image": "evidence/e-benjamin-r-austin-smith-1876-p246-benj-r-and-wm-a-sketches.jpg",
    "transcript": "",
    "confidence": "Likely"
+  },
+  {
+   "claim": "Marriage AUSTIN, EDMINSTON / SEGAR, SARAH, 9 Feb 1866, Macon.",
+   "title": "Illinois Statewide Marriage Index, 1763-1900",
+   "date": "1866",
+   "repository": "Illinois State Archives",
+   "citation": "groom Austin E",
+   "url": "https://apps.ilsos.gov/isavital/marriagesrch.jsp",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Proven"
   }
  ],
  "joseph": [
@@ -3655,6 +3691,42 @@
    "image": "evidence/d-william-a-austin-census1850-maconil-n20-wm-a-austin-household.jpg",
    "transcript": "",
    "confidence": "Proven"
+  },
+  {
+   "claim": "Sketch of Joseph Austin: farmer, carpenter, blacksmith; two marriages; children; uncle Benjamin Austin lent Lincoln books.",
+   "title": "W. E. Nelson, City of Decatur and Macon County (1910), vol. 2",
+   "date": "1910",
+   "repository": "Internet Archive",
+   "citation": "pp. 717-719",
+   "url": "https://archive.org/details/cityofdecaturmac02nels",
+   "access": "free",
+   "image": "evidence/cous-b-nelson1910v2-p719-joseph-austin-children.jpg",
+   "transcript": "Benjamin Austin, an uncle of our subject, was the first justice of the peace in Decatur, and it was from his office that Abraham Lincoln borrowed the books that developed his taste for the study of law",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Flat marker 'FATHER / JOSEPH AUSTIN / OCT. 31, 1838 / NOV. 4, 1913', Brown Cemetery, Blue Mound.",
+   "title": "Find a Grave memorial 30833814",
+   "date": "2008",
+   "repository": "Find a Grave",
+   "citation": "memorial 30833814, photo 2008",
+   "url": "https://www.findagrave.com/memorial/30833814",
+   "access": "free",
+   "image": "evidence/cous-b-findagrave-2008-p1-joseph-austin-1837-1913-stone.jpg",
+   "transcript": "FATHER / JOSEPH AUSTIN / OCT. 31, 1838 / NOV. 4, 1913",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Joseph Austin's family record: both marriages and all fourteen children with dates.",
+   "title": "Dean T. Austin, 'Family Records', The A-Ki-Ki 8:3 (Sep 1977)",
+   "date": "1977",
+   "repository": "Kankakee Valley Genealogical Society",
+   "citation": "p. 100",
+   "url": "https://kvgs.org/theakiki/tkkv8n3.pdf",
+   "access": "free",
+   "image": "evidence/cous-b-akiki-1977-p100-joseph-austin-family-record.jpg",
+   "transcript": "",
+   "confidence": "Likely"
   }
  ],
  "tjaustin": [
@@ -3669,6 +3741,18 @@
    "image": "evidence/g-lincoln-1830-31-nelson-decatur-macon-1910-v2-p629-wm-a-austin-lincoln-books.jpg",
    "transcript": "",
    "confidence": "Weak"
+  },
+  {
+   "claim": "Joint stone 'AUSTIN / THOMAS J. 1853-1926 / ISABELLE 1860-1946', Brown Cemetery.",
+   "title": "Find a Grave memorial 30833995",
+   "date": "2009",
+   "repository": "Find a Grave",
+   "citation": "memorial 30833995, photo 2009",
+   "url": "https://www.findagrave.com/memorial/30833995",
+   "access": "free",
+   "image": "evidence/cous-e-findagrave-tj-austin-stone-brown-cem.jpg",
+   "transcript": "AUSTIN / THOMAS J. 1853-1926 / ISABELLE 1860-1946",
+   "confidence": "Proven"
   }
  ],
  "walter": [
@@ -3929,6 +4013,484 @@
    "repository": "Illinois State Archives (online index)",
    "citation": "Searched by bride and groom Warnick",
    "url": "https://apps.ilsos.gov/isavital/marriageSearch.do",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Proven"
+  }
+ ],
+ "wa_lettecia": [
+  {
+   "claim": "Smith's family register prints 'Lettecia J. was born July 3, 1834; died Sept. 20, 1835.'",
+   "title": "J. W. Smith, History of Macon County (1876)",
+   "date": "1876",
+   "repository": "Internet Archive",
+   "citation": "p. 246",
+   "url": "https://archive.org/details/historyofmaconco00smit",
+   "access": "free",
+   "image": "evidence/d-william-a-austin-smith1876-p246-wm-a-austin-sketch.jpg",
+   "transcript": "Lettecia J. was born July 3, 1834; died Sept. 20, 1835.",
+   "confidence": "Proven"
+  }
+ ],
+ "wa_mary": [
+  {
+   "claim": "Smith prints 'May E. was born May 3, 1836; died June 13, 1840.'",
+   "title": "J. W. Smith, History of Macon County (1876)",
+   "date": "1876",
+   "repository": "Internet Archive",
+   "citation": "p. 246",
+   "url": "https://archive.org/details/historyofmaconco00smit",
+   "access": "free",
+   "image": "evidence/d-william-a-austin-smith1876-p246-wm-a-austin-sketch.jpg",
+   "transcript": "May E. was born May 3, 1836; died June 13, 1840.",
+   "confidence": "Proven"
+  }
+ ],
+ "wa_henrietta": [
+  {
+   "claim": "Marriage of Elias T. Ogden and Henrietta Austin, Macon County, 16 Feb 1860.",
+   "title": "Illinois Statewide Marriage Index, 1763-1900",
+   "date": "1860",
+   "repository": "Illinois State Archives",
+   "citation": "OGDEN, ELIAS T to AUSTIN, HENRIETTA, 1860-02-16, Macon",
+   "url": "https://apps.ilsos.gov/isavital/marriagesrch.jsp",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Henrietta Lucinda (Austin) Ogden, b. 18 Nov 1832, d. 20 Dec 1894, Zion Cemetery, Dent Co., Mo.; daughter of 'William Alford Austin' and Eleanor Warnick per a great-granddaughter's DAR data.",
+   "title": "Find a Grave memorial 165873890",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "memorial 165873890",
+   "url": "https://www.findagrave.com/memorial/165873890",
+   "access": "free",
+   "image": "evidence/cous-a-fg165873890-henrietta-ogden-stone.jpg",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_elias_ogden_1835": [
+  {
+   "claim": "Granite marker reading 'E. T. & H. L. OGDEN 1835 - 1899'.",
+   "title": "Find a Grave memorial 47079414",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "memorial 47079414, stone photo",
+   "url": "https://www.findagrave.com/memorial/47079414",
+   "access": "free",
+   "image": "evidence/cous-a-fg47079414-elias-t-ogden-stone.jpg",
+   "transcript": "E. T. & H. L. OGDEN 1835 - 1899",
+   "confidence": "Proven"
+  }
+ ],
+ "c_william_ogden_1869": [
+  {
+   "claim": "Obituary: 'son of Thomas and Henrietta Ogden, was born at Decatur, Ill., Jan. 26, 1869'; 'He moved to Licking with his parents when 16 years of age.'",
+   "title": "Licking (Mo.) News, July 1948, obituary of William A. Ogden",
+   "date": "1948",
+   "repository": "Find a Grave",
+   "citation": "clipping on memorial 47079419 (paper and page not shown)",
+   "url": "https://www.findagrave.com/memorial/47079419",
+   "access": "free",
+   "image": "evidence/cous-a-fg47079419-william-a-ogden-stone.jpg",
+   "transcript": "son of Thomas and Henrietta Ogden, was born at Decatur, Ill., Jan. 26, 1869 ... He moved to Licking with his parents when 16 years of age.",
+   "confidence": "Proven"
+  }
+ ],
+ "wa_george": [
+  {
+   "claim": "George Washington Austin, b. 21 Aug 1841, d. 15 May 1860; among the children who 'died without issue, or marriage'; buried in Hall Cemetery.",
+   "title": "Dean T. Austin, 'Family Records', The A-Ki-Ki 8:3 (Sep 1977)",
+   "date": "1977",
+   "repository": "Kankakee Valley Genealogical Society",
+   "citation": "pp. 96-97",
+   "url": "https://kvgs.org/theakiki/tkkv8n3.pdf",
+   "access": "free",
+   "image": "evidence/cous-b-akiki-1977-p97-george-w-and-burials-notes.jpg",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_virginia_stevens_1860": [
+  {
+   "claim": "'Mary had a granddaughter named Virginia Stevens, who married her father's first cousin, the oldest son of Eleanor Warnick Austin.'",
+   "title": "Dean T. Austin, 'Family Records', The A-Ki-Ki 8:3 (Sep 1977)",
+   "date": "1977",
+   "repository": "Kankakee Valley Genealogical Society",
+   "citation": "p. 99",
+   "url": "https://kvgs.org/theakiki/tkkv8n3.pdf",
+   "access": "free",
+   "image": "evidence/cous-b-akiki-1977-p99-warnick-virginia-stevens-note.jpg",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_thomas_austin_1900": [
+  {
+   "claim": "Thomas Everett Austin's family: marriage to Verna Gladys Miller and eight children, written by his son Dean.",
+   "title": "Dean T. Austin, 'Family Records', The A-Ki-Ki 8:3 (Sep 1977)",
+   "date": "1977",
+   "repository": "Kankakee Valley Genealogical Society",
+   "citation": "p. 101",
+   "url": "https://kvgs.org/theakiki/tkkv8n3.pdf",
+   "access": "free",
+   "image": "evidence/cous-b-akiki-1977-p101-thomas-everett-family-dean-t-austin-note.jpg",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Ancestral chart of Thomas Everett Austin back through Joseph, W. A. Austin, Eleanor Warnick, F. M. Stevens and Mary Dillard Warnick.",
+   "title": "The A-Ki-Ki 9:1 (1978)",
+   "date": "1978",
+   "repository": "Kankakee Valley Genealogical Society",
+   "citation": "pp. 16-17",
+   "url": "https://kvgs.org/theakiki/tkkv9n1.pdf",
+   "access": "free",
+   "image": "evidence/cous-b-akiki-1978-v9n1-p16-thomas-everett-austin-ancestral-chart.jpg",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_dean_austin_1936": [
+  {
+   "claim": "Masthead 'Editor Dean T. Austin, Box 1, Aroma Park, Ill.'",
+   "title": "Dean T. Austin, 'Family Records', The A-Ki-Ki 8:3 (Sep 1977)",
+   "date": "1977",
+   "repository": "Kankakee Valley Genealogical Society",
+   "citation": "p. 1 (p. 65)",
+   "url": "https://kvgs.org/theakiki/tkkv8n3.pdf",
+   "access": "free",
+   "image": "evidence/cous-b-akiki-1977-p1-masthead-editor-dean-t-austin-aroma-park.jpg",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "William A. 'left a phenomenal family record, which he wrote out for his daughter-in-law. All have died, and this record, based on his, is now complete.'",
+   "title": "Dean T. Austin, 'Family Records', The A-Ki-Ki 8:3 (Sep 1977)",
+   "date": "1977",
+   "repository": "Kankakee Valley Genealogical Society",
+   "citation": "p. 96",
+   "url": "https://kvgs.org/theakiki/tkkv8n3.pdf",
+   "access": "free",
+   "image": "evidence/cous-b-akiki-1977-p96-william-alford-austin-family-register.jpg",
+   "transcript": "He left a phenomenal family record, which he wrote out for his daughter-in-law.",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Editorial 'The Discipline of Collections', signed Dean T. Austin, Editor.",
+   "title": "Dean T. Austin, 'Family Records', The A-Ki-Ki 8:3 (Sep 1977)",
+   "date": "1977",
+   "repository": "Kankakee Valley Genealogical Society",
+   "citation": "p. 80",
+   "url": "https://kvgs.org/theakiki/tkkv8n3.pdf",
+   "access": "free",
+   "image": "evidence/cous-h-akiki-1977-v8n3-p80-discipline-of-collections-dean-t-austin.jpg",
+   "transcript": "Once lost, it may be gone for good",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Obituary of Dean Thomas Austin: b. 3 May 1936 Macon Co. to Thomas and Verna (Miller) Austin; d. 25 Dec 2025; 35 years a Methodist minister; buried Shields Chapel Cemetery.",
+   "title": "Oaks-Hines Funeral Home obituary",
+   "date": "2025",
+   "repository": "Oaks-Hines Funeral Home",
+   "citation": "obituary page",
+   "url": "https://www.oakshinesfuneralhome.com/obituaries/Dean-Thomas-Austin?obId=46792919",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Proven"
+  }
+ ],
+ "wa_louisa": [
+  {
+   "claim": "Louisa M. Austin born 11 Aug 1845, died 21 Aug 1845.",
+   "title": "J. W. Smith, History of Macon County (1876)",
+   "date": "1876",
+   "repository": "Internet Archive",
+   "citation": "p. 247 (first line)",
+   "url": "https://archive.org/details/historyofmaconco00smit",
+   "access": "free",
+   "image": "evidence/d-william-a-austin-smith1876-p247-wm-a-austin-children.jpg",
+   "transcript": "",
+   "confidence": "Proven"
+  }
+ ],
+ "wa_williamc": [
+  {
+   "claim": "1880 census, Blue Mound twp., ED 146, sheet 10, dwelling 87: William C. 37 farmer; Ellen C. 28 b. Wis.; Frank 9 b. Kansas; William M. 7; Carrey M. 4; Anna 7/12.",
+   "title": "1880 U.S. census, Macon Co., Ill., Blue Mound twp.",
+   "date": "1880",
+   "repository": "Internet Archive (NARA T9 reel 229)",
+   "citation": "ED 146, sheet 10, image n33",
+   "url": "https://archive.org/details/10thcensus0229unit",
+   "access": "free",
+   "image": "evidence/cous-c-census1880-blue-mound-n33-wm-c-austin.jpg",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Obituary: 'the son of the late Squire Austin who laid out much of the city of Decatur'; 'a grandson of Major Wornick, one of the early sheriffs'.",
+   "title": "Daily Review (Decatur), 25 Mar 1909",
+   "date": "1909",
+   "repository": "Find a Grave",
+   "citation": "transcription on memorial 43194123",
+   "url": "https://www.findagrave.com/memorial/43194123",
+   "access": "free",
+   "image": "",
+   "transcript": "the son of the late Squire Austin who laid out much of the city of Decatur ... a grandson of Major Wornick, one of the early sheriffs",
+   "confidence": "Likely"
+  }
+ ],
+ "c_williammason_austin_1873": [
+  {
+   "claim": "Sketch of William Mason Austin, son of William C. and Ellen (Kasson) Austin.",
+   "title": "W. E. Nelson, City of Decatur and Macon County (1910), vol. 2",
+   "date": "1910",
+   "repository": "Internet Archive",
+   "citation": "pp. 256-257",
+   "url": "https://archive.org/details/cityofdecaturmac02nels",
+   "access": "free",
+   "image": "evidence/cous-c-nelson1910v2-p256-william-mason-austin.jpg",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Marriage licence: 'William M. Austin, Blue Mound, 25. Minnie K. Kater, Boody, 23.'",
+   "title": "Decatur Evening Republican, 30 Mar 1899",
+   "date": "1899",
+   "repository": "Internet Archive",
+   "citation": "p. 2",
+   "url": "https://archive.org/details/decatur-daily-republican-1899-03-30",
+   "access": "free",
+   "image": "evidence/cous-c-decatur-daily-republican-1899-03-30-p2-austin-kater-license.jpg",
+   "transcript": "William M. Austin, Blue Mound, 25. Minnie K. Kater, Boody, 23.",
+   "confidence": "Proven"
+  }
+ ],
+ "c_carrie_austin_1875": [
+  {
+   "claim": "'MOORE-AUSTIN. Miss Carrie M. Austin and Perry O. Moore were married at Blue Mound chapel on Wednesday evening.'",
+   "title": "Decatur Evening Republican, 16 Feb 1899",
+   "date": "1899",
+   "repository": "Internet Archive",
+   "citation": "p. 3, 'Four Weddings'",
+   "url": "https://archive.org/details/decatur-daily-republican-1899-02-16",
+   "access": "free",
+   "image": "evidence/cous-c-decatur-daily-republican-1899-02-16-p3-moore-austin-wedding.jpg",
+   "transcript": "Miss Carrie M. Austin and Perry O. Moore were married at Blue Mound chapel on Wednesday evening",
+   "confidence": "Proven"
+  }
+ ],
+ "wa_nancyj": [
+  {
+   "claim": "Obituary of Mrs. A. C. Miller: 'daughter of William A. Austin'; 'born within a mile and a half of her late home'; buried at Salem cemetery.",
+   "title": "Decatur Herald, 4 Jun 1901",
+   "date": "1901",
+   "repository": "Internet Archive",
+   "citation": "p. 8",
+   "url": "https://archive.org/details/decatur-herald-1901-06-04",
+   "access": "free",
+   "image": "evidence/cous-d-decatur-herald-1901-06-04-p8-mrs-ac-miller-obit.jpg",
+   "transcript": "born within a mile and a half of her late home",
+   "confidence": "Proven"
+  }
+ ],
+ "c_abraham_miller_1840": [
+  {
+   "claim": "Christopher Miller's stage stand; Abraham 'in after years often used to tell how it was one of the treats of his boyhood days to go to Grandpap's when the stage was due.'",
+   "title": "Mabel E. Richmond, Centennial History of Decatur and Macon County (1930)",
+   "date": "1930",
+   "repository": "Internet Archive",
+   "citation": "p. 102",
+   "url": "https://archive.org/details/centennialhistor0000mabe",
+   "access": "free",
+   "image": "evidence/cous-d-richmond1930-p102-christopher-miller-stage-stand.jpg",
+   "transcript": "in after years often used to tell how it was one of the treats of his boyhood days to go to Grandpap's when the stage was due",
+   "confidence": "Proven"
+  }
+ ],
+ "wa_lewis": [
+  {
+   "claim": "Death certificate 10106: Louis N. Austin, d. 16 Mar 1943, Texas twp., Dent Co.; b. 25 Feb 1851 Decatur, Ill.; father William A. Austin, b. Amherst Co., Va.; mother Elnor Wornick, b. Tenn.; informant Susan Scott.",
+   "title": "Missouri death certificate 1943 no. 10106",
+   "date": "1943",
+   "repository": "Missouri State Archives",
+   "citation": "certificate 10106",
+   "url": "https://www.sos.mo.gov/images/archives/deathcerts/1943/1943_00010103.PDF",
+   "access": "free",
+   "image": "evidence/cous-d-mo-deathcert-1943-10106-louis-n-austin.jpg",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Marriage AUSTIN, LOUIS N - SWINK, EMMA, 13 Feb 1878, Macon.",
+   "title": "Illinois Statewide Marriage Index, 1763-1900",
+   "date": "1878",
+   "repository": "Illinois State Archives",
+   "citation": "groom Austin, county Macon",
+   "url": "https://apps.ilsos.gov/isavital/marriagesrch.jsp",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Proven"
+  }
+ ],
+ "c_alvin_austin_1863": [
+  {
+   "claim": "Stone 'FATHER / ALVIN W. AUSTIN / 1864-1950'.",
+   "title": "Find a Grave memorial 131684913",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "memorial 131684913",
+   "url": "https://www.findagrave.com/memorial/131684913",
+   "access": "free",
+   "image": "evidence/cous-e-findagrave-alvin-w-austin-stone-tacoma.jpg",
+   "transcript": "FATHER / ALVIN W. AUSTIN / 1864-1950",
+   "confidence": "Proven"
+  }
+ ],
+ "c_orville_austin_1897": [
+  {
+   "claim": "Stone 'ORVILLE E. AUSTIN / NOV. 16, 1897 / OCT. 23, 1918 / U.S.S.B.'",
+   "title": "Find a Grave memorial 102980841",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "memorial 102980841",
+   "url": "https://www.findagrave.com/memorial/102980841",
+   "access": "free",
+   "image": "evidence/cous-e-findagrave-orville-austin-stone-tacoma.jpg",
+   "transcript": "ORVILLE E. AUSTIN / NOV. 16, 1897 / OCT. 23, 1918 / U.S.S.B.",
+   "confidence": "Proven"
+  }
+ ],
+ "wa_jamesm": [
+  {
+   "claim": "Flat marker 'AUSTIN / JAMES M. / 1873-1955' with Masonic and Boilermakers emblems, Rosebank Cemetery, Mulberry, Kan.",
+   "title": "Find a Grave memorial 75914763",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "memorial 75914763",
+   "url": "https://www.findagrave.com/memorial/75914763",
+   "access": "free",
+   "image": "evidence/cous-e-findagrave-james-m-austin-stone-rosebank.jpg",
+   "transcript": "AUSTIN / JAMES M. / 1873-1955",
+   "confidence": "Proven"
+  }
+ ],
+ "br_maryjane": [
+  {
+   "claim": "1850 census, Decatur, dwelling 666: Cebold Deffenbacher 23 Penn.; Mary 23 Ill.; Ellen 2; Charles W 6/12; next to Benj R Austin at 665.",
+   "title": "1850 U.S. census, Macon Co., Ill.",
+   "date": "1850",
+   "repository": "Internet Archive (NARA M432 reel 120)",
+   "citation": "image n46, lines 21-25",
+   "url": "https://archive.org/details/7thcensus0120unit",
+   "access": "free",
+   "image": "evidence/cous-f-census1850-macon-n46-br-austin-and-deffenbacher.jpg",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Stone: 'Mother / Mary Jane / wife of I. H. Potter / died Dec 23 1891 / aged 65 ys 7 mo 6 ds'.",
+   "title": "Find a Grave memorial 47830342",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "memorial 47830342",
+   "url": "https://www.findagrave.com/memorial/47830342",
+   "access": "free",
+   "image": "evidence/cous-f-findagrave-47830342-mary-jane-potter-stone.jpg",
+   "transcript": "Mother / Mary Jane / wife of I. H. Potter / died Dec 23 1891 / aged 65 ys 7 mo 6 ds",
+   "confidence": "Proven"
+  }
+ ],
+ "br_william": [
+  {
+   "claim": "Stone: 'Wm W. Austin Dec. 22 1826 Jan. 14 1911 / Rachel M. his wife June 20 1836 Oct. 31 1911', Krone Cemetery, Montgomery Co., Kan.",
+   "title": "Find a Grave memorial 35110910",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "memorial 35110910",
+   "url": "https://www.findagrave.com/memorial/35110910",
+   "access": "free",
+   "image": "evidence/cous-f-findagrave-35110910-ww-austin-stone.jpg",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Marriage of William W. Austin and Rachel Cunningham, Macon County, 22 Mar 1852.",
+   "title": "Illinois Statewide Marriage Index, 1763-1900",
+   "date": "1852",
+   "repository": "Illinois State Archives",
+   "citation": "groom Austin, W",
+   "url": "https://apps.ilsos.gov/isavital/marriagesrch.jsp",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Proven"
+  }
+ ],
+ "br_perlina": [
+  {
+   "claim": "Marriage MORGAN, MARSENA / AUSTIN, PURLINA, 14 Jun 1855, Shelby, vol. C p. 125.",
+   "title": "Illinois Statewide Marriage Index, 1763-1900",
+   "date": "1855",
+   "repository": "Illinois State Archives",
+   "citation": "vol C p125",
+   "url": "https://apps.ilsos.gov/isavital/marriagesrch.jsp",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Stone of Purlina, wife of M. Morgan, Masonic Cemetery, Moweaqua.",
+   "title": "Find a Grave memorial 86768857",
+   "date": "2013",
+   "repository": "Find a Grave",
+   "citation": "memorial 86768857",
+   "url": "https://www.findagrave.com/memorial/86768857",
+   "access": "free",
+   "image": "evidence/cous-g-findagrave-purlina-austin-morgan-stone.jpg",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_florence_white_1905": [
+  {
+   "claim": "Accession: \"White, [The Austins in Macon County], (MS)\", gift of Mrs. Florence Scott White, R.R. 3, Decatur",
+   "title": "Journal of the Illinois State Historical Society 31",
+   "date": "1938",
+   "repository": "Internet Archive",
+   "citation": "p. 225",
+   "url": "https://archive.org/details/journalofillinoi31illi",
+   "access": "free",
+   "image": "",
+   "transcript": "White, [The Austins in Macon County], (MS). Gift of Mrs. Florence Scott White, R.R. 3, Decatur.",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Obituary: born 29 Oct 1905 near Boody to William Oscar and Annie Laurie Austin Scott; educator; Macon County Historical Society president",
+   "title": "Herald & Review (Decatur) obituary, 19 Mar 2003, transcribed on WikiTree",
+   "date": "2003",
+   "repository": "WikiTree",
+   "citation": "Scott-48524",
+   "url": "https://www.wikitree.com/wiki/Scott-48524",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Art Wells's source for the Polly Warnick and Lincoln story was Florence Scott White, a Warnick descendant",
+   "title": "Burlingame, Abraham Lincoln: A Life, vol. 1 ch. 4",
+   "date": "2008",
+   "repository": "Knox College Lincoln Studies Center",
+   "citation": "note clvi",
+   "url": "https://www.knox.edu/documents/LincolnStudies/BurlingameVol1Chap4.pdf",
    "access": "free",
    "image": "",
    "transcript": "",
