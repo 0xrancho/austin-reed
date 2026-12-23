@@ -755,6 +755,18 @@
    "image": "evidence/w2-j-arthur-line-census1920-fayette-ramsey-arthur-household.jpg",
    "transcript": "",
    "confidence": "Proven"
+  },
+  {
+   "claim": "Vinton Co., Ohio birth register: \"Charly Arthur\", born 15 Apr 1869, Elk Twp., son of William and Harriet Arthur.",
+   "title": "Ohio, County Births",
+   "date": "1869",
+   "repository": "FamilySearch",
+   "citation": "Vinton Co. register image",
+   "url": "https://www.familysearch.org/",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Proven"
   }
  ],
  "t_mettie_lankford": [
@@ -855,6 +867,30 @@
    "image": "",
    "transcript": "Son of Samuel & Belinda",
    "confidence": "Likely"
+  },
+  {
+   "claim": "Ohio marriage registers: Harriett Hawk m. Theodore Morrison, 20 Aug 1851; William Arthurs m. Harriet Morrison, 13 Oct 1864.",
+   "title": "Ohio, County Marriages",
+   "date": "1851; 1864",
+   "repository": "FamilySearch",
+   "citation": "register images",
+   "url": "https://www.familysearch.org/",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Vinton Co., Ohio birth register: \"Charly Arthur\", born 15 Apr 1869, Elk Twp., son of William and Harriet Arthur.",
+   "title": "Ohio, County Births",
+   "date": "1869",
+   "repository": "FamilySearch",
+   "citation": "Vinton Co. register image",
+   "url": "https://www.familysearch.org/",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Proven"
   }
  ],
  "t_harriet_hawk": [
@@ -891,6 +927,18 @@
    "url": "https://archive.org/details/12thcensusofpopu300unit",
    "access": "free",
    "image": "evidence/w2-j-arthur-line-census1900-fayette-ed22-p5b-harriet-arthurs.jpg",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Ohio marriage registers: Harriett Hawk m. Theodore Morrison, 20 Aug 1851; William Arthurs m. Harriet Morrison, 13 Oct 1864.",
+   "title": "Ohio, County Marriages",
+   "date": "1851; 1864",
+   "repository": "FamilySearch",
+   "citation": "register images",
+   "url": "https://www.familysearch.org/",
+   "access": "free",
+   "image": "",
    "transcript": "",
    "confidence": "Proven"
   }
@@ -969,6 +1017,18 @@
    "image": "",
    "transcript": "Wanda Jean Reed ... Dorothy",
    "confidence": "Likely"
+  },
+  {
+   "claim": "1930 census, Springfield: Samuel Ealy household includes \"Reed, Dorothy, daughter, M\" and \"Wanda Jean, grand-daut\".",
+   "title": "United States Census, 1930",
+   "date": "1930",
+   "repository": "FamilySearch",
+   "citation": "Springfield, Sangamon Co.",
+   "url": "https://www.familysearch.org/",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Proven"
   }
  ],
  "r_roy": [
@@ -1019,6 +1079,18 @@
    "image": "",
    "transcript": "Roy R Reed, abt 1910",
    "confidence": "Likely"
+  },
+  {
+   "claim": "Obituary index, Daily Illinois State Journal, 15 Jul 1960: Roy R. Reed, died 13 Jul 1960, survived by daughter \"Mrs Wanda Austin\".",
+   "title": "Newspaper obituary index (via FamilySearch)",
+   "date": "1960",
+   "repository": "FamilySearch",
+   "citation": "index entry; image on a paid site, not read",
+   "url": "https://www.familysearch.org/",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
   }
  ],
  "r_dorothy": [
@@ -1044,6 +1116,30 @@
    "access": "free",
    "image": "",
    "transcript": "Roy and Dorothy Ealy Reed",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Pike Co., Illinois birth register, 1909: Dorothy Leona Ealy, daughter of Samuel M. Ealy and Annie Amos.",
+   "title": "Illinois, County Birth Registers",
+   "date": "1909",
+   "repository": "FamilySearch",
+   "citation": "Pike Co. register image",
+   "url": "https://www.familysearch.org/",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "1930 census, Springfield: Samuel Ealy household includes \"Reed, Dorothy, daughter, M\" and \"Wanda Jean, grand-daut\".",
+   "title": "United States Census, 1930",
+   "date": "1930",
+   "repository": "FamilySearch",
+   "citation": "Springfield, Sangamon Co.",
+   "url": "https://www.familysearch.org/",
+   "access": "free",
+   "image": "",
+   "transcript": "",
    "confidence": "Proven"
   }
  ],
@@ -1253,6 +1349,18 @@
    "image": "",
    "transcript": "I did not find the parents of Matilda Crane.",
    "confidence": "Weak"
+  },
+  {
+   "claim": "Morgan Co., Illinois marriage register, 6 Jan 1839: William L. Reed and \"Metilda Chrisman\".",
+   "title": "Illinois, County Marriages",
+   "date": "1839",
+   "repository": "FamilySearch",
+   "citation": "Morgan Co. register image",
+   "url": "https://www.familysearch.org/",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Proven"
   }
  ],
  "r_andrew1792": [
@@ -1330,6 +1438,18 @@
    "access": "free",
    "image": "",
    "transcript": "He married Anna Gertrude Amos 26 December 1889 in Springfield, IL.",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "1900 census: Dennis Ealy, born Tennessee, listed as \"Father\" in Samuel M. Ealy's household.",
+   "title": "United States Census, 1900",
+   "date": "1900",
+   "repository": "FamilySearch",
+   "citation": "household page",
+   "url": "https://www.familysearch.org/",
+   "access": "free",
+   "image": "",
+   "transcript": "",
    "confidence": "Likely"
   }
  ],
