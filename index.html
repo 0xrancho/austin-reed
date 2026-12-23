@@ -60,6 +60,7 @@ button{font:inherit}
 <body>
 <div id="page">
 <header class="band">
+<nav class="sitenav" aria-label="Site"><a href="./" aria-current="page">Family tree</a><a href="stories/">Stories</a><a href="timeline.html">Timeline</a><a href="people/">Name index</a></nav>
 <h1>The Austin-Reed Family Heritage Archive</h1>
 <div class="intro">
 <p class="lede">This archive starts with Howard Benjamin Austin (1886–1962), named Illinois's first poet laureate in 1936, and follows his family back to the founding of Macon County. His grandparents William A. Austin and Eleanor Warnick, and Eleanor's father Sheriff William Warnick, lived beside the Lincoln family in the winter of the deep snow, 1830–31. Every claim below is rated by the record behind it.</p>
@@ -163,6 +164,8 @@ button{font:inherit}
 .evwho b{color:var(--ink)}
 .evhead h2{grid-column:1;font-size:clamp(19px,2vw,22px);line-height:1.2;margin:0}
 .evdates{grid-column:1;margin:4px 0 0;color:var(--soft);font-size:14px}
+.evlinks{grid-column:1;margin:6px 0 0;font-size:14px;color:var(--soft)}.evlinks a{margin-right:10px}
+.sitenav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 14px;font-size:15px;font-weight:600}.sitenav a{text-decoration:none}.sitenav a:hover{text-decoration:underline}
 .evx{grid-column:2;grid-row:1/span 3;align-self:start;font-size:22px;line-height:1;border:0;background:var(--card);color:var(--ink);border-radius:999px;width:44px;height:44px;cursor:pointer}
 .evtabs{grid-column:1/-1;display:flex;gap:4px;margin-top:8px}
 .evtabs button{font-weight:600;font-size:15px;border:0;background:none;color:var(--soft);padding:10px 12px;border-bottom:3px solid transparent;min-height:44px;cursor:pointer}
@@ -208,6 +211,7 @@ button{font:inherit}
   <p class="evwho" id="evwho"></p>
   <h2 id="evtitle">Evidence</h2>
   <p class="evdates" id="evdates"></p>
+  <p class="evlinks" id="evlinks"></p>
   <button class="evx" id="evx" type="button" aria-label="Close">×</button>
   <div class="evtabs" role="tablist" aria-label="Story or evidence">
    <button type="button" role="tab" id="tabst" aria-controls="evbody">Story</button>
@@ -322,7 +326,7 @@ function show(id,opts={}){const o=byId[id]; if(!o)return; const d=o.data;
  if(drawer.classList.contains('open')) render(id,mode==='story'&&ST[id]?'story':'ev');
  if(!opts.noHash) setHash();
  if(opts.reveal&&matchMedia('(max-width:860px)').matches&&info.getBoundingClientRect().top<0) info.scrollIntoView({block:'start',behavior:'smooth'});}
-let EV={}, ST={}, mode='ev', current=ROOT;
+let EV={}, ST={}, AP={}, mode='ev', current=ROOT;
 const drawer=document.getElementById('evdrawer'), scrim=document.getElementById('evscrim'), evbody=document.getElementById('evbody'), page=document.getElementById('page');
 const tabst=document.getElementById('tabst'), tabev=document.getElementById('tabev');
 const ACC={free:'Open to anyone.',login:'Needs a free FamilySearch (or archive) account to view online. A saved copy is shown below.',offline:'Not online. Held at the archive named above.','tree-only':'Comes from family trees only. No record found yet.'};
@@ -330,6 +334,7 @@ function head(id,title){const o=byId[id];
  document.getElementById('evwho').innerHTML=`<b>${esc(nm(id))}</b>${relOf(id)?' · '+esc(relOf(id)):''}`;
  document.getElementById('evtitle').textContent=title;
  document.getElementById('evdates').textContent=o.data.dates||'';
+ const ap=AP[id]||[]; document.getElementById('evlinks').innerHTML=`<a href="people/${encodeURIComponent(id)}.html">Full page</a>`+(ap.length?` Appears in: `+ap.map(c=>`<a href="stories/${c.slug}.html">${esc(c.title)}</a>`).join(''):'');
  tabst.hidden=!ST[id]; tabev.textContent='Evidence'+(EV[id]?` (${EV[id].length})`:'');
  tabst.setAttribute('aria-selected',String(mode==='story')); tabev.setAttribute('aria-selected',String(mode==='ev'));
  tabst.tabIndex=mode==='story'?0:-1; tabev.tabIndex=mode==='ev'?0:-1;}
@@ -378,6 +383,7 @@ let loaded=0;
 const afterLoad=()=>{ if(++loaded<2) return; show(current,{noHash:true}); const h=readHash(); if(h) applyHash();
  const n=Object.values(EV).reduce((a,l)=>a+l.length,0); if(n) document.getElementById('nrec').textContent=n+' records · '; };
 fetch('evidence.json').then(r=>r.ok?r.json():{}).then(j=>{EV=j||{};}).catch(()=>{}).finally(afterLoad);
+fetch('appears.json').then(r=>r.ok?r.json():{}).then(j=>{AP=j||{}; if(document.getElementById('evdrawer').classList.contains('open')) head(current,document.getElementById('evtitle').textContent);}).catch(()=>{});
 fetch('stories.json').then(r=>r.ok?r.json():{}).then(j=>{ST=j||{};}).catch(()=>{}).finally(afterLoad);
 const jump=document.getElementById('xjump');
 let chart=null;

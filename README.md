@@ -9,3 +9,9 @@ Only people who have died are shown.
 Built from `~/personal/genealogy/austin-reed/` with:
 
     python3 ~/personal/genealogy/build-site.py <dir with index.html> ~/personal/genealogy/austin-reed ~/personal/austin-reed
+
+Then build the crawlable index pages (stories, one page per person, timeline, name index, sitemap):
+
+    python3 ~/personal/genealogy/build-index.py ~/personal/genealogy/austin-reed ~/personal/austin-reed https://0xrancho.github.io/austin-reed/
+
+Themed chapters live in `~/personal/genealogy/austin-reed/chapters/*.md` (format in `chapters/BRIEF.md`).
