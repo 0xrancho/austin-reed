@@ -168,9 +168,10 @@ button{font:inherit}
 .sitenav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 14px;font-size:15px;font-weight:600}.sitenav a{text-decoration:none}.sitenav a:hover{text-decoration:underline}
 .evx{grid-column:2;grid-row:1/span 3;align-self:start;font-size:22px;line-height:1;border:0;background:var(--card);color:var(--ink);border-radius:999px;width:44px;height:44px;cursor:pointer}
 .evtabs{grid-column:1/-1;display:flex;gap:4px;margin-top:8px}
-.evtabs button{font-weight:600;font-size:15px;border:0;background:none;color:var(--soft);padding:10px 12px;border-bottom:3px solid transparent;min-height:44px;cursor:pointer}
-.evtabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
-.evtabs button[hidden]{display:none}
+.evtab{display:inline-flex;align-items:center;font-weight:600;font-size:15px;color:var(--soft);padding:10px 12px;border-bottom:3px solid transparent;min-height:44px;text-decoration:none}
+.evtab[aria-current=true]{color:var(--ink);border-bottom-color:var(--accent)}
+a.evtab:hover{color:var(--ink)}
+a.pbtn{display:inline-flex;align-items:center;text-decoration:none}
 .evbody{overflow:auto;padding:6px 20px 40px;flex:1}
 .evsub{color:var(--soft);font-size:14px;margin:14px 0 4px}
 .ev{border-bottom:1px solid var(--rule);padding:16px 0}
@@ -213,12 +214,12 @@ button{font:inherit}
   <p class="evdates" id="evdates"></p>
   <p class="evlinks" id="evlinks"></p>
   <button class="evx" id="evx" type="button" aria-label="Close">×</button>
-  <div class="evtabs" role="tablist" aria-label="Story or evidence">
-   <button type="button" role="tab" id="tabst" aria-controls="evbody">Story</button>
-   <button type="button" role="tab" id="tabev" aria-controls="evbody">Evidence</button>
-  </div>
+  <nav class="evtabs" aria-label="Story or evidence">
+   <span class="evtab" id="tabst" aria-current="true">Story</span>
+   <a class="evtab" id="tabev" href="#">Evidence →</a>
+  </nav>
  </div>
- <div class="evbody" id="evbody" role="tabpanel"></div>
+ <div class="evbody" id="evbody"></div>
 </aside>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/family-chart@0.9.0/dist/family-chart.min.js"></script>
@@ -426,43 +427,32 @@ function show(id,opts={}){const o=byId[id]; if(!o)return; const d=o.data;
   `<p class="d">${esc(d.dates||'Dates unknown')}</p>${d.status?`<p>${esc(d.status)}</p>`:''}`+
   (ps?`<p><b>Parents:</b> ${esc(ps)}</p>`:'')+
   `<details class="recs"${matchMedia('(max-width:860px)').matches?'':' open'}><summary>Records (${d.rec.length})</summary><ul>${d.rec.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></details>`+
-  `<div class="btnrow">${ST[id]?`<button class="pbtn" type="button" id="stopen">Read the story →</button>`:''}<button class="pbtn" type="button" id="evopen">Evidence${EV[id]?` (${EV[id].length})`:''} →</button></div>`;
- current=id; document.getElementById('evopen').addEventListener('click',()=>openDrawer(id,'ev')); if(ST[id]) document.getElementById('stopen').addEventListener('click',()=>openDrawer(id,'story'));
+  `<div class="btnrow">${ST[id]?`<button class="pbtn" type="button" id="stopen">Read the story →</button>`:''}<a class="pbtn" id="evopen" href="${recUrl(id)}" title="Open the full record: story and evidence side by side">Evidence${EV[id]?` (${EV[id].length})`:''} →</a></div>`;
+ current=id; if(ST[id]) document.getElementById('stopen').addEventListener('click',()=>openDrawer(id,'story'));
  jump.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===id)));
- if(drawer.classList.contains('open')) render(id,mode==='story'&&ST[id]?'story':'ev');
+ if(drawer.classList.contains('open')) render(id,'story');
  if(!opts.noHash) setHash();
  if(opts.reveal&&matchMedia('(max-width:860px)').matches&&info.getBoundingClientRect().top<0) info.scrollIntoView({block:'start',behavior:'smooth'});}
 let EV={}, ST={}, AP={}, mode='ev', current=ROOT;
 const drawer=document.getElementById('evdrawer'), scrim=document.getElementById('evscrim'), evbody=document.getElementById('evbody'), page=document.getElementById('page');
 const tabst=document.getElementById('tabst'), tabev=document.getElementById('tabev');
-const ACC={free:'Open to anyone.',login:'Needs a free FamilySearch (or archive) account to view online. A saved copy is shown below.',offline:'Not online. Held at the archive named above.','tree-only':'Comes from family trees only. No record found yet.'};
 function head(id,title){const o=byId[id];
  document.getElementById('evwho').innerHTML=`<b>${esc(nm(id))}</b>${relOf(id)?' · '+esc(relOf(id)):''}`;
  document.getElementById('evtitle').textContent=title;
  document.getElementById('evdates').textContent=o.data.dates||'';
  const ap=AP[id]||[]; document.getElementById('evlinks').innerHTML=`<a href="people/${encodeURIComponent(id)}.html">Full page</a>`+(ap.length?` Appears in: `+ap.map(c=>`<a href="stories/${c.slug}.html">${esc(c.title)}</a>`).join(''):'');
- tabst.hidden=!ST[id]; tabev.textContent='Evidence'+(EV[id]?` (${EV[id].length})`:'');
- tabst.setAttribute('aria-selected',String(mode==='story')); tabev.setAttribute('aria-selected',String(mode==='ev'));
- tabst.tabIndex=mode==='story'?0:-1; tabev.tabIndex=mode==='ev'?0:-1;}
-function render(id,m){ if(m==='story'&&ST[id]) renderStory(id); else renderEv(id); evbody.scrollTop=0; setHash(); }
+ tabev.href=recUrl(id); tabev.textContent='Evidence'+(EV[id]?` (${EV[id].length})`:'')+' →';
+ tabev.title='Open the full record: story and evidence side by side';}
+// The drawer holds stories only. Evidence opens the person's full record page (story and evidence side by side).
+function recUrl(id){ return 'people/'+encodeURIComponent(id)+'.html'; }
+function render(id,m){ if(!ST[id]){ if(drawer.classList.contains('open')) closeEv(); return; } renderStory(id); evbody.scrollTop=0; setHash(); }
 function renderStory(id){const t=ST[id]; mode='story'; head(id,t.title||('The story of '+nm(id)));
  evbody.innerHTML=`<div class="story">${t.paras.map(x=>`<p>${esc(x)}</p>`).join('')}</div>`+
-  `<div class="srcs"><p>Told from the records. Every sentence traces to a source; the Evidence tab shows each one.</p>`+
+  `<div class="srcs"><p>Told from the records. Every sentence traces to a source; the full record shows each one beside the story.</p>`+
   (t.sources&&t.sources.length?`<h3>Sources</h3><ol>${t.sources.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`:'')+
-  `<div class="btnrow"><button class="pbtn" type="button" id="st2ev">Evidence${EV[id]?` (${EV[id].length})`:''} →</button></div></div>`;
- document.getElementById('st2ev').addEventListener('click',()=>{render(id,'ev'); tabev.focus();});}
-function renderEv(id){mode='ev'; const list=(EV[id]||[]).slice().sort((a,b)=>String(a.date||'9999').localeCompare(String(b.date||'9999')));
- head(id,'Evidence');
- evbody.innerHTML=(list.length?`<p class="evsub">${list.length} record${list.length>1?'s':''}, oldest first. <span class="chip Proven">Proven</span><span class="chip Likely">Likely</span><span class="chip Weak">Weak</span> say how sure we are.</p>`:'')+
-  (list.length?list.map(e=>`<article class="ev">${e.confidence?`<span class="chip ${esc(e.confidence)}">${esc(e.confidence)}</span>`:''}<h3>${esc(e.title)}</h3>`+
-  `<p class="meta">${esc([e.date,e.repository].filter(Boolean).join(' · '))}</p>${e.claim?`<p>${esc(e.claim)}</p>`:''}`+
-  (e.transcript?`<blockquote>${esc(e.transcript)}</blockquote>`:'')+
-  (e.citation?`<p class="cite">${esc(e.citation)}</p>`:'')+
-  `<p class="acc">${e.access==='login'?'<span class="lock">Login</span>':''}${esc(e.access==='offline'&&e.image?'Not online. A photo of the original is shown below.':e.access==='login'&&!e.image?'Needs a free FamilySearch (or archive) account to view online. No saved copy yet.':(ACC[e.access]||''))}${e.url?` <a href="${esc(e.url)}" target="_blank" rel="noopener">Open the source ↗</a>`:''}</p>`+
-  (e.image?`<a href="${esc(e.image)}" target="_blank" rel="noopener" title="Open the saved copy full size"><img loading="lazy" src="${esc(e.image)}" alt="Saved image: ${esc(e.title)}"></a>`:'')+
-  `</article>`).join(''):'<p class="evsub">No records are attached to this person yet.</p>');}
+  `<div class="btnrow"><a class="pbtn" id="st2ev" href="${recUrl(id)}">Story and evidence side by side →</a></div></div>`;}
 let lastFocus=null;
-function openDrawer(id,m){ if(!drawer.classList.contains('open')) lastFocus=document.activeElement;
+function openDrawer(id,m){ if(!ST[id]) return; if(!drawer.classList.contains('open')) lastFocus=document.activeElement;
  render(id,m); drawer.inert=false; drawer.classList.add('open'); drawer.setAttribute('aria-hidden','false');
  if(wide()){ drawer.setAttribute('aria-modal','false'); document.body.classList.add('drawer-open'); refitSoon(); }
  else { drawer.setAttribute('aria-modal','true'); scrim.classList.add('open'); page.inert=true; }
@@ -471,9 +461,6 @@ function closeEv(){ drawer.classList.remove('open'); scrim.classList.remove('ope
  if(document.body.classList.contains('drawer-open')){ document.body.classList.remove('drawer-open'); refitSoon(); }
  setHash(); if(lastFocus&&lastFocus.isConnected&&lastFocus.focus) lastFocus.focus(); else focusCard(current);}
 document.getElementById('evx').addEventListener('click',closeEv); scrim.addEventListener('click',closeEv);
-tabst.addEventListener('click',()=>render(current,'story')); tabev.addEventListener('click',()=>render(current,'ev'));
-document.querySelector('.evtabs').addEventListener('keydown',e=>{ if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight') return; if(tabst.hidden) return;
- const to=mode==='story'?'ev':'story'; render(current,to); (to==='story'?tabst:tabev).focus(); });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer.classList.contains('open'))closeEv();});
 // Links: #p=<id>, or #p=<id>/story, #p=<id>/evidence when the drawer is open.
 let hashLock=false;
@@ -482,7 +469,7 @@ function setHash(){ if(hashLock) return; const h='#p='+current+(drawer.classList
 function readHash(){ const m=location.hash.match(/^#p=([^/]+)(?:\/(story|evidence))?$/); return m&&byId[m[1]]?{id:m[1],m:m[2]}:null; }
 function applyHash(){ const h=readHash(); if(!h) return; hashLock=true;
  if(h.id!==current) focus(h.id,{noHash:true});
- if(h.m) openDrawer(h.id,h.m==='story'?'story':'ev'); else if(drawer.classList.contains('open')) closeEv();
+ if(h.m==='story'&&ST[h.id]) openDrawer(h.id,'story'); else if(drawer.classList.contains('open')) closeEv();
  hashLock=false; }
 addEventListener('popstate',applyHash);
 let loaded=0;
