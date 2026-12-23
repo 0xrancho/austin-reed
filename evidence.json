@@ -1683,6 +1683,18 @@
    "image": "evidence/k-nara-federal-m539-1861-p1475-austin-index-cards.jpg",
    "transcript": "",
    "confidence": "Likely"
+  },
+  {
+   "claim": "B. F. Austin's death certificate names his parents as William Austin and Eleanor Warnick.",
+   "title": "Illinois standard certificate of death 40102, Macon Co.",
+   "date": "1921",
+   "repository": "FamilySearch, Illinois Deaths and Stillbirths 1916-1948",
+   "citation": "Image 1675 of 2,599; index N364-6L5",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89KB-WXMC",
+   "access": "free (FamilySearch sign-in)",
+   "image": "evidence/fs-7-illinois-1921-benjamin-franklin-austin-death-cert.jpg",
+   "transcript": "Benjamin Franklin Austin ... Nov 26 1839 ... Retired Farmer ... Blue Mound Illinois ... William Austin ... Va. ... Eleanor Warnick",
+   "confidence": "Proven"
   }
  ],
  "julia": [
@@ -2147,6 +2159,42 @@
    "image": "evidence/cous-h-fg30831392-wa-austin-sarah-stone-2008.jpg",
    "transcript": "",
    "confidence": "Proven"
+  },
+  {
+   "claim": "William A. Austin married Eleanor Warnick on 5 Jan 1832; David Foster certified it.",
+   "title": "Macon Co., Ill., marriage register",
+   "date": "1832",
+   "repository": "FamilySearch (FHL 983125)",
+   "citation": "Image 32 of 129, bottom block, row 1",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BG-4HWR",
+   "access": "free (FamilySearch sign-in)",
+   "image": "evidence/fs-7-macon-1832-austin-warnick-register-names.jpg",
+   "transcript": "William A. Austin | Eleanor Warnick | Jan 5 1832 | David Foster",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Wm. A. Austin married S. A. Dudley on 12 Aug 1858.",
+   "title": "Macon Co., Ill., marriage register",
+   "date": "1858",
+   "repository": "FamilySearch",
+   "citation": "p. 38, image 52 of 129, row 4; index Q28Z-K22X",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BG-4HMC",
+   "access": "free (FamilySearch sign-in)",
+   "image": "evidence/fs-7-macon-1858-austin-dudley-register-p38.jpg",
+   "transcript": "Wm. A. Austin | S. A. Dudley | Aug 12/58 | Wm. S. Crissey | Minister",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "The filmed Macon County estate index (1830-1972) has no Austin estate; the nearest entry is 'Aston/Auston, Samuel M.', box 72 case 1102.",
+   "title": "Macon Co., Ill., general index to estates",
+   "date": "1830-1972",
+   "repository": "FamilySearch (film 007654618)",
+   "citation": "Images 11-21, 'A' key section",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C95V-S488",
+   "access": "free (FamilySearch sign-in)",
+   "image": "evidence/fs-7-macon-estate-index-p4-a-names.jpg",
+   "transcript": "Aston/Auston | Samuel M. | box 72 | case 1102",
+   "confidence": "Proven"
   }
  ],
  "eleanor": [
@@ -2256,6 +2304,18 @@
    "access": "free",
    "image": "",
    "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "William A. Austin married Eleanor Warnick on 5 Jan 1832; David Foster certified it.",
+   "title": "Macon Co., Ill., marriage register",
+   "date": "1832",
+   "repository": "FamilySearch (FHL 983125)",
+   "citation": "Image 32 of 129, bottom block, row 1",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BG-4HWR",
+   "access": "free (FamilySearch sign-in)",
+   "image": "evidence/fs-7-macon-1832-austin-warnick-register-names.jpg",
+   "transcript": "William A. Austin | Eleanor Warnick | Jan 5 1832 | David Foster",
    "confidence": "Proven"
   }
  ],
@@ -2537,6 +2597,18 @@
    "image": "",
    "transcript": "",
    "confidence": "Likely"
+  },
+  {
+   "claim": "'B. R. Austin' certified the Sarah Ann Ward marriage (27 Oct 1831) and the next marriages, of Feb 1832, on the page that records his brother's wedding.",
+   "title": "Macon Co., Ill., marriage register",
+   "date": "1831-1832",
+   "repository": "FamilySearch (FHL 983125)",
+   "citation": "Image 32 of 129",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BG-4HWR",
+   "access": "free (FamilySearch sign-in)",
+   "image": "evidence/fs-7-macon-1832-austin-warnick-register-officers.jpg",
+   "transcript": "B. R. Austin",
+   "confidence": "Proven"
   }
  ],
  "margaret": [
@@ -2649,6 +2721,18 @@
    "image": "",
    "transcript": "",
    "confidence": "Proven"
+  },
+  {
+   "claim": "Two sons' death index entries give their mother as Sarah (E.) Stith, against Segar in the 1866 marriage index.",
+   "title": "Illinois, Deaths and Stillbirths, 1916-1948 (index)",
+   "date": "1934, 1947",
+   "repository": "FamilySearch",
+   "citation": "William Evans Austin N3P1-FN3; Francies Durward Austin N3T3-FLD; A. M. Austin N3F5-HPG",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:N3P1-FN3",
+   "access": "free (FamilySearch sign-in)",
+   "image": "",
+   "transcript": "Parents Sarah Stith, Edmiston Austin",
+   "confidence": "Weak"
   }
  ],
  "joseph": [
@@ -3369,6 +3453,18 @@
    "image": "evidence/w2-b-herndon-manuscripts-tarbell-mcmahon-1924-p2-warnick.jpg",
    "transcript": "he paid court to his Aunt Mary",
    "confidence": "Weak"
+  },
+  {
+   "claim": "Joseph Stevens married Mary D. Warnick in June 1830 (the day reads 17); Elisha Freeman certified it.",
+   "title": "Macon Co., Ill., marriage register",
+   "date": "1830",
+   "repository": "FamilySearch (FHL 983125)",
+   "citation": "Image 32 of 129, top block, row 5",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BG-4HWR",
+   "access": "free (FamilySearch sign-in)",
+   "image": "evidence/fs-7-macon-1832-austin-warnick-register-names.jpg",
+   "transcript": "Joseph Stevens | Mary D. Warnick | June 17[?] 1830 | Elisha Freeman",
+   "confidence": "Proven"
   }
  ],
  "jstevens": [
@@ -3753,6 +3849,18 @@
    "image": "evidence/cous-e-findagrave-tj-austin-stone-brown-cem.jpg",
    "transcript": "AUSTIN / THOMAS J. 1853-1926 / ISABELLE 1860-1946",
    "confidence": "Proven"
+  },
+  {
+   "claim": "T. J. Austin's death index entry gives his parents as William A. Austin and 'Elner Warniek'.",
+   "title": "Illinois, Deaths and Stillbirths, 1916-1948 (index)",
+   "date": "1926",
+   "repository": "FamilySearch",
+   "citation": "Death 26 Oct 1926, Decatur",
+   "url": "https://www.familysearch.org/search/record/results?q.surname=Austin&q.deathLikePlace=Macon%2C%20Illinois&f.collectionId=1438856",
+   "access": "free (FamilySearch sign-in)",
+   "image": "",
+   "transcript": "Parents Elner Warniek, William A. Austin; Spouses Bell Austin",
+   "confidence": "Likely"
   }
  ],
  "walter": [
@@ -4071,6 +4179,18 @@
    "image": "evidence/cous-a-fg165873890-henrietta-ogden-stone.jpg",
    "transcript": "",
    "confidence": "Likely"
+  },
+  {
+   "claim": "Charles Eugene Ogden's Texas death certificate names his father Thomas E. Ogden (born Kentucky 7-8-1833) and his mother Henretta Austin (born Illinois).",
+   "title": "Texas standard certificate of death, Andrews Co.",
+   "date": "1939",
+   "repository": "FamilySearch, Texas Deaths 1890-1977",
+   "citation": "Image 759 of 3,615; index K3MX-YNY",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB9C-QL8T",
+   "access": "free (FamilySearch sign-in)",
+   "image": "evidence/fs-7-texas-1939-charles-e-ogden-death-cert.jpg",
+   "transcript": "Charles Eugene Ogden ... Mrs Isabell Ogden ... Sept 5 1866 ... Farmer ... Thomas E. Ogden ... Kentucky 7-8-1833 ... Henretta Austin ... Illinois",
+   "confidence": "Proven"
   }
  ],
  "c_elias_ogden_1835": [
@@ -4085,6 +4205,18 @@
    "image": "evidence/cous-a-fg47079414-elias-t-ogden-stone.jpg",
    "transcript": "E. T. & H. L. OGDEN 1835 - 1899",
    "confidence": "Proven"
+  },
+  {
+   "claim": "Charles Eugene Ogden's Texas death certificate names his father Thomas E. Ogden (born Kentucky 7-8-1833) and his mother Henretta Austin (born Illinois).",
+   "title": "Texas standard certificate of death, Andrews Co.",
+   "date": "1939",
+   "repository": "FamilySearch, Texas Deaths 1890-1977",
+   "citation": "Image 759 of 3,615; index K3MX-YNY",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB9C-QL8T",
+   "access": "free (FamilySearch sign-in)",
+   "image": "evidence/fs-7-texas-1939-charles-e-ogden-death-cert.jpg",
+   "transcript": "Charles Eugene Ogden ... Mrs Isabell Ogden ... Sept 5 1866 ... Farmer ... Thomas E. Ogden ... Kentucky 7-8-1833 ... Henretta Austin ... Illinois",
+   "confidence": "Likely"
   }
  ],
  "c_william_ogden_1869": [
@@ -4495,6 +4627,88 @@
    "image": "",
    "transcript": "",
    "confidence": "Proven"
+  }
+ ],
+ "br_nancy": [
+  {
+   "claim": "Wm S. Nichols married Nancy C. Austin on 27 Mar 1856; A. D. Northcut, minister of the gospel, certified it.",
+   "title": "Shelby Co., Ill., Register of Marriages",
+   "date": "1856",
+   "repository": "FamilySearch (DGS 007728433)",
+   "citation": "p. 140, image 61 of 102; index Q28Z-PRDT",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BG-T2VB",
+   "access": "free (FamilySearch sign-in)",
+   "image": "evidence/fs-7-shelby-1856-nichols-austin-register-p140.jpg",
+   "transcript": "Nichols Wm S. | Nancy C. Austin, | March 27th 1856 | A. D. Northcut, M.G.",
+   "confidence": "Proven"
+  }
+ ],
+ "br_margaret": [
+  {
+   "claim": "John Day married Ann Austin on 10 Jan 1855; A. D. Northcutt certified it.",
+   "title": "Shelby Co., Ill., marriage register",
+   "date": "1855",
+   "repository": "FamilySearch",
+   "citation": "Image 88 of 565, D page, row 5; index KF2K-Z4V",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-8B22-95H",
+   "access": "free (FamilySearch sign-in)",
+   "image": "evidence/fs-7-shelby-1855-day-austin-register-names.jpg",
+   "transcript": "Day John | Ann Austin | January 10 1855 | A. D. Northcutt",
+   "confidence": "Weak"
+  },
+  {
+   "claim": "Henry Hardy married Margaret E. Austin on 3 Jan 1858; Wm Nichols certified it.",
+   "title": "Shelby Co., Ill., Register of Marriages",
+   "date": "1858",
+   "repository": "FamilySearch",
+   "citation": "p. 82, image 37 of 102; index Q28Z-PKT2",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BG-T25T",
+   "access": "free (FamilySearch sign-in)",
+   "image": "evidence/fs-7-shelby-1858-hardy-austin-register-p82.jpg",
+   "transcript": "Hardy Henry | Margaret E. Austin | January 3 1858 | Wm Nichols",
+   "confidence": "Weak"
+  }
+ ],
+ "c_charles_ogden_1866": [
+  {
+   "claim": "Charles Eugene Ogden's Texas death certificate names his father Thomas E. Ogden (born Kentucky 7-8-1833) and his mother Henretta Austin (born Illinois).",
+   "title": "Texas standard certificate of death, Andrews Co.",
+   "date": "1939",
+   "repository": "FamilySearch, Texas Deaths 1890-1977",
+   "citation": "Image 759 of 3,615; index K3MX-YNY",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB9C-QL8T",
+   "access": "free (FamilySearch sign-in)",
+   "image": "evidence/fs-7-texas-1939-charles-e-ogden-death-cert.jpg",
+   "transcript": "Charles Eugene Ogden ... Mrs Isabell Ogden ... Sept 5 1866 ... Farmer ... Thomas E. Ogden ... Kentucky 7-8-1833 ... Henretta Austin ... Illinois",
+   "confidence": "Proven"
+  }
+ ],
+ "c_armineta_austin_1874": [
+  {
+   "claim": "Minnie Jones's death certificate: died 2 Mar 1942, Decatur; born 24 Jan 1874, Macon Co.; father Joseph Austin; mother's maiden name Abbott; husband Ostar Jones.",
+   "title": "Illinois standard certificate of death, Decatur",
+   "date": "1942",
+   "repository": "FamilySearch, Illinois Deaths and Stillbirths 1916-1948",
+   "citation": "Decatur, March 1942, image 486 of 564; index N3CY-SD7",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9K1-7979-Z",
+   "access": "free (FamilySearch sign-in)",
+   "image": "evidence/fs-7-illinois-1942-minnie-jones-death-cert.jpg",
+   "transcript": "Mrs Minnie Jones ... Jan 24 1874 ... 68 1 8 ... Housewife ... Joseph Austin ... Macon Co. Ill ... Abbott",
+   "confidence": "Proven"
+  }
+ ],
+ "c_elizabeth_austin_1871": [
+  {
+   "claim": "Death index: Elizabeth Ellen Bough, died 19 Oct 1943 at Charleston, born 13 Nov 1871 in Macon Co.; father Joseph Austin.",
+   "title": "Illinois, Deaths and Stillbirths, 1916-1948 (index)",
+   "date": "1943",
+   "repository": "FamilySearch",
+   "citation": "Index NQCG-319",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:NQCG-319",
+   "access": "free (FamilySearch sign-in)",
+   "image": "",
+   "transcript": "Parents Joseph Austin; Spouses Henry Bough",
+   "confidence": "Likely"
   }
  ]
 }
