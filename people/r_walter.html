@@ -13,7 +13,7 @@ function open(ids,a){ if(!side.classList.contains('open')) last=a||document.acti
  if(a&&a.classList.contains('ann')){ a.classList.add('cur'); const g=a.dataset.grade, q=document.createElement('span'); q.className='q'; q.textContent=a.firstChild.textContent;
   sel.replaceChildren(q); if(g){ const c=document.createElement('span'); c.className='chip '+g; c.textContent=g; sel.append(' ',c); }
   sel.append(' · record'+(ids.length>1?'s ':' ')+ids.join(', ')); }
- else sel.textContent='Every record, oldest first.';
+ else sel.textContent=ids.length?'Record '+ids.join(', ')+' of '+body.querySelectorAll('.ev').length+'.':'Every record, oldest first.';
  const cs=ids.map(i=>document.getElementById('ev-'+i)).filter(Boolean); cs.forEach(c=>c.classList.add('hit'));
  const t=cs[0], wasOpen=side.dataset.ready==='1'; side.dataset.ready='1';
  requestAnimationFrame(()=>{ if(t){ body.scrollTo({top:t.offsetTop-12,behavior:wasOpen&&!matchMedia('(prefers-reduced-motion:reduce)').matches?'smooth':'auto'}); t.focus({preventScroll:true}); }
@@ -25,5 +25,5 @@ document.querySelectorAll('.ann').forEach(a=>a.addEventListener('click',e=>{e.pr
 document.getElementById('allrec').addEventListener('click',e=>open([],e.currentTarget));
 document.getElementById('evx').addEventListener('click',close); scrim.addEventListener('click',close);
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&side.classList.contains('open')) close(); });
-const m=location.hash.match(/^#ev-(\d+)$/); if(m) open([m[1]],null);})();
+const m=location.hash.match(/^#ev-(\d+)$/); if(m&&document.getElementById('ev-'+m[1])) open([m[1]],null); else if(location.hash==='#evidence') open([],null);})();
 </script><footer>The Austin-Reed Family Heritage Archive. Only people who have died are shown. Ratings: <span class="chip Proven">Proven</span> an original record shows it; <span class="chip Likely">Likely</span> the records point that way; <span class="chip Weak">Weak</span> only a family tree or a guess; <span class="chip Tradition">Tradition</span> family story, unconfirmed.</footer></div></body></html>

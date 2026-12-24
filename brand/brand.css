@@ -172,7 +172,7 @@ html .prec .ev blockquote{margin:10px 0;padding:6px 12px;border-left:2px solid v
 html .prec .cite{font:12.5px/1.45 ui-monospace,Menlo,monospace;color:var(--muted);overflow-wrap:anywhere}
 html .prec .ev .acc{font-size:13.5px;font-weight:700}
 html .prec .lock{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--muted);color:var(--muted);border-radius:2px;padding:0 4px;margin-right:6px}
-html .prec .ev img{display:block;width:100%;max-height:420px;object-fit:contain;margin-top:10px;background:#e0d8c8;border:1px solid var(--gline);border-radius:2px}
+html .prec .ev img{display:block;width:100%;height:340px;object-fit:contain;margin-top:10px;background:#e0d8c8;border:1px solid var(--gline);border-radius:2px}
 html .prec .srcs{border-top:1px solid var(--gline);margin-top:26px;padding-top:12px}
 html .prec .srcs h3{font:700 12.5px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
 html .prec .srcs ol{margin:0;padding-left:1.4em;font-size:13.5px;color:var(--muted)}
@@ -226,8 +226,8 @@ html .evside .cite{font:12.5px/1.45 ui-monospace,Menlo,monospace;color:var(--mut
 html .evside .ev .acc{font-size:13.5px;font-weight:700}
 html .evside .lock{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--muted);color:var(--muted);border-radius:2px;padding:0 4px;margin-right:6px}
 html .evside .ev img{display:block;width:100%;height:340px;object-fit:contain;margin-top:10px;background:#e0d8c8;border:1px solid var(--gline);border-radius:2px}
-html .evscrim{position:fixed;inset:0;z-index:59;background:rgba(8,16,19,.55);opacity:0;transition:opacity .3s}
-html .evscrim.on{opacity:1}
+html body.ar-page .evscrim{position:fixed;inset:0;z-index:59;background:rgba(8,16,19,.55);opacity:0;transition:opacity .3s}
+html body.ar-page .evscrim.on{opacity:1}
 
 /* wide screens: the story moves left so the sidebar sits beside it, not over it */
 @media (min-width:1180px){ html body.ar-page.ev-open .wrap{margin-right:calc(var(--side-w) + 24px);margin-left:max(24px,calc(50vw - var(--side-w) - 450px))} }
@@ -241,7 +241,7 @@ html .evscrim.on{opacity:1}
  html .evside-body{padding:0 18px 40px}
  html .evside .ev{padding:16px 12px;margin:0 -12px}
 }
-@media (prefers-reduced-motion:reduce){ html .evside,html .evscrim,html body.ar-page .wrap{transition:none} }
+@media (prefers-reduced-motion:reduce){ html .evside,html body.ar-page .evscrim,html body.ar-page .wrap{transition:none} }
 @media (max-width:760px){ html .evside .ev img{height:240px} }
 html .morefacts{margin-top:26px;border-top:1px solid var(--gline);padding-top:12px}
 html .morefacts summary{cursor:pointer;font:700 12.5px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);min-height:32px}
@@ -260,3 +260,16 @@ html .morefacts .facts{margin-top:10px}
  html body.ar-page .story p{font-size:19px}
  html .story p{font-size:18.5px}
 }
+/* tree panel: Quick history grade tags link to the record; story drawer footnote markers */
+html .xinfo .qh h4{font:700 11.5px/1.3 var(--sans);letter-spacing:.14em;color:var(--gold)}
+html .xinfo .qh a.chip:hover,html .xinfo .qh a.chip:focus-visible{background:rgba(226,188,121,.12)!important;text-decoration:none}
+html .story .fn{color:var(--gold);font-family:var(--sans)}
+html .story .fn.g-Proven .g{color:var(--proven)} html .story .fn.g-Likely .g{color:var(--likely)}
+html .story .fn.g-Weak .g{color:var(--weak)} html .story .fn.g-Tradition .g{color:var(--trad)}
+/* one-column record page: the record a deep link points at */
+html .prec .ev.hit{background:rgba(226,188,121,.08);border-left:3px solid var(--gold);padding-left:14px;margin-left:-17px}
+html .prec .ev{scroll-margin-top:16px}
+html .prec .evn{margin:0 0 6px;font:700 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+html .prec .ev.hit .evn{color:var(--gold)}
+html .prec .ev:focus{outline:none}
+@media (max-width:760px){ html .prec .ev img{height:240px} }
