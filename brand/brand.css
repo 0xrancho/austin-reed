@@ -273,3 +273,9 @@ html .prec .evn{margin:0 0 6px;font:700 11px/1 var(--sans);letter-spacing:.14em;
 html .prec .ev.hit .evn{color:var(--gold)}
 html .prec .ev:focus{outline:none}
 @media (max-width:760px){ html .prec .ev img{height:240px} }
+/* story pages: a small record marker after each sentence that has evidence (no underline) */
+html body.ar-page .story a.ann.fn{font:700 11px/1 var(--sans);vertical-align:.55em;margin-left:3px;text-decoration:none;white-space:nowrap;color:var(--gold);padding:2px 1px;border-radius:3px}
+html body.ar-page .story a.ann.fn .g{font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;margin-left:3px}
+html body.ar-page .story a.ann.fn:hover .n,html body.ar-page .story a.ann.fn:focus-visible .n{text-decoration:underline}
+html body.ar-page .story a.ann.fn.cur{background:rgba(226,188,121,.2)}
+html body.ar-page .evside .evwho{font:600 13px/1.4 var(--sans);margin:2px 0 6px;color:var(--muted)}

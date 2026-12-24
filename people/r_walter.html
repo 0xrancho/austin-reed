@@ -10,7 +10,7 @@ function open(ids,a){ if(!side.classList.contains('open')) last=a||document.acti
  if(sheet()){ scrim.hidden=false; requestAnimationFrame(()=>scrim.classList.add('on')); }
  body.querySelectorAll('.ev.hit').forEach(x=>x.classList.remove('hit'));
  document.querySelectorAll('.ann.cur').forEach(x=>x.classList.remove('cur'));
- if(a&&a.classList.contains('ann')){ a.classList.add('cur'); const g=a.dataset.grade, q=document.createElement('span'); q.className='q'; q.textContent=a.firstChild.textContent;
+ if(a&&a.classList.contains('ann')){ a.classList.add('cur'); const g=a.dataset.grade, q=document.createElement('span'); q.className='q'; q.textContent=a.dataset.q||a.firstChild.textContent;
   sel.replaceChildren(q); if(g){ const c=document.createElement('span'); c.className='chip '+g; c.textContent=g; sel.append(' ',c); }
   sel.append(' · record'+(ids.length>1?'s ':' ')+ids.join(', ')); }
  else sel.textContent=ids.length?'Record '+ids.join(', ')+' of '+body.querySelectorAll('.ev').length+'.':'Every record, oldest first.';
