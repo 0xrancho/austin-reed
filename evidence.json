@@ -4291,6 +4291,18 @@
    "image": "evidence/cous-a-fg47079419-william-a-ogden-stone.jpg",
    "transcript": "son of Thomas and Henrietta Ogden, was born at Decatur, Ill., Jan. 26, 1869 ... He moved to Licking with his parents when 16 years of age.",
    "confidence": "Proven"
+  },
+  {
+   "claim": "William Arthur Ogden died 2 Jul 1948 at Licking; born 26 Jan 1869 Decatur, Ill.; mother Henrietta Austin",
+   "title": "Missouri death certificate, William Arthur Ogden",
+   "date": "1948-07-02",
+   "repository": "Missouri State Archives",
+   "citation": "Missouri Death Certificates 1910-1975, 1948, state file no. 25214, Texas Co.",
+   "url": "https://www.sos.mo.gov/images/archives/deathcerts/1948/1948_00025211.PDF",
+   "access": "free online",
+   "image": "evidence/w4-c-mo-deathcert-1948-25214-william-a-ogden-1.jpg",
+   "transcript": "Full name William Arthur Ogden; Licking, Mo., Main St.; 63 years in community; married, wife Ara Ogden, 72; born Jan 26 1869; 79 y 5 m 6 d; birthplace Decatur Ill; farmer; father Thomas Ogden; mother Henrietta Austin; informant Ara Ogden, Licking; burial Zion Cemetery 7-6-48; Smith & Ferguson; died July 2 1948, bronchial pneumonia 8 days",
+   "confidence": "Proven"
   }
  ],
  "wa_george": [
@@ -4713,6 +4725,18 @@
    "image": "evidence/fs-7-shelby-1856-nichols-austin-register-p140.jpg",
    "transcript": "Nichols Wm S. | Nancy C. Austin, | March 27th 1856 | A. D. Northcut, M.G.",
    "confidence": "Proven"
+  },
+  {
+   "claim": "Public tree for Nancy Carolyn Austin: married William Nichols 1856; five children; death date 15 Oct 1933 shared with daughter Nellie Anna.",
+   "title": "FamilySearch ancestors page LW5V-GLW",
+   "date": "2026-12-18 (page date)",
+   "repository": "FamilySearch (public tree)",
+   "citation": "LW5V-GLW",
+   "url": "https://ancestors.familysearch.org/en/LW5V-GLW/nancy-carolyn-austin-1830-1933",
+   "access": "free (signed-out)",
+   "image": "",
+   "transcript": "She married William Nichols on 27 March 1856, in Shelby, Illinois ... She died on 15 October 1933, at the age of 103.",
+   "confidence": "Weak"
   }
  ],
  "br_margaret": [
@@ -4739,6 +4763,18 @@
    "image": "evidence/fs-7-shelby-1858-hardy-austin-register-p82.jpg",
    "transcript": "Hardy Henry | Margaret E. Austin | January 3 1858 | Wm Nichols",
    "confidence": "Weak"
+  },
+  {
+   "claim": "Obituary of Mrs. Margaret Ann Day, daughter of Justice Benjamin R. Austin; married John W. Day; died 1 Jan 1910 Decatur.",
+   "title": "Find a Grave memorial 47619488, Margaret Ann Austin Day (bio transcribes Decatur Herald 2 Jan 1910 and Daily Review 4 Jan 1910)",
+   "date": "1910-01-02",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 47619488 (capture: w4-d-findagrave-47619488-margaret-ann-day-obit.md)",
+   "url": "https://www.findagrave.com/memorial/47619488",
+   "access": "free (signed-out)",
+   "image": "",
+   "transcript": "Paraphrase in capture notes: lifelong Decatur resident, aged 73; daughter of Justice Benjamin R. Austin; married John W. Day; daughters Mrs. Kate Vickery (Elmira, Kan.) and Mrs. J. O. Millstead; brother Bud Austin, 87, of Wichita.",
+   "confidence": "Likely"
   }
  ],
  "c_charles_ogden_1866": [
@@ -4795,6 +4831,1420 @@
    "image": "",
    "transcript": "born near Monroe, Wisconsin, grew up there and in Topeka, Kansas doing hard farm and house work. She married William C. Austin on June 2, 1870.",
    "confidence": "Proven"
+  }
+ ],
+ "c_bertha_dean_1883": [
+  {
+   "claim": "Bertha Lee Dean, b. 1883 Leavenworth IN, d. 10 Feb 1953 Jacksonville IL; m. Charley Green, Harry Austin, Everet Beeman",
+   "title": "Find a Grave memorial 74265222",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 74265222",
+   "url": "https://www.findagrave.com/memorial/74265222",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_hazel_austin_1920": [
+  {
+   "claim": "Obituary: born at the old Austin Homestead west of Blue Mound, dau. of Harry F. and Bertha Dean Austin; m. Ervin Storm 1940; d. 27 Jan 2018",
+   "title": "Find a Grave memorial 76156705 (obituary transcription)",
+   "date": "2018",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 76156705 (obituary transcription)",
+   "url": "https://www.findagrave.com/memorial/76156705",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_ervin_storm_1920": [
+  {
+   "claim": "Ervin L. Storm 1920-1987, spouse of Hazel",
+   "title": "Find a Grave memorial 76156742 (family link on 76156705)",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 76156742 (family link on 76156705)",
+   "url": "https://www.findagrave.com/memorial/76156742",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_daisy_hoffer_1879": [
+  {
+   "claim": "Daisy May Hoffer Austin 1879-1965, spouse of W. W. Austin",
+   "title": "Find a Grave memorial 71320347 (link on 71320290)",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 71320347 (link on 71320290)",
+   "url": "https://www.findagrave.com/memorial/71320347",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_jacob_austin_1904": [
+  {
+   "claim": "Jacob B. Austin b. 3 Feb 1904 Decatur, d. 23 Jun 1970 Decatur, son of W. W. and Daisy (Hoffer) Austin; m. 1931 Edna Stewart Crihfield; son Stewart Franklin 1933-1933",
+   "title": "Find a Grave memorial 97902468",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 97902468",
+   "url": "https://www.findagrave.com/memorial/97902468",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_edna_stewart_1892": [
+  {
+   "claim": "Edna Stewart Crihfield Austin 1892-1990, m. 1931",
+   "title": "Find a Grave memorial 97902405",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 97902405",
+   "url": "https://www.findagrave.com/memorial/97902405",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_herbert_austin_1906": [
+  {
+   "claim": "Obituary of Rev. S. Herbert Austin: b. Fargo ND 5 Jul 1906 to William Walter and Daisy Austin; m. Helen H. Stanley 1931; Methodist pastor; d. 13 Sep 1990",
+   "title": "Find a Grave memorial 184706531 (transcription of The Wells Mirror, Wells MN, 20 Sep 1990)",
+   "date": "1990-09-20",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 184706531 (transcription of The Wells Mirror, Wells MN, 20 Sep 1990)",
+   "url": "https://www.findagrave.com/memorial/184706531",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_helen_stanley_1905": [
+  {
+   "claim": "Helen S Austin 1905-1997, spouse",
+   "title": "Find a Grave memorial 184706434",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 184706434",
+   "url": "https://www.findagrave.com/memorial/184706434",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_caroline_austin_1911": [
+  {
+   "claim": "Caroline Austin 1911-1979, Graceland Cem., dau. of W. W. and Daisy Austin",
+   "title": "Find a Grave memorial 98714485",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 98714485",
+   "url": "https://www.findagrave.com/memorial/98714485",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_edward_kater_1872": [
+  {
+   "claim": "Edward Henry Kater d. 21 Aug 1945 Decatur age 73; parents Fred Kater and Elizabeth Sassenberger; spouse Eliza Elinor Austin",
+   "title": "Find a Grave memorial 45850386 (transcribes Illinois Deaths and Stillbirths Index)",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 45850386 (transcribes Illinois Deaths and Stillbirths Index)",
+   "url": "https://www.findagrave.com/memorial/45850386",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_george_muirheid_1883": [
+  {
+   "claim": "George Baker Muirheid 1883-1965",
+   "title": "Find a Grave memorial 45601522",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 45601522",
+   "url": "https://www.findagrave.com/memorial/45601522",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_benjamin_muirheid_1908": [
+  {
+   "claim": "Benjamin Austin Muirheid 19 Aug 1908-11 Aug 1997, son of George B. and Hetty May; spouse Gwendolyn Allison",
+   "title": "Find a Grave memorial 132144467",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 132144467",
+   "url": "https://www.findagrave.com/memorial/132144467",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_gwendolyn_allison_1920": [
+  {
+   "claim": "Gwendolyn Louise Allison Muirheid 1920-1995",
+   "title": "Find a Grave memorial 132144507",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 132144507",
+   "url": "https://www.findagrave.com/memorial/132144507",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_glenn_muirheid_1910": [
+  {
+   "claim": "George Glenn Muirheid 1 Apr 1910-28 Dec 1996; spouse Delphine Dummermuth",
+   "title": "Find a Grave memorial 214172784",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 214172784",
+   "url": "https://www.findagrave.com/memorial/214172784",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_delphine_dummermuth_1912": [
+  {
+   "claim": "Delphine E. Dummermuth Muirheid 1912-2010",
+   "title": "Find a Grave memorial 48049003",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 48049003",
+   "url": "https://www.findagrave.com/memorial/48049003",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_donald_muirheid_1912": [
+  {
+   "claim": "Obituary: Donald Franklin Muirheid, 87, of Decatur, d. 31 Jul 1999; son of George B. and Hettie Mae Austin Muirheid; retired farmer, past chairman of state Board of Education, former Long Creek Twp supervisor",
+   "title": "Find a Grave memorial 141016439 (transcription of Herald & Review, 2 Aug 1999)",
+   "date": "1999-08-02",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 141016439 (transcription of Herald & Review, 2 Aug 1999)",
+   "url": "https://www.findagrave.com/memorial/141016439",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_matilda_cornthwaite_1913": [
+  {
+   "claim": "Matilda Ellen Cornthwaite Muirheid 1913-1981",
+   "title": "Find a Grave memorial 146393059",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 146393059",
+   "url": "https://www.findagrave.com/memorial/146393059",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_julia_muirheid_1920": [
+  {
+   "claim": "Obituary: Julia M. Armstrong, b. 10 Jul 1920 Boody to George B. and Hetty May (Austin) Muirheid; former school teacher; m. Bernard Armstrong 1956; d. 28 Dec 2007",
+   "title": "Find a Grave memorial 146303687 (transcription of Daily Times, Streator, 31 Dec 2007)",
+   "date": "2007-12-31",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 146303687 (transcription of Daily Times, Streator, 31 Dec 2007)",
+   "url": "https://www.findagrave.com/memorial/146303687",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_bernard_armstrong_1909": [
+  {
+   "claim": "Bernard Fred Armstrong 1909-1977, m. 1956",
+   "title": "Find a Grave memorial 79422480",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 79422480",
+   "url": "https://www.findagrave.com/memorial/79422480",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_emmons_overmier_1889": [
+  {
+   "claim": "Bessie m. Emmons Overmier, son of Thomas George and Mary Rachel (Davidson) Overmier, 15 Jun 1914 Mosquito twp.",
+   "title": "Find a Grave memorial 29709387 (Bessie)",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 29709387 (Bessie)",
+   "url": "https://www.findagrave.com/memorial/29709387",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_richard_overmier_1918": [
+  {
+   "claim": "Richard Austin Overmier b. 13 Jun 1918 Chicago, d. 5 May 1990 DePere WI, accountant/comptroller",
+   "title": "walk-index.ged (RootsWeb ~walk compiled tree, 2002), @I654@",
+   "date": "2002",
+   "repository": "local copy",
+   "citation": "GEDCOM @I654@ (capture: walk-index.ged)",
+   "url": "https://sites.rootsweb.com/~walk/",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Weak"
+  }
+ ],
+ "c_thomas_overmier_1919": [
+  {
+   "claim": "Thomas Benjamin Overmier 13 Sep 1919 Chicago-9 Aug 1974 Downey CA; Rose Hills; spouse Dorothea Silliman",
+   "title": "Find a Grave memorial 137732938",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 137732938",
+   "url": "https://www.findagrave.com/memorial/137732938",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_dorothea_silliman_1920": [
+  {
+   "claim": "Dorothea Jeanette Silliman Overmier 1920-2001",
+   "title": "Find a Grave memorial 226485211",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 226485211",
+   "url": "https://www.findagrave.com/memorial/226485211",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_james_overmier_1922": [
+  {
+   "claim": "PFC James Robert Overmier, medic, 387th Inf., 97th Div., KIA Germany 14 Apr 1945; Silver Star, Purple Heart; reburied Arlington Sec. 12 Site 7925",
+   "title": "Find a Grave memorial 29719189 (biography by Larry Overmire, Sept 2008)",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 29719189 (biography by Larry Overmire, Sept 2008)",
+   "url": "https://www.findagrave.com/memorial/29719189",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_mattie_fombelle_1883": [
+  {
+   "claim": "Mattie I Fombelle Austin 1883-1936",
+   "title": "Find a Grave memorial 23743390",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 23743390",
+   "url": "https://www.findagrave.com/memorial/23743390",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_ruth_faith_1889": [
+  {
+   "claim": "Ruth Marie Faith Austin 1889-1986",
+   "title": "Find a Grave memorial 32967727",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 32967727",
+   "url": "https://www.findagrave.com/memorial/32967727",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_verna_austin_1905": [
+  {
+   "claim": "Stone: MOTHER / Verna A. Hanes / 1905 1956; memorial lists maiden name Austin, spouse Nelson A. Hanes, child Phyllis A. Hanes Churchill",
+   "title": "Find a Grave memorial 37472552",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 37472552",
+   "url": "https://www.findagrave.com/memorial/37472552",
+   "access": "free",
+   "image": "evidence/w4-a-fg37472552-verna-austin-hanes-stone.jpg",
+   "transcript": "MOTHER / Verna A. Hanes / 1905 1956",
+   "confidence": "Proven"
+  }
+ ],
+ "c_nelson_hanes_1900": [
+  {
+   "claim": "Nelson A. Hanes 1900-1929",
+   "title": "Find a Grave memorial 23974698",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 23974698",
+   "url": "https://www.findagrave.com/memorial/23974698",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_phyllis_hanes_1923": [
+  {
+   "claim": "Phyllis A. Hanes Churchill 1923-1976",
+   "title": "Find a Grave memorial 142778247 (link on 37472552)",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 142778247 (link on 37472552)",
+   "url": "https://www.findagrave.com/memorial/142778247",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_georger_austin_1912": [
+  {
+   "claim": "Obituary of George Robert Austin, 63, of Maroa and Punta Gorda; director Bank of Maroa since 1961; WWII veteran; m. Rita Eanes 1942; daughters only",
+   "title": "Find a Grave memorial 32943448 (transcription of Prairie Post, 18 Mar 1976)",
+   "date": "1976-03-18",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 32943448 (transcription of Prairie Post, 18 Mar 1976)",
+   "url": "https://www.findagrave.com/memorial/32943448",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_rita_eanes_1918": [
+  {
+   "claim": "Marguerite Rita Eanes Austin 1918-1995",
+   "title": "Find a Grave memorial 142778036",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 142778036",
+   "url": "https://www.findagrave.com/memorial/142778036",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_leona_jostes_1899": [
+  {
+   "claim": "Leona Helen Jostes Austin 20 Apr 1899-21 Nov 1992; parents William H. Jostes and Flora Bowman; spouse Floyd R. Austin; child Norma Marie",
+   "title": "Find a Grave memorial 30853021",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 30853021",
+   "url": "https://www.findagrave.com/memorial/30853021",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_norma_austin_1926": [
+  {
+   "claim": "Norma Marie Austin 9-23 Mar 1926",
+   "title": "Find a Grave memorial 133738876",
+   "date": "",
+   "repository": "Find a Grave (memorial page read 23 Dec 2026)",
+   "citation": "Find a Grave memorial 133738876",
+   "url": "https://www.findagrave.com/memorial/133738876",
+   "access": "free",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_robertf_russell_1887": [
+  {
+   "claim": "Robert Franklin Russell 1887-1956, m. Elsie Austin 1907",
+   "title": "Find a Grave memorial 83404213 (Robert Franklin Russell)",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 83404213 (Robert Franklin Russell)",
+   "url": "https://www.findagrave.com/memorial/83404213",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Weak"
+  }
+ ],
+ "c_carl_martin_1888": [
+  {
+   "claim": "Carl Mason Martin 1888-1971, m. Lelah Austin 1912",
+   "title": "Find a Grave memorial 43195164",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 43195164",
+   "url": "https://www.findagrave.com/memorial/43195164",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Weak"
+  }
+ ],
+ "c_jesse_moore_1890": [
+  {
+   "claim": "Polly Ann Austin's stone reads 'Married Apr. 6, 1913'; w/o Jesse Clyde Moore",
+   "title": "Find a Grave memorial 46631313 (Polly Ann Austin Moore)",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 46631313 (Polly Ann Austin Moore)",
+   "url": "https://www.findagrave.com/memorial/46631313",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_henry_bough_1864": [
+  {
+   "claim": "Henry Noah Bough 1864-1928, m. Lizzie Austin 1890",
+   "title": "Find a Grave memorial 44300981",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 44300981",
+   "url": "https://www.findagrave.com/memorial/44300981",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Weak"
+  }
+ ],
+ "c_robert_russell_1908": [
+  {
+   "claim": "b. 26 Jul 1908 Boody; d. 2 Jan 1965 Freeport, car accident with wife Helen",
+   "title": "Find a Grave memorial 88906483",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 88906483",
+   "url": "https://www.findagrave.com/memorial/88906483",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_laura_russell_1910": [
+  {
+   "claim": "b. 30 Aug 1910, d. 28 Oct 1976 Decatur; m. Olvien Nathan Jones 1 Sep 1929",
+   "title": "Find a Grave memorial 27590041",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 27590041",
+   "url": "https://www.findagrave.com/memorial/27590041",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_dorothy_russell_1912": [
+  {
+   "claim": "b. 15 Aug 1912, d. 1974 Woodward OK, wife of Rev. James Edward Goodballet",
+   "title": "Find a Grave memorial 106198716",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 106198716",
+   "url": "https://www.findagrave.com/memorial/106198716",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_marguirite_martin_1913": [
+  {
+   "claim": "b. 12 May 1913, d. 8 Nov 1971; m. Follis 1933, then Wiley",
+   "title": "Find a Grave memorial 38674160",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 38674160",
+   "url": "https://www.findagrave.com/memorial/38674160",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_kermit_martin_1918": [
+  {
+   "claim": "Kermit Wayne Martin 1918-1920, child of Lelah",
+   "title": "Find a Grave memorial 43195146 (listed on mother's page)",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 43195146 (listed on mother's page)",
+   "url": "https://www.findagrave.com/memorial/43195146",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Weak"
+  }
+ ],
+ "c_opal_martin_1919": [
+  {
+   "claim": "Opal Corrine Martin 1919-1919, child of Lelah",
+   "title": "Find a Grave memorial 43195140 (listed on mother's page)",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 43195140 (listed on mother's page)",
+   "url": "https://www.findagrave.com/memorial/43195140",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Weak"
+  }
+ ],
+ "c_virginia_martin_1924": [
+  {
+   "claim": "b. 17 Feb 1924 Decatur, d. 14 Dec 2001; bur. Salem",
+   "title": "Find a Grave memorial 38673552",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 38673552",
+   "url": "https://www.findagrave.com/memorial/38673552",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_velma_moore_1919": [
+  {
+   "claim": "Obituary: b. 16 Sep 1919, d. 27 Dec 2003; m. Ernest W. Miller 1944",
+   "title": "Find a Grave memorial 105666414 (obituary, Ater-Wikoff Funeral Home notice)",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 105666414 (obituary, Ater-Wikoff Funeral Home notice)",
+   "url": "https://www.findagrave.com/memorial/105666414",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_benjamin_moore_1921": [
+  {
+   "claim": "Obituary: b. 22 Feb 1921 near Elwin, d. 18 Feb 2017 Alton; Navy WWII; Army Troop Support Command",
+   "title": "Find a Grave memorial 176533002 (Paynic Funeral Home obituary)",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 176533002 (Paynic Funeral Home obituary)",
+   "url": "https://www.findagrave.com/memorial/176533002",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_paul_moore_1923": [
+  {
+   "claim": "b. 19 Nov 1923, d. 5 May 1986; bur. Caledonia WI; wife Angeline Longo",
+   "title": "Find a Grave memorial 186609514",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 186609514",
+   "url": "https://www.findagrave.com/memorial/186609514",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_charles_moore_1927": [
+  {
+   "claim": "b. 22 Jan 1927, d. 6 Apr 1989",
+   "title": "Find a Grave memorial 62471631",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 62471631",
+   "url": "https://www.findagrave.com/memorial/62471631",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_lois_moore_1929": [
+  {
+   "claim": "b. 2 May 1929, d. 8 Nov 1999; m. Charles W. Reeves 1952",
+   "title": "Find a Grave memorial 81126697",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 81126697",
+   "url": "https://www.findagrave.com/memorial/81126697",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_donald_moore_19xx": [
+  {
+   "claim": "Donald Moore predeceased his sister Velma (d. 2003)",
+   "title": "Find a Grave memorial 105666414 (Velma Miller obituary)",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 105666414 (Velma Miller obituary)",
+   "url": "https://www.findagrave.com/memorial/105666414",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Weak"
+  }
+ ],
+ "c_raleigh_bough_1892": [
+  {
+   "claim": "Obituary 'Rollie J. Bough, 59, found dead in home'; b. 17 Aug 1892, WWI veteran",
+   "title": "Find a Grave memorial 44301008",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 44301008",
+   "url": "https://www.findagrave.com/memorial/44301008",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_william_bough_1896": [
+  {
+   "claim": "b. 13 Apr 1896 Decatur, d. 6 Feb 1945 Kincaid; veteran",
+   "title": "Find a Grave memorial 44300900",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 44300900",
+   "url": "https://www.findagrave.com/memorial/44300900",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_flossie_bough_1899": [
+  {
+   "claim": "Obituary: Mrs. Campbell (Flossie M. Bough) Carson, 87, of Vandalia, d. 25 Mar 1986",
+   "title": "Find a Grave memorial 31863791",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 31863791",
+   "url": "https://www.findagrave.com/memorial/31863791",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_minnie_bough_1901": [
+  {
+   "claim": "Minnie E. Bough Etherton 1901-1982, bur. Salem",
+   "title": "Find a Grave memorial 44300869",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 44300869",
+   "url": "https://www.findagrave.com/memorial/44300869",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_fred_bough_1904": [
+  {
+   "claim": "b. 16 Sep 1904, d. 3 Jun 1938 Bloomington IN",
+   "title": "Find a Grave memorial 5028962",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 5028962",
+   "url": "https://www.findagrave.com/memorial/5028962",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_john_bough_1906": [
+  {
+   "claim": "b. 24 Apr 1906 Little Rock, d. 8 Sep 1971 Charleston IL",
+   "title": "Find a Grave memorial 171891589",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 171891589",
+   "url": "https://www.findagrave.com/memorial/171891589",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_virgil_bough_1909": [
+  {
+   "claim": "b. 8 Sep 1909 Bloomfield IN, d. 4 Nov 1985",
+   "title": "Find a Grave memorial 171892464",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 171892464",
+   "url": "https://www.findagrave.com/memorial/171892464",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_austin_bough_1912": [
+  {
+   "claim": "b. 23 Apr 1912 Boody, d. 1 Aug 1991 Belleville; bur. Mount Hope",
+   "title": "Find a Grave memorial 70031441",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 70031441",
+   "url": "https://www.findagrave.com/memorial/70031441",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_floyd_moore_1899": [
+  {
+   "claim": "Obituary, Herald & Review 7 Nov 1985 p. 6: Floyd E. Moore, IDOT highway maintenance retiree",
+   "title": "Find a Grave memorial 93843975",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 93843975",
+   "url": "https://www.findagrave.com/memorial/93843975",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_lima_moore_1904": [
+  {
+   "claim": "Lima DeEtta Moore Young, daughter of Carrie Austin Moore",
+   "title": "Find a Grave memorial 138903632",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 138903632",
+   "url": "https://www.findagrave.com/memorial/138903632",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_edna_moore_1906": [
+  {
+   "claim": "Laura Edna Moore Gidel, daughter of Carrie Austin Moore",
+   "title": "Find a Grave memorial 153000013",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 153000013",
+   "url": "https://www.findagrave.com/memorial/153000013",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_elta_moore_1908": [
+  {
+   "claim": "Elta Christine Moore Nash, daughter of Carrie Austin Moore",
+   "title": "Find a Grave memorial 108638884",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 108638884",
+   "url": "https://www.findagrave.com/memorial/108638884",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_ethel_scott_1907": [
+  {
+   "claim": "Ethel M. Scott Schuyler, child of Anna Austin Scott",
+   "title": "Find a Grave memorial 62427569",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 62427569",
+   "url": "https://www.findagrave.com/memorial/62427569",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_ray_scott_1910": [
+  {
+   "claim": "Ray Milton Scott, child of Anna Austin Scott",
+   "title": "Find a Grave memorial 38674842",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 38674842",
+   "url": "https://www.findagrave.com/memorial/38674842",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_helen_scott_1915": [
+  {
+   "claim": "Helen Lucille Scott Hammon, child of Anna Austin Scott",
+   "title": "Find a Grave memorial 81930763",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 81930763",
+   "url": "https://www.findagrave.com/memorial/81930763",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_marjorie_scott_1922": [
+  {
+   "claim": "Marjorie Eileen Scott Day, child of Anna Austin Scott",
+   "title": "Find a Grave memorial 134403727",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 134403727",
+   "url": "https://www.findagrave.com/memorial/134403727",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_samuel_thomason_1891": [
+  {
+   "claim": "Samuel Delmar Thomason 1891-1971 m. Etta Austin 1910",
+   "title": "Find a Grave memorial 43194927 (Etta Thomason)",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 43194927 (Etta Thomason)",
+   "url": "https://www.findagrave.com/memorial/43194927",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_ralph_thomason_1911": [
+  {
+   "claim": "Ralph C. Thomason 1911-1973, son of Samuel D. and Etta (Austin) Thomason",
+   "title": "Find a Grave memorial 185336759",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 185336759",
+   "url": "https://www.findagrave.com/memorial/185336759",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_verna_thomason_1912": [
+  {
+   "claim": "Verna T. Sharpes 1912-1999, sister of Ralph Thomason",
+   "title": "Find a Grave memorial 185336759 (family list)",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 185336759 (family list)",
+   "url": "https://www.findagrave.com/memorial/185336759",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Weak"
+  }
+ ],
+ "c_lee_hill_1862": [
+  {
+   "claim": "Lee C. C. Hill 1862-1954",
+   "title": "Find a Grave memorial 6527510",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 6527510",
+   "url": "https://www.findagrave.com/memorial/6527510",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_terry_hill_1906": [
+  {
+   "claim": "b. 2 May 1906, d. 27 Jan 1999 Fayette Co.",
+   "title": "Find a Grave memorial 6527467",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 6527467",
+   "url": "https://www.findagrave.com/memorial/6527467",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_ira_hill_1909": [
+  {
+   "claim": "b. 25 Jun 1909, d. 26 Feb 1975",
+   "title": "Find a Grave memorial 6527463",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 6527463",
+   "url": "https://www.findagrave.com/memorial/6527463",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_forrest_hill_1913": [
+  {
+   "claim": "Son of Lee and Eva (Miller) Hill; m. Verna Dodson 1935",
+   "title": "Find a Grave memorial 6855965",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 6855965",
+   "url": "https://www.findagrave.com/memorial/6855965",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_dorothy_hill_1918": [
+  {
+   "claim": "b. 6 Apr 1918 Ramsey, d. 4 Dec 2005 Rockford",
+   "title": "Find a Grave memorial 120829032",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 120829032",
+   "url": "https://www.findagrave.com/memorial/120829032",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_hattie_hill_1899": [
+  {
+   "claim": "Hattie Hazel Hill Groves 1899-1957 in Hill family list",
+   "title": "Find a Grave memorial 91892750",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 91892750",
+   "url": "https://www.findagrave.com/memorial/91892750",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Weak"
+  }
+ ],
+ "c_mildred_curl_1906": [
+  {
+   "claim": "Mildred Bernice Curl 1906-1928",
+   "title": "Find a Grave memorial 43679058",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 43679058",
+   "url": "https://www.findagrave.com/memorial/43679058",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_johnc_etherton": [
+  {
+   "claim": "John Christopher Etherton, husband of Mary Josephine Miller",
+   "title": "Find a Grave memorial 50479127 (family list)",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 50479127 (family list)",
+   "url": "https://www.findagrave.com/memorial/50479127",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Weak"
+  }
+ ],
+ "c_cleo_etherton_1903": [
+  {
+   "claim": "b. 13 Jul 1903, d. 29 Aug 1995 Butte Co. CA",
+   "title": "Find a Grave memorial 42918617",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 42918617",
+   "url": "https://www.findagrave.com/memorial/42918617",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_arthur_etherton_1905": [
+  {
+   "claim": "Obituary, Roseville Press-Tribune 7 May 1991 p. 2",
+   "title": "Find a Grave memorial 116505146",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 116505146",
+   "url": "https://www.findagrave.com/memorial/116505146",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_lucille_etherton_1908": [
+  {
+   "claim": "Lucille W. McNally 1908-2004",
+   "title": "Find a Grave memorial 81807679",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 81807679",
+   "url": "https://www.findagrave.com/memorial/81807679",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_merle_etherton_1912": [
+  {
+   "claim": "Obituary, Alameda Times-Star 31 Dec 2004",
+   "title": "Find a Grave memorial 31537209",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 31537209",
+   "url": "https://www.findagrave.com/memorial/31537209",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_leo_reinhart_1910": [
+  {
+   "claim": "Leo C. Reinhart 1910-1968",
+   "title": "Find a Grave memorial 75473343",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 75473343",
+   "url": "https://www.findagrave.com/memorial/75473343",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_delmar_reinhart_1913": [
+  {
+   "claim": "Delmar C. Reinhart 1913-1959, Cpl US Army WWII",
+   "title": "Find a Grave memorial 61038193",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 61038193",
+   "url": "https://www.findagrave.com/memorial/61038193",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_virgil_arthur_1909": [
+  {
+   "claim": "Decatur Review 28 Sep 1948 death of Virgil Arthur at Lost Bridge",
+   "title": "Find a Grave memorial 61196034",
+   "date": "",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 61196034",
+   "url": "https://www.findagrave.com/memorial/61196034",
+   "access": "free (Find a Grave, read 23 Dec 2026)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_earl_austin_1892": [
+  {
+   "claim": "Earl Austin Sr. 1892-1962 and wife Dolly Iva 1897-1976, St. Margaret's Cemetery, Neenah",
+   "title": "Gravestone, Earl Sr. and Dolly Iva Austin",
+   "date": "1962",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 104048509 (photo); father link to 147962526",
+   "url": "https://www.findagrave.com/memorial/104048509",
+   "access": "free online",
+   "image": "evidence/w4-c-findagrave-104048509-earl-austin-sr-stone.jpg",
+   "transcript": "AUSTIN / EARL SR. 1892 1962 / DOLLY IVA 1897 1976",
+   "confidence": "Proven"
+  }
+ ],
+ "c_fay_austin_1876": [
+  {
+   "claim": "Fay Austin 1876-1960, Oak Grove Cemetery, Eyota, Minn.",
+   "title": "Gravestone, Fay Austin",
+   "date": "1960",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 102816688 (photo)",
+   "url": "https://www.findagrave.com/memorial/102816688",
+   "access": "free online",
+   "image": "evidence/w4-c-findagrave-102816688-fay-austin-stone.jpg",
+   "transcript": "FAY / AUSTIN / 1876-1960",
+   "confidence": "Proven"
+  }
+ ],
+ "c_peter_lygrisse_1851": [
+  {
+   "claim": "Retired shoemaker of Kechi, from France 1871, Greenwich 1885; wife Alice Austin",
+   "title": "Obituary, Peter F. Lygrisse",
+   "date": "1929-04-11",
+   "repository": "Wichita Eagle, p. 9 (transcribed on Find a Grave)",
+   "citation": "Find a Grave memorial 5690760",
+   "url": "https://www.findagrave.com/memorial/5690760",
+   "access": "free online",
+   "image": "",
+   "transcript": "Paraphrase of the transcription: retired shoemaker of Kechi; came to this country from France in 1871 and moved to Greenwich in 1885; Catholic; survived by wife Alice Austin, four daughters and four sons",
+   "confidence": "Likely"
+  }
+ ],
+ "c_victor_lygrisse_1922": [
+  {
+   "claim": "Owner-partner of Sauder Lygrisse GMC, 1986 GMC Dealer of the Year, Midian Shrine Potentate 1982",
+   "title": "Obituary, Victor Eugene 'Gene' Lygrisse",
+   "date": "2018-09-23",
+   "repository": "Downing & Lahey Mortuaries, Wichita",
+   "citation": "Funeral-home obituary",
+   "url": "https://downingandlahey.com/obits/victor-eugene-gene-lygrisse/",
+   "access": "free online",
+   "image": "",
+   "transcript": "Paraphrase: died 23 Sep 2018 aged 96; 1940 Valley Center High School graduate; owner, operator and partner with Norm Sauder of Sauder Lygrisse GMC; 1986 GMC Dealer of the Year; Midian Shrine Potentate 1982; preceded in death by parents Victor and Bly",
+   "confidence": "Likely"
+  }
+ ],
+ "c_leroy_coats_1852": [
+  {
+   "claim": "Leroy Coats d. 9 Jun 1922; sons William and Roland Coats of Sycamore",
+   "title": "Obituary, Leroy Coats",
+   "date": "1922-06-10",
+   "repository": "Independence Daily Reporter, p. 1 (transcribed on Find a Grave)",
+   "citation": "Find a Grave memorial 54081197",
+   "url": "https://www.findagrave.com/memorial/54081197",
+   "access": "free online",
+   "image": "",
+   "transcript": "Paraphrase of the transcription except the quoted survivors line: born Indiana 1852; came with parents to the county 1870, farm near Sycamore; moved to Independence about five years before death; survivors 'his wife, Abbie, two sons, William and Roland Coats, both of Sycamore'",
+   "confidence": "Likely"
+  }
+ ],
+ "c_fern_schlup_1910": [
+  {
+   "claim": "Married Bryan Austin 24 Sep 1932; two children; Licking postal clerk in WWII",
+   "title": "Obituary, Fern Austin",
+   "date": "2006-02-25",
+   "repository": "Find a Grave transcription (paper not named)",
+   "citation": "Find a Grave memorial 25020422",
+   "url": "https://www.findagrave.com/memorial/25020422",
+   "access": "free online",
+   "image": "",
+   "transcript": "Paraphrase of the transcription: Licking High School 1929; married Bryan Austin of Licking 24 Sep 1932; two children; clerk at the Licking Post Office during World War II",
+   "confidence": "Likely"
+  }
+ ],
+ "c_earl_austin_1918": [
+  {
+   "claim": "Born Fredonia, Kan., 8 Jun 1918; WWII T/4; buried Neenah",
+   "title": "Find a Grave memorial, Earl Edgar Austin",
+   "date": "1997-04-12",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 194814117",
+   "url": "https://www.findagrave.com/memorial/194814117",
+   "access": "free online",
+   "image": "",
+   "transcript": "8 Jun 1918 Fredonia, Wilson County, Kansas - 12 Apr 1997; Saint Margarets Cemetery, Neenah; TEC 4 US ARMY WORLD WAR II",
+   "confidence": "Likely"
+  }
+ ],
+ "c_sarah_segar_1837": [
+  {
+   "claim": "Benjamin Segar married Sarah E. Stith in Macon County on 13 Dec 1855.",
+   "title": "Illinois Statewide Marriage Index, 1763-1900",
+   "date": "1855-12-13",
+   "repository": "Illinois State Archives / Secretary of State",
+   "citation": "Groom search 'Segar'",
+   "url": "https://apps.ilsos.gov/isavital/marriagesrch.jsp",
+   "access": "free (signed-out)",
+   "image": "",
+   "transcript": "SEGAR, BENJAMIN | STITH, SARAH E | 1855-12-13 | MACON",
+   "confidence": "Proven"
+  }
+ ],
+ "c_lydia_day_1859": [
+  {
+   "claim": "Lydia (Alida) J. Milstead, widow of James O. Milstead, died 1896 at 1204 E. Condit St., Decatur; seven children.",
+   "title": "Find a Grave memorial 47619453 (1896 obituary transcribed)",
+   "date": "1896",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 47619453",
+   "url": "https://www.findagrave.com/memorial/47619453",
+   "access": "free (signed-out)",
+   "image": "",
+   "transcript": "Alida J. Milstead, widow of the late James O. Milstead, died of consumption ... aged 38 years, 5 months and 10 days ... survived by seven children four girls and three boys.",
+   "confidence": "Likely"
+  }
+ ],
+ "c_thomas_morgan_1861": [
+  {
+   "claim": "Thomas Edwin Morgan, son of Marsena and Purlina Ann Morgan, postmaster at Burchard, Neb., and deputy sheriff of Harlan Co., died Alma 27 Mar 1936.",
+   "title": "Find a Grave memorial 7398365 (Harlan County Journal 2 and 9 Apr 1936; Hamburg Reporter 2 Apr 1936 transcribed)",
+   "date": "1936-04-09",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 7398365",
+   "url": "https://www.findagrave.com/memorial/7398365",
+   "access": "free (signed-out)",
+   "image": "",
+   "transcript": "born near Moequa ... the son of Marsena and Purlina Ann Morgan ... rural mail carrier at Burchard about seven years, when he was appointed postmaster ... deputy sheriff of Harlan County for some four years",
+   "confidence": "Likely"
+  }
+ ],
+ "c_marsena_morgan_1863": [
+  {
+   "claim": "Buck Morgan's obituary names daughters Nettie, Mrs. Elsie Wilson and Verva.",
+   "title": "Find a Grave memorial 20278839 (1915 obituary transcribed)",
+   "date": "1915-02",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 20278839",
+   "url": "https://www.findagrave.com/memorial/20278839",
+   "access": "free (signed-out)",
+   "image": "",
+   "transcript": "married to Miss Elizabeth Thompson, and to this union four daughters were born, one passing away in infancy. Those still living are: Nettie, Mrs. Elsie Wilson and Verva.",
+   "confidence": "Likely"
+  }
+ ],
+ "c_isaac_potter_1856": [
+  {
+   "claim": "Isaac H. Potter, Decatur streetcar motorman, died 2 Jan 1931.",
+   "title": "Find a Grave memorial 50884430 (Decatur Herald 3 Jan 1931 transcribed)",
+   "date": "1931-01-03",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 50884430",
+   "url": "https://www.findagrave.com/memorial/50884430",
+   "access": "free (signed-out)",
+   "image": "",
+   "transcript": "motorman on one of the first electric street cars in Decatur ... While living in Moweaqua, Mr. Potter conducted a hotel.",
+   "confidence": "Likely"
+  }
+ ],
+ "c_edward_potter_1863": [
+  {
+   "claim": "Edward Potter, former Decatur street car conductor and Standard Oil agent at Litchfield, died 14 Jul 1916 at Jacksonville.",
+   "title": "Find a Grave memorial 47830305 (Daily Review 15 Jul 1916 transcribed)",
+   "date": "1916-07-15",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 47830305",
+   "url": "https://www.findagrave.com/memorial/47830305",
+   "access": "free (signed-out)",
+   "image": "",
+   "transcript": "solicitor at the depots ... both when the street cars were drawn by mules and later when electricity was adopted",
+   "confidence": "Likely"
+  }
+ ],
+ "c_margaret_snyder_1874": [
+  {
+   "claim": "Mrs. Margaret Hudson of Moweaqua died 5 Sep 1945; husband Frank a furniture dealer; son Cecil of Pleasant Ridge, Mich.",
+   "title": "Find a Grave memorial 116040755 (Decatur Review 7 Sep 1945 p. 9 transcribed)",
+   "date": "1945-09-07",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 116040755",
+   "url": "https://www.findagrave.com/memorial/116040755",
+   "access": "free (signed-out)",
+   "image": "",
+   "transcript": "She leaves a daughter, Mrs. Aileen Gregory, Decatur; a son, Cecil of Pleasant Ridge, Mich.; three sisters ... and three grandchildren.",
+   "confidence": "Likely"
+  }
+ ],
+ "c_carl_austin_1901": [
+  {
+   "claim": "Carl E. 'Tiny' Austin Sr., Aug 1901-10 Sep 1977, Westside Cemetery; children listed.",
+   "title": "Find a Grave memorial 47378446",
+   "date": "1977",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 47378446",
+   "url": "https://www.findagrave.com/memorial/47378446",
+   "access": "free (signed-out)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_edmiston_austin_1906": [
+  {
+   "claim": "Ed Austin, 28 Sep 1906 Moweaqua - 5 Jul 1978 Blue Mound, Hall Cemetery.",
+   "title": "Find a Grave memorial 117951002",
+   "date": "1978",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 117951002",
+   "url": "https://www.findagrave.com/memorial/117951002",
+   "access": "free (signed-out)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
+  }
+ ],
+ "c_verva_morgan_1900": [
+  {
+   "claim": "Verva Margaret Morgan Ackley, 1900-1977, Inglewood Park Cemetery; children listed.",
+   "title": "Find a Grave memorial 150656717",
+   "date": "1977",
+   "repository": "Find a Grave",
+   "citation": "Find a Grave memorial 150656717",
+   "url": "https://www.findagrave.com/memorial/150656717",
+   "access": "free (signed-out)",
+   "image": "",
+   "transcript": "",
+   "confidence": "Likely"
   }
  ]
 }
