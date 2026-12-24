@@ -407,7 +407,7 @@ export function renderWorld(container, ctx) {
   const revealed = id === 'survey' && drawn;
   const surveyYear = id === 'survey' ? 1829 : year === null ? null : Number(year) || Number(record?.year) || null;
   const scene = stories[id] ?? {
-    kicker: id === 'museum' ? 'Springfield · Dates unspecified' : 'Austin–Reed Family Atlas',
+    kicker: id === 'museum' ? 'Springfield · Dates unspecified' : 'Austin Family Atlas',
     title: record?.title || 'Macon County',
     emphasis: '',
     description: record?.description || ''

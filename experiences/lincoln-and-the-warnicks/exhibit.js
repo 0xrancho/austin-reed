@@ -61,7 +61,7 @@ function showRoute(route, moveFocus = true) {
   const heading = routeSections.get(route).querySelector("h1");
   const caseLink = Array.from(caseLinks).find((link) => link.dataset.route === route);
   const label = caseLink?.querySelector(".route-label").textContent;
-  document.title = label ? `${label} · Historical Detective` : "Historical Detective · Austin–Reed";
+  document.title = label ? `${label} · Historical Detective` : "Historical Detective · Austin Family Heritage";
 
   updateNavigation();
   if (moveFocus) heading.focus({ preventScroll: true });

@@ -1,4 +1,4 @@
-# The Austin-Reed Family Heritage Archive
+# Austin Family Heritage
 
 The family tree of the Austin and Reed lines, traced as far back as records allow.
 

@@ -16,7 +16,7 @@ export async function mountExperience({ lens, home, name, pinned = false }) {
 
   function update({ scroll = false } = {}) {
     const r = records[state.id];
-    document.title = (state.id === home ? name : `${r.title} · ${name}`) + ' · Austin–Reed Family Archive';
+    document.title = (state.id === home ? name : `${r.title} · ${name}`) + ' · Austin Family Heritage';
     render(scene, { state: { ...state, flags: { ...state.flags } }, records, navigate, setFlag, openEvidence, openDetective });
     if (scroll) { window.scrollTo({ top: 0, behavior: 'instant' }); scene.focus({ preventScroll: true }); }
   }
