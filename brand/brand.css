@@ -279,3 +279,9 @@ html body.ar-page .story a.ann.fn .g{font-size:9.5px;letter-spacing:.1em;text-tr
 html body.ar-page .story a.ann.fn:hover .n,html body.ar-page .story a.ann.fn:focus-visible .n{text-decoration:underline}
 html body.ar-page .story a.ann.fn.cur{background:rgba(226,188,121,.2)}
 html body.ar-page .evside .evwho{font:600 13px/1.4 var(--sans);margin:2px 0 6px;color:var(--muted)}
+/* living relatives: first name, birth year, state */
+html body.ar-page .lcards{list-style:none;padding:0;margin:10px 0 18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+html body.ar-page .lcard{border:1px solid rgba(226,188,121,.35);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;font:14px/1.4 var(--sans);background:rgba(255,255,255,.03)}
+html body.ar-page .lcard b{font-family:var(--serif,Georgia,serif);font-size:18px;color:var(--gold)}
+html body.ar-page .lcard span{color:var(--muted)}
+html body.ar-page .lcard .chip{align-self:flex-start;margin:4px 0 0}
