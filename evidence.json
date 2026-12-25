@@ -6576,5 +6576,73 @@
    "transcript": "",
    "confidence": "Likely"
   }
+ ],
+ "c_illinois_lygrisse_1896": [
+  {
+   "claim": "Illinois Kansas Lygrisse, born 28 Oct 1896 at Greenwich, Sedgwick Co., Kan.; died 25 Nov 1992 at Benton, Butler Co., aged 96; buried Kechi Township Cemetery, Block 5, Lot 84; stone inscribed 'Married Nov. 19, 1928'; parents Peter Frank and Alice Mary (Austin) Lygrisse; wife Hazel Esther (Rhoades) Lygrisse (1901-1994); daughters Margery Alice Warren (1932-2021) and H. Jeannine Bryan (1938-2022)",
+   "title": "Find a Grave memorial 5690728, Illinois Kansas Lygrisse",
+   "date": "2026-12-25",
+   "repository": "Find a Grave",
+   "citation": "Memorial 5690728, with gravestone photo; read 25 Dec 2026",
+   "url": "https://www.findagrave.com/memorial/5690728",
+   "access": "free online",
+   "image": "",
+   "transcript": "Birth 28 Oct 1896, Greenwich, Sedgwick County, Kansas; death 25 Nov 1992 (aged 96), Benton, Butler County, Kansas; burial Kechi Township Cemetery, Block 5, Lot 84, Space 2; inscription 'Married Nov. 19, 1928'; family links to parents, spouse, seven siblings and two daughters (both deceased).",
+   "confidence": "Likely"
+  },
+  {
+   "claim": "His daughter H. Jeannine Bryan (1938-2022) was 'the daughter of Illinois Kansas and Hazel Esther (Rhoades) Lygrisse'; she was born at Wichita, raised in Benton, graduated from Benton High School in 1956, sang with the Singing Quakers at Friends University, and taught science and home economics",
+   "title": "Obituary, H. Jeannine Bryan",
+   "date": "2022-06-17",
+   "repository": "Miles Funeral Service, Winfield, Kan.",
+   "citation": "milesfs.com/obituaries/h-bryan; read 25 Dec 2026",
+   "url": "https://www.milesfs.com/obituaries/h-bryan",
+   "access": "free online",
+   "image": "",
+   "transcript": "Paraphrase: H. Jeannine Bryan, 83, of Winfield, died 17 Jun 2022; born 10 Sep 1938 in Wichita, daughter of Illinois Kansas and Hazel Esther (Rhoades) Lygrisse; raised and educated in Benton, Benton High School 1956; Friends University to 1959, Singing Quakers; married 1959 at University Friends Church, Wichita; B.A. Southwestern College 1969; taught science and home economics; M.A. Emporia State 1979; predeceased by her parents and her sister Margery Warren. Living survivors are not recorded here.",
+   "confidence": "Likely"
+  }
+ ],
+ "c_alice_austin_1861": [
+  {
+   "claim": "Alice Mary Lygrisse, born 14 Mar 1861 near Decatur, died 8 Jul 1959 at Wichita, aged 98; widow of P. F. Lygrisse, Greenwich shoemaker (married 1887, died 1929); ten years at Kechi; Methodist; eight children named",
+   "title": "Obituary, Alice Mary Lygrisse",
+   "date": "1959-07-09",
+   "repository": "Wichita Eagle, p. 4A (transcribed on Find a Grave)",
+   "citation": "Find a Grave memorial 5690766",
+   "url": "https://www.findagrave.com/memorial/5690766",
+   "access": "free online",
+   "image": "",
+   "transcript": "Paraphrase of the transcription (research stream cous-f, F14): born near Decatur, Ill., 14 Mar 1861; died at Wichita 8 Jul 1959 aged 98; married 1887 Peter Frank Lygrisse, a Greenwich shoemaker, who died in 1929; lived ten years at Kechi; Methodist; all eight children named.",
+   "confidence": "Likely"
+  }
+ ],
+ "c_rachel_cunningham_1836": [
+  {
+   "claim": "Rachel M. Austin died 31 Oct 1911 in the Lone Elm district, aged 77; she and her husband came from Macon County, Illinois, 'in the fall of 1876'",
+   "title": "Obituary, Rachel M. Austin",
+   "date": "1911-11-08",
+   "repository": "South Kansas Tribune (Independence, Kan.), transcribed on Find a Grave",
+   "citation": "Find a Grave memorial 35110920",
+   "url": "https://www.findagrave.com/memorial/35110920",
+   "access": "free online",
+   "image": "",
+   "transcript": "Paraphrase of the transcription (research stream cous-f, F13): died 31 Oct 1911, aged 77, Lone Elm district; came with her husband from Macon County 'in the fall of 1876'.",
+   "confidence": "Likely"
+  }
+ ],
+ "c_nellie_austin_1864": [
+  {
+   "claim": "Nellie A. Coats, born 1 Jan 1864 near Decatur, died of consumption 17 Mar 1905 in Sycamore township; wife of LeRoy Coats (married 2 Dec 1892); two sons survive; her parents were too ill to attend",
+   "title": "Obituary, Nellie A. Coats",
+   "date": "1905-03-18",
+   "repository": "Independence Daily Reporter, p. 1, and South Kansas Tribune, 22 Mar 1905, transcribed on Find a Grave",
+   "citation": "Find a Grave memorial 54081236",
+   "url": "https://www.findagrave.com/memorial/54081236",
+   "access": "free online",
+   "image": "",
+   "transcript": "Paraphrase of the transcriptions (research stream cous-f, F17).",
+   "confidence": "Likely"
+  }
  ]
 }
