@@ -2389,6 +2389,18 @@
    "image": "evidence/fs-7-macon-1832-austin-warnick-register-names.jpg",
    "transcript": "William A. Austin | Eleanor Warnick | Jan 5 1832 | David Foster",
    "confidence": "Proven"
+  },
+  {
+   "claim": "The sketch of Eleanor's son Joseph says Lincoln \"had his feet frostbitten while visiting Miss Wornick, an aunt of our subject\": a sister of Eleanor, not Eleanor. It is repeating \"another part of this work\", which has not been read. It gives Eleanor's birth year as 1816, against 1810 in Smith (1876).",
+   "title": "William E. Nelson, ed., City of Decatur and Macon County, Illinois (1910), vol. 2, sketch of Joseph Austin",
+   "date": "1910",
+   "repository": "Internet Archive",
+   "citation": "p. 718",
+   "url": "https://archive.org/details/cityofdecaturmac02nels",
+   "access": "free",
+   "image": "evidence/d-william-a-austin-nelson1910v2-p718-joseph-austin-sketch.jpg",
+   "transcript": "In another part of this work it is related that Mr. Lincoln had his feet frostbitten while visiting Miss Wornick, an aunt of our subject.",
+   "confidence": "Weak"
   }
  ],
  "sarahaustin": [
@@ -3717,6 +3729,18 @@
    "image": "",
    "transcript": "",
    "confidence": "Likely"
+  },
+  {
+   "claim": "Barton: Lincoln paid Polly \"some little attention\"; her father \"is said not to have favored the match\"; Joseph Stevens \"boasted to the end of his life that he and Abe Lincoln had been rivals for the affection of Polly\". On p. 144 Barton has Lincoln looking longingly at Polly during the frostbite stay, months after her marriage; his 1927 book corrects this.",
+   "title": "William E. Barton, The Life of Abraham Lincoln (1925), vol. 1",
+   "date": "1925",
+   "citation": "pp. 142-144",
+   "image": "evidence/y-d2-barton-life-1925-v1-p142.jpg",
+   "transcript": "Joseph Stevens boasted to the end of his life that he and Abe Lincoln had been rivals for the affection of Polly, and that in the contest Abe came out at the little end of the horn.",
+   "repository": "Internet Archive",
+   "url": "https://archive.org/details/BartonLincLife2v1",
+   "access": "free",
+   "confidence": "Weak"
   }
  ],
  "jstevens": [
