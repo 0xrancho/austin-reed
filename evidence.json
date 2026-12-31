@@ -2339,6 +2339,54 @@
    "image": "evidence/court-b-200-macon-circuit-record.jpg",
    "transcript": "William Ward William A Austin and William M Young be and the same are hereby appointed commissioners to divide the following real estate",
    "confidence": "Proven"
+  },
+  {
+   "claim": "William Warnick's first bond as sheriff, for $10,000. John Ward, James Ward and Benjamin R. Austin stood surety, and William A. Austin was a witness. Copied into the court record.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 12)",
+   "date": "19 May 1829",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 12, p. 4",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-012l-macon-circuit-record.jpg",
+   "transcript": "Signed sealed and delivered in presence of William. A. Austin, James Miller ... William Warnick, John Ward, James Ward, Benj R Austin",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "William A. Austin on the grand jury, Isaac C. Pugh foreman, with James Hanks; William Warnick sheriff.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 18)",
+   "date": "24 Sep 1832",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 18, p. 17",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-018r-macon-circuit-record.jpg",
+   "transcript": "Doris Stevens, Wm. A. Austin, Robt. Foster ... Jas. Hanks",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "The horse thieves of the county histories: Thomas Wyatt and William Robinson, alias Redman, charged with larceny by the grand jury on which William A. Austin sat, were found guilty and ordered to be publicly whipped the next day. Redman was to get 30 lashes. The entry does not say who did the whipping; the histories say Sheriff Warnick.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 20)",
+   "date": "Sep 1832",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 20, p. 21",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-020r-macon-circuit-record.jpg",
+   "transcript": "The Deft. Thos. Wyatt shall be publicly whipped [..]0 lashes on his bare back. & the Deft. Robeson alias Redman at the same time & place receive 30 lashes on his bare back. and each be imprisoned three months, & fined one hundred Dollars each",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "William Warnick was foreman of the grand jury, and his son-in-law William A. Austin sat on it with him, along with John Hanks.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 38)",
+   "date": "27 Apr 1835",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 38, p. 57",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-038r-macon-circuit-record.jpg",
+   "transcript": "William Warnick was sworn as Foreman Samuel Rea John Hanks ... Andrew Low William A Austin Abram Sheppard",
+   "confidence": "Proven"
   }
  ],
  "eleanor": [
@@ -2743,18 +2791,6 @@
    "confidence": "Likely"
   },
   {
-   "claim": "Sheriff's bond, Sept term 1832: 'Benj R Austin' among the sureties of William Warnick.",
-   "title": "Macon County, Illinois, Circuit Court Record vol. A",
-   "date": "1832",
-   "repository": "FamilySearch",
-   "citation": "film 985764 (DGS 8566492)",
-   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3QT-VYK5",
-   "access": "free",
-   "image": "",
-   "transcript": "",
-   "confidence": "Likely"
-  },
-  {
    "claim": "'B. R. Austin' certified the Sarah Ann Ward marriage (27 Oct 1831) and the next marriages, of Feb 1832, on the page that records his brother's wedding.",
    "title": "Macon Co., Ill., marriage register",
    "date": "1831-1832",
@@ -2884,6 +2920,138 @@
    "access": "free account",
    "image": "evidence/court-b-160-macon-circuit-record.jpg",
    "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "First page of the Macon County circuit court record: Judge Samuel D. Lockwood, William Warnick sheriff, and Benjamin Austin sworn as foreman of the grand jury, with Lincoln's cousin John Hanks among the jurors. The day of the month is worn away.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 9)",
+   "date": "May 1830",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 9, p. 1",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-009s-macon-circuit-record.jpg",
+   "transcript": "William Warnick Sheriff D. McCall Clerk. The Sherriff returned the venire for the Grand Jury - Benjamin Austin was sworn as foreman ... John Hanks, Isaac Miller",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "William Warnick's first bond as sheriff, for $10,000. John Ward, James Ward and Benjamin R. Austin stood surety, and William A. Austin was a witness. Copied into the court record.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 12)",
+   "date": "19 May 1829",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 12, p. 4",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-012l-macon-circuit-record.jpg",
+   "transcript": "Signed sealed and delivered in presence of William. A. Austin, James Miller ... William Warnick, John Ward, James Ward, Benj R Austin",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "September term 1831: William Warnick sheriff; Benjamin R. Austin on the grand jury, which found no business; John Warnick on the jury that acquitted William Webb of larceny.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 16)",
+   "date": "19 Sep 1831",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 16, p. 13",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-016r-macon-circuit-record.jpg",
+   "transcript": "William Warnick Sheriff ... Benjamine R Austin after deliberation returned no business before them",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "William Warnick's new bond as sheriff, for $10,000. Benjamin R. Austin was one of five sureties, with I. C. Pugh, Andrew S. Muirheid, William Foren and Parmenius Smallwood.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 19)",
+   "date": "3 Sep 1832",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 19, p. 18",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-019l-macon-circuit-record.jpg",
+   "transcript": "we Wm. Warnick, I. C. Pugh, Andrew S. Muirheid William Foren, Parmenius Smallwood, & Benjn. R Austin",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "William Warnick and Benjamin R. Austin signed together as sureties on the $2,000 bond of the circuit clerk, Daniel McCall.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 30)",
+   "date": "24 Sep 1833",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 30, p. 40",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-030l-macon-circuit-record.jpg",
+   "transcript": "D. McCall, Wm Warnick, Benj. R. Austin, Jas Johnson, James Renshaw. Witness H. M. Gorin",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "George Passfield v. Benjamin R. Austin: judgment against Austin for $67.42 on two notes. He came to court himself and did not contest it.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 35)",
+   "date": "27 Apr 1835",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 35, p. 51",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-035r-macon-circuit-record.jpg",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Benjamin R. Austin chosen foreman of the grand jury, before Judge Thomas Ford, later governor of Illinois.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 44)",
+   "date": "21 Sep 1835",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 44, p. 68",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-044l-macon-circuit-record.jpg",
+   "transcript": "Robert Montgomery and Ben R Austin was chosen foreman",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Benjamin R. Austin served two days as deputy sheriff at the April 1836 term, before Judge Stephen T. Logan.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 55)",
+   "date": "Apr 1836",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 55, p. 90",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-055l-macon-circuit-record.jpg",
+   "transcript": "John McMennamy Sherriff and Benjamin R Austin deputy Sherriff served two days at this term of Court",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Benjamin R. Austin on the grand jury. Six jurors had to be called from the bystanders to make up the number.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 64)",
+   "date": "24 Apr 1837",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 64, p. 108",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-064l-macon-circuit-record.jpg",
+   "transcript": "John R Welch John Lee Benjamin R Austin",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Benjamin R. Austin on the jury that found John and Daniel Fordice not guilty of keeping a disorderly house.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 71)",
+   "date": "2 Oct 1837",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 71, p. 125",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-071r-macon-circuit-record.jpg",
+   "transcript": "",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Benjamin R. Austin, county surveyor, divided John Ward's land into seven lots for the heirs. His plat was copied into the court record.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 77)",
+   "date": "24 Aug 1837",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 77, p. 137",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-077r-macon-circuit-record.jpg",
+   "transcript": "Benj R. Austin C. Surveyor",
    "confidence": "Proven"
   }
  ],
@@ -3509,18 +3677,6 @@
    "confidence": "Likely"
   },
   {
-   "claim": "Sheriff's bond, Sept term 1832: 'Benj R Austin' among the sureties of William Warnick.",
-   "title": "Macon County, Illinois, Circuit Court Record vol. A",
-   "date": "1832",
-   "repository": "FamilySearch",
-   "citation": "film 985764 (DGS 8566492)",
-   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3QT-VYK5",
-   "access": "free",
-   "image": "",
-   "transcript": "",
-   "confidence": "Likely"
-  },
-  {
    "claim": "A Warnick family genealogy by Jessie Warnick Jewett and Dorothy Jewett Hull, with a later reissue carrying additions by Dean T. Austin, is held at the ALPLM.",
    "title": "Warnick genealogy: the William Warnick branch of the James Warnick family (catalog record)",
    "date": "1959; 1977; c.2015",
@@ -3626,6 +3782,114 @@
    "access": "free account",
    "image": "evidence/court-b-174-macon-circuit-record.jpg",
    "transcript": "on his motion Abram Lincoln is appointed guardian ad litem for James F Wornick, William J Wornick, Robert Y [?] Wornick, John Wesley Wornick and Reuben G Wornick infant defendants",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "First page of the Macon County circuit court record: Judge Samuel D. Lockwood, William Warnick sheriff, and Benjamin Austin sworn as foreman of the grand jury, with Lincoln's cousin John Hanks among the jurors. The day of the month is worn away.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 9)",
+   "date": "May 1830",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 9, p. 1",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-009s-macon-circuit-record.jpg",
+   "transcript": "William Warnick Sheriff D. McCall Clerk. The Sherriff returned the venire for the Grand Jury - Benjamin Austin was sworn as foreman ... John Hanks, Isaac Miller",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "William Warnick's first bond as sheriff, for $10,000. John Ward, James Ward and Benjamin R. Austin stood surety, and William A. Austin was a witness. Copied into the court record.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 12)",
+   "date": "19 May 1829",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 12, p. 4",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-012l-macon-circuit-record.jpg",
+   "transcript": "Signed sealed and delivered in presence of William. A. Austin, James Miller ... William Warnick, John Ward, James Ward, Benj R Austin",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "September term 1831: William Warnick sheriff; Benjamin R. Austin on the grand jury, which found no business; John Warnick on the jury that acquitted William Webb of larceny.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 16)",
+   "date": "19 Sep 1831",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 16, p. 13",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-016r-macon-circuit-record.jpg",
+   "transcript": "William Warnick Sheriff ... Benjamine R Austin after deliberation returned no business before them",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "William A. Austin on the grand jury, Isaac C. Pugh foreman, with James Hanks; William Warnick sheriff.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 18)",
+   "date": "24 Sep 1832",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 18, p. 17",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-018r-macon-circuit-record.jpg",
+   "transcript": "Doris Stevens, Wm. A. Austin, Robt. Foster ... Jas. Hanks",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "William Warnick's new bond as sheriff, for $10,000. Benjamin R. Austin was one of five sureties, with I. C. Pugh, Andrew S. Muirheid, William Foren and Parmenius Smallwood.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 19)",
+   "date": "3 Sep 1832",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 19, p. 18",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-019l-macon-circuit-record.jpg",
+   "transcript": "we Wm. Warnick, I. C. Pugh, Andrew S. Muirheid William Foren, Parmenius Smallwood, & Benjn. R Austin",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "The horse thieves of the county histories: Thomas Wyatt and William Robinson, alias Redman, charged with larceny by the grand jury on which William A. Austin sat, were found guilty and ordered to be publicly whipped the next day. Redman was to get 30 lashes. The entry does not say who did the whipping; the histories say Sheriff Warnick.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 20)",
+   "date": "Sep 1832",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 20, p. 21",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-020r-macon-circuit-record.jpg",
+   "transcript": "The Deft. Thos. Wyatt shall be publicly whipped [..]0 lashes on his bare back. & the Deft. Robeson alias Redman at the same time & place receive 30 lashes on his bare back. and each be imprisoned three months, & fined one hundred Dollars each",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "William Warnick and Benjamin R. Austin signed together as sureties on the $2,000 bond of the circuit clerk, Daniel McCall.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 30)",
+   "date": "24 Sep 1833",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 30, p. 40",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-030l-macon-circuit-record.jpg",
+   "transcript": "D. McCall, Wm Warnick, Benj. R. Austin, Jas Johnson, James Renshaw. Witness H. M. Gorin",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "William Warnick was foreman of the grand jury, and his son-in-law William A. Austin sat on it with him, along with John Hanks.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 38)",
+   "date": "27 Apr 1835",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 38, p. 57",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-038r-macon-circuit-record.jpg",
+   "transcript": "William Warnick was sworn as Foreman Samuel Rea John Hanks ... Andrew Low William A Austin Abram Sheppard",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "Cantrill, Tinsley and Taylor v. William Warnick: he admitted a debt of $174.04 through his lawyer, who is not named.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 66)",
+   "date": "24 Apr 1837",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 66, p. 114",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-066l-macon-circuit-record.jpg",
+   "transcript": "",
    "confidence": "Proven"
   }
  ],
@@ -3972,6 +4236,30 @@
    "access": "free account",
    "image": "evidence/court-b-174-macon-circuit-record.jpg",
    "transcript": "on his motion Abram Lincoln is appointed guardian ad litem for James F Wornick, William J Wornick, Robert Y [?] Wornick, John Wesley Wornick and Reuben G Wornick infant defendants",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "September term 1831: William Warnick sheriff; Benjamin R. Austin on the grand jury, which found no business; John Warnick on the jury that acquitted William Webb of larceny.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 16)",
+   "date": "19 Sep 1831",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 16, p. 13",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-016r-macon-circuit-record.jpg",
+   "transcript": "William Warnick Sheriff ... Benjamine R Austin after deliberation returned no business before them",
+   "confidence": "Proven"
+  },
+  {
+   "claim": "John Warnick on the grand jury. David Adkin, whom another grand jury charged with larceny in 1839, sat on the same jury.",
+   "title": "Macon County, Illinois, Circuit Court Record vol. A, 1830-1839 (image 55)",
+   "date": "19 Sep 1836",
+   "repository": "FamilySearch, film 985764 (DGS 8566492)",
+   "citation": "image 55, p. 91",
+   "url": "",
+   "access": "free account",
+   "image": "evidence/court-a-055r-macon-circuit-record.jpg",
+   "transcript": "Charles Bryan John Wornick William Wright ... David Adkin & David Schmick",
    "confidence": "Proven"
   }
  ],
